@@ -518,9 +518,7 @@
 		008ACCB69A58FB4C31021B489FD8C78A /* Message+BinaryAdditions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Message+BinaryAdditions.swift"; path = "Sources/SwiftProtobuf/Message+BinaryAdditions.swift"; sourceTree = "<group>"; };
 		029C683EA8180349A8F23713BADFCEEB /* FileManager+ZIP.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "FileManager+ZIP.swift"; path = "Sources/ZIPFoundation/FileManager+ZIP.swift"; sourceTree = "<group>"; };
 		03FC94FA438AF92B63AECF6870A42CF8 /* CropViewController.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = CropViewController.modulemap; sourceTree = "<group>"; };
-		040422B9920D9963629747C42C930D6D /* CreekGnssAlgorithm.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CreekGnssAlgorithm.framework; path = Creek/CreekGnssAlgorithm.framework; sourceTree = "<group>"; };
 		043551E271F1DE4F7AC8500EAE8E1DAD /* TZImagePickerController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TZImagePickerController.h; path = TZImagePickerController/TZImagePickerController/TZImagePickerController.h; sourceTree = "<group>"; };
-		043DEDB988158840D934C5D06265FF68 /* sqflite.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = sqflite.framework; path = Creek/sqflite.framework; sourceTree = "<group>"; };
 		046DBF5F662BED091B046C93F9029A2F /* Photos.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Photos.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Photos.framework; sourceTree = DEVELOPER_DIR; };
 		0496E4CEF16545C3389943A0F5A3CE71 /* Toast-Swift.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Toast-Swift.modulemap"; sourceTree = "<group>"; };
 		05F1E5B747D50BD62FE401FAB5A22222 /* AnyMessageStorage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AnyMessageStorage.swift; path = Sources/SwiftProtobuf/AnyMessageStorage.swift; sourceTree = "<group>"; };
@@ -542,13 +540,11 @@
 		0C8072CC6F0AB25038F2F780100ECFED /* UIView+TZLayout.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIView+TZLayout.m"; path = "TZImagePickerController/TZImagePickerController/UIView+TZLayout.m"; sourceTree = "<group>"; };
 		0CFAA916D2E0D2FBB87B68AA7359373F /* call.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = call.pb.swift; sourceTree = "<group>"; };
 		0D24DB9C2A826C0EEF5D3485C08FA85F /* waterMonitor.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = waterMonitor.pb.swift; sourceTree = "<group>"; };
-		0D6E373CB72C8BCC078590FFAC3374AD /* creek_blue_manage.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = creek_blue_manage.framework; path = Creek/creek_blue_manage.framework; sourceTree = "<group>"; };
 		0F68351C25B8D39C1D37FD908CD09B37 /* CropViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CropViewController.swift; path = Swift/CropViewController/CropViewController.swift; sourceTree = "<group>"; };
 		0F7041846DD7E945555DBC60E643B6C9 /* netWork.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = netWork.pb.swift; sourceTree = "<group>"; };
 		0F751EFFA0EA79E7C48B210373739185 /* Google_Protobuf_FieldMask+Extensions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Google_Protobuf_FieldMask+Extensions.swift"; path = "Sources/SwiftProtobuf/Google_Protobuf_FieldMask+Extensions.swift"; sourceTree = "<group>"; };
 		0FA8F39E4E220E6F66961589580D2968 /* ConstraintViewDSL.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintViewDSL.swift; path = Sources/ConstraintViewDSL.swift; sourceTree = "<group>"; };
 		0FFC9B2A79D78F59772655E667FEECED /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = Toast/Resources/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
-		10792D2B8E376EB54C2AF8C3EFBD017B /* sbc.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = sbc.framework; path = Creek/sbc.framework; sourceTree = "<group>"; };
 		1142AA80832B13D86564E67CCDD839B2 /* MessageExtension.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MessageExtension.swift; path = Sources/SwiftProtobuf/MessageExtension.swift; sourceTree = "<group>"; };
 		11B2C99B327C63BCD0A2529345C91EBD /* watchSensor.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = watchSensor.pb.swift; sourceTree = "<group>"; };
 		121419BAFE0ED02A75FEFD929EE8D939 /* vi.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = vi.lproj; path = "Objective-C/TOCropViewController/Resources/vi.lproj"; sourceTree = "<group>"; };
@@ -558,7 +554,6 @@
 		13A50E659B79766E9615618E91EBBB75 /* cardioFitness.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = cardioFitness.pb.swift; sourceTree = "<group>"; };
 		13FD39576595D8A884BF5166065C5236 /* Toast-Swift-Toast-Swift */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "Toast-Swift-Toast-Swift"; path = "Toast-Swift.bundle"; sourceTree = BUILT_PRODUCTS_DIR; };
 		14013FDE67936BE8069BD4FED5F8BC3E /* qrcodeList.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = qrcodeList.pb.swift; sourceTree = "<group>"; };
-		1492F46642300987EC32CC1B6706CE21 /* Flutter.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Flutter.framework; path = Creek/Flutter.framework; sourceTree = "<group>"; };
 		1611F7B8DD375D245728187CC7817DA1 /* TZImageCropManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TZImageCropManager.h; path = TZImagePickerController/TZImagePickerController/TZImageCropManager.h; sourceTree = "<group>"; };
 		1646DD774724351E916C10DF8ECED1E3 /* voice.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = voice.pb.swift; sourceTree = "<group>"; };
 		166283A491F9540EB6F35A98617CD44C /* timestamp.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = timestamp.pb.swift; path = Sources/SwiftProtobuf/timestamp.pb.swift; sourceTree = "<group>"; };
@@ -572,11 +567,11 @@
 		1A9A341B0E8197BAF57B2D7086348A4A /* NSBundle+TZImagePicker.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSBundle+TZImagePicker.h"; path = "TZImagePickerController/TZImagePickerController/NSBundle+TZImagePicker.h"; sourceTree = "<group>"; };
 		1B0910E367B04745F757A0F2AE0CF48D /* SleepModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SleepModel.swift; sourceTree = "<group>"; };
 		1B347EEB80C9DCE56EB1067079174633 /* ZIPFoundation-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "ZIPFoundation-dummy.m"; sourceTree = "<group>"; };
+		1B718CF2E318636626AE16DF18507A2F /* permission_handler_apple.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = permission_handler_apple.framework; path = Creek/permission_handler_apple.framework; sourceTree = "<group>"; };
 		1C21FE79779E64848C9FC4BD79F6B534 /* Data+Serialization.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Data+Serialization.swift"; path = "Sources/ZIPFoundation/Data+Serialization.swift"; sourceTree = "<group>"; };
 		1D13AB62D59ADFBBCDEAAB1E65460A8C /* appSleep.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = appSleep.pb.swift; sourceTree = "<group>"; };
 		1D97C068ABA1A8292B6BA64501220719 /* Date+ZIP.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Date+ZIP.swift"; path = "Sources/ZIPFoundation/Date+ZIP.swift"; sourceTree = "<group>"; };
 		1DE96823CA38DC7A198262ECA24D7163 /* StressModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StressModel.swift; sourceTree = "<group>"; };
-		1E79767A11877A90F4A49DC13549FACC /* objective_c.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = objective_c.framework; path = Creek/objective_c.framework; sourceTree = "<group>"; };
 		220EE04C6A3497B09B4023C0509AD705 /* CreekSDK.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = CreekSDK.modulemap; sourceTree = "<group>"; };
 		2257A7869627E259849E336DA00369A5 /* TimeUtils.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TimeUtils.swift; path = Sources/SwiftProtobuf/TimeUtils.swift; sourceTree = "<group>"; };
 		22FAE622419296A383A71912F2A5EA4F /* MusicModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MusicModel.swift; sourceTree = "<group>"; };
@@ -587,6 +582,7 @@
 		257D12FD60C220C6F7F75B737868B0BA /* ca.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = ca.lproj; path = "Objective-C/TOCropViewController/Resources/ca.lproj"; sourceTree = "<group>"; };
 		258E79115554E571B6399544F96C15B7 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
 		26F62D4C8A4FE029C7ECFEA83CAC798F /* SnapKit-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "SnapKit-Info.plist"; sourceTree = "<group>"; };
+		273CDE11E93BE80DA9F19A93827347F9 /* lz4.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = lz4.framework; path = Creek/lz4.framework; sourceTree = "<group>"; };
 		27453B7D633E6F2DF2FE7D4E1AD17EB0 /* TextFormatEncodingOptions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TextFormatEncodingOptions.swift; path = Sources/SwiftProtobuf/TextFormatEncodingOptions.swift; sourceTree = "<group>"; };
 		2763F117DF145B9C53510BAC37198A05 /* TOCropScrollView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = TOCropScrollView.m; path = "Objective-C/TOCropViewController/Views/TOCropScrollView.m"; sourceTree = "<group>"; };
 		278DA814E844341F7FB9A05BDC18DCA2 /* CustomJSONCodable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CustomJSONCodable.swift; path = Sources/SwiftProtobuf/CustomJSONCodable.swift; sourceTree = "<group>"; };
@@ -617,6 +613,7 @@
 		3985ABFF9D696060ED2BE4978C98E790 /* ZIPFoundation-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ZIPFoundation-Info.plist"; sourceTree = "<group>"; };
 		39B08168E167DFB6A2C93C70EC1CECC8 /* deviceinfo.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = deviceinfo.pb.swift; sourceTree = "<group>"; };
 		3A125E23723098ED2A22923622C02749 /* Google_Protobuf_Wrappers+Extensions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Google_Protobuf_Wrappers+Extensions.swift"; path = "Sources/SwiftProtobuf/Google_Protobuf_Wrappers+Extensions.swift"; sourceTree = "<group>"; };
+		3ADD0F217782EF9C668A58AFF5F06C71 /* Flutter.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Flutter.framework; path = Creek/Flutter.framework; sourceTree = "<group>"; };
 		3B16B4BE85A1E1309F5647BA8F7DCAFB /* uk.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = uk.lproj; path = "Objective-C/TOCropViewController/Resources/uk.lproj"; sourceTree = "<group>"; };
 		3BB241750368CD0BE982AD076CBC1B03 /* CreekSDK-CreekSDKPrivacy */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "CreekSDK-CreekSDKPrivacy"; path = CreekSDKPrivacy.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
 		3C6DF7B91EAE872025BF2854A013C6E0 /* ms.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = ms.lproj; path = "Objective-C/TOCropViewController/Resources/ms.lproj"; sourceTree = "<group>"; };
@@ -636,7 +633,6 @@
 		43AC0D16365ECE5292148475AF626306 /* ConstraintOffsetTarget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintOffsetTarget.swift; path = Sources/ConstraintOffsetTarget.swift; sourceTree = "<group>"; };
 		43FFF02FA5EC7A7FE0B67A894DB6C6DF /* OxygenSecondModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OxygenSecondModel.swift; sourceTree = "<group>"; };
 		445DA2B0C49C25CBC504D42E0D9CEB20 /* ZIPFoundation-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "ZIPFoundation-prefix.pch"; sourceTree = "<group>"; };
-		449360822F0515A3BA30CD1723143528 /* creek_gnss_algorithm.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = creek_gnss_algorithm.framework; path = Creek/creek_gnss_algorithm.framework; sourceTree = "<group>"; };
 		4516A6967A2DF19118E3E248846422BA /* FieldTypes.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FieldTypes.swift; path = Sources/SwiftProtobuf/FieldTypes.swift; sourceTree = "<group>"; };
 		4541EBCC9E9C230EB4D7D6952FEF3C1E /* CropViewController-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "CropViewController-prefix.pch"; sourceTree = "<group>"; };
 		454ADC99A7CE13B436348D1106BB94D2 /* CreekSDK.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CreekSDK.release.xcconfig; sourceTree = "<group>"; };
@@ -669,6 +665,7 @@
 		53D4F16CA450350A5F67A4578352423B /* focus.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = focus.pb.swift; sourceTree = "<group>"; };
 		53EA59E8AEF37E3C0FED78DB8F63D654 /* onekeyMeasure.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = onekeyMeasure.pb.swift; sourceTree = "<group>"; };
 		5427E6289C18B21108185F565C030F4F /* LayoutConstraint.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = LayoutConstraint.swift; path = Sources/LayoutConstraint.swift; sourceTree = "<group>"; };
+		54BB636FE078D446C9D097BED555CCA3 /* creek_blue_manage.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = creek_blue_manage.framework; path = Creek/creek_blue_manage.framework; sourceTree = "<group>"; };
 		54F09E4E89BA41D2D2A134B68F5CB7AA /* exerciseSupport.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = exerciseSupport.pb.swift; sourceTree = "<group>"; };
 		556D23929AB859828E1E8E49782C8FC6 /* nl.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = nl.lproj; path = "Objective-C/TOCropViewController/Resources/nl.lproj"; sourceTree = "<group>"; };
 		55EA2B8295AEDB479A504DF45EB986D9 /* calendar.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = calendar.pb.swift; sourceTree = "<group>"; };
@@ -687,6 +684,7 @@
 		5AE3F064DCA16BBB4085BD10D9606B62 /* TZProgressView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = TZProgressView.m; path = TZImagePickerController/TZImagePickerController/TZProgressView.m; sourceTree = "<group>"; };
 		5AEB5FE28B5D51F84E63D882DC591482 /* prayer.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = prayer.pb.swift; sourceTree = "<group>"; };
 		5AFD4AEC7297F3AC5C3FA7CD2516BDF0 /* TextFormatDecodingError.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TextFormatDecodingError.swift; path = Sources/SwiftProtobuf/TextFormatDecodingError.swift; sourceTree = "<group>"; };
+		5B2933E73CB67E67FFA071857CDE7C21 /* CreekGnssAlgorithm.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CreekGnssAlgorithm.framework; path = Creek/CreekGnssAlgorithm.framework; sourceTree = "<group>"; };
 		5BE9A92074D8E3E91BAF2F79CD725E21 /* JSONScanner.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = JSONScanner.swift; path = Sources/SwiftProtobuf/JSONScanner.swift; sourceTree = "<group>"; };
 		5D12A632CC2CF36387CD8659866EC33B /* skill.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = skill.pb.swift; sourceTree = "<group>"; };
 		5D2A04BF44BB1F0F6473819EFFF4F429 /* TOCroppedImageAttributes.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = TOCroppedImageAttributes.m; path = "Objective-C/TOCropViewController/Models/TOCroppedImageAttributes.m"; sourceTree = "<group>"; };
@@ -705,7 +703,6 @@
 		6645AD5D8BD6BACEC37B55646B46DC33 /* UIImage+CropRotate.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIImage+CropRotate.h"; path = "Objective-C/TOCropViewController/Categories/UIImage+CropRotate.h"; sourceTree = "<group>"; };
 		664881694BBF8943842ABC05C3B91FD1 /* ContactsIconModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ContactsIconModel.swift; sourceTree = "<group>"; };
 		6670AF33F38CE857355B0B06AC831582 /* MBProgressHUD-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MBProgressHUD-prefix.pch"; sourceTree = "<group>"; };
-		66D82D025E32207C0DCD352000B928B5 /* flutter_blue_plus.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = flutter_blue_plus.framework; path = Creek/flutter_blue_plus.framework; sourceTree = "<group>"; };
 		67E446668CD9B9A21397F84934ED331F /* JSONEncodingVisitor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = JSONEncodingVisitor.swift; path = Sources/SwiftProtobuf/JSONEncodingVisitor.swift; sourceTree = "<group>"; };
 		68138640026F06165E411CB1A3CDFDF3 /* ConstraintMakerEditable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintMakerEditable.swift; path = Sources/ConstraintMakerEditable.swift; sourceTree = "<group>"; };
 		694B87660C83362E7C6CC73A8D6F2F66 /* irCalibrationButton.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = irCalibrationButton.pb.swift; sourceTree = "<group>"; };
@@ -717,6 +714,7 @@
 		6B7DAB4A9142F985656F0B679B4503C5 /* Data+CompressionDeprecated.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Data+CompressionDeprecated.swift"; path = "Sources/ZIPFoundation/Data+CompressionDeprecated.swift"; sourceTree = "<group>"; };
 		6B9DCEAB27294C93265EFAC08D28B8F7 /* Typealiases.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Typealiases.swift; path = Sources/Typealiases.swift; sourceTree = "<group>"; };
 		6BC6CC79C42F64D4B7FEA47796519393 /* Archive+Deprecated.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Archive+Deprecated.swift"; path = "Sources/ZIPFoundation/Archive+Deprecated.swift"; sourceTree = "<group>"; };
+		6C75627D38452D078342A8467C368735 /* sbc.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = sbc.framework; path = Creek/sbc.framework; sourceTree = "<group>"; };
 		6C9EBC1FE4DEDA255276395F5DB0BA89 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = "Objective-C/TOCropViewController/Resources/PrivacyInfo.xcprivacy"; sourceTree = "<group>"; };
 		6CD29EEC64615EAC6ED9472DF57DBCBD /* Enum.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Enum.swift; path = Sources/SwiftProtobuf/Enum.swift; sourceTree = "<group>"; };
 		6DA1C733C96E3D11D251DB67EE5AD2CB /* volumeAdjust.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = volumeAdjust.pb.swift; sourceTree = "<group>"; };
@@ -738,7 +736,6 @@
 		7408E5A45914AE24C9F7B90873CFE533 /* alipay.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = alipay.pb.swift; sourceTree = "<group>"; };
 		748109972220B2725529F374257020F0 /* BinaryEncodingOptions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BinaryEncodingOptions.swift; path = Sources/SwiftProtobuf/BinaryEncodingOptions.swift; sourceTree = "<group>"; };
 		7490515ADD68272644CC882368436CB6 /* ConstraintMakerFinalizable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintMakerFinalizable.swift; path = Sources/ConstraintMakerFinalizable.swift; sourceTree = "<group>"; };
-		74AC1FA68D2D5660CBC9A69AD72877B5 /* FlutterPluginRegistrant.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = FlutterPluginRegistrant.framework; path = Creek/FlutterPluginRegistrant.framework; sourceTree = "<group>"; };
 		766008166726231E9D5F1CB1DBF8E84D /* DeviceModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DeviceModel.swift; sourceTree = "<group>"; };
 		769BE8AF9CF1B7593BEC88EBFA493E6B /* distanceAdjust.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = distanceAdjust.pb.swift; sourceTree = "<group>"; };
 		7860742ABE77D94A73A7262AA1EF5F77 /* ProtoExtension.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ProtoExtension.swift; sourceTree = "<group>"; };
@@ -803,8 +800,6 @@
 		98235B1D548F53CD8866816282B8E806 /* DialParseModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DialParseModel.swift; sourceTree = "<group>"; };
 		98D104AA7A8354EE1B6E40FDCAEB02F0 /* gesture.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = gesture.pb.swift; sourceTree = "<group>"; };
 		9943FADAD10A2EB28D0EDF2511BE147B /* hydrateAassistant.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = hydrateAassistant.pb.swift; sourceTree = "<group>"; };
-		9A068A41C2C135C8B6E6C11BB007FA0A /* permission_handler_apple.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = permission_handler_apple.framework; path = Creek/permission_handler_apple.framework; sourceTree = "<group>"; };
-		9B7A55AA5FED057F23F5E38EFF5DFFBE /* shared_preferences_foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = shared_preferences_foundation.framework; path = Creek/shared_preferences_foundation.framework; sourceTree = "<group>"; };
 		9BFA3B9BE4B768DE415440A387A25493 /* ExtensionFields.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ExtensionFields.swift; path = Sources/SwiftProtobuf/ExtensionFields.swift; sourceTree = "<group>"; };
 		9C9B7784BD0453B17E8A705CDE1DFB85 /* Pods-CreekSDK_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-CreekSDK_Example-dummy.m"; sourceTree = "<group>"; };
 		9CE4E601ADB1F2A3502ADCB30A223F4B /* Toast-Swift-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Toast-Swift-Info.plist"; sourceTree = "<group>"; };
@@ -817,8 +812,6 @@
 		A0A864B04C57AE13E475615E1D664C99 /* SnapKit.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = SnapKit.modulemap; sourceTree = "<group>"; };
 		A0EA996BBCD1E632CFD465713FF191D4 /* MBProgressHUD.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = MBProgressHUD.h; sourceTree = "<group>"; };
 		A16C28D84AB59531333CCA1F5176AA4A /* TZPhotoPreviewCell.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = TZPhotoPreviewCell.m; path = TZImagePickerController/TZImagePickerController/TZPhotoPreviewCell.m; sourceTree = "<group>"; };
-		A1907503EC4205640F204DC5F69E67B9 /* creek_sleep_stage_algorithm.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = creek_sleep_stage_algorithm.framework; path = Creek/creek_sleep_stage_algorithm.framework; sourceTree = "<group>"; };
-		A256724C83F81F55787C910AE2255D56 /* Protobuf.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Protobuf.framework; path = Creek/Protobuf.framework; sourceTree = "<group>"; };
 		A34079D9DA3D1D835831DACDE6D610FE /* enums.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = enums.pb.swift; sourceTree = "<group>"; };
 		A38D963EE87C06D14C9BA808961A2C04 /* Google_Protobuf_Struct+Extensions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Google_Protobuf_Struct+Extensions.swift"; path = "Sources/SwiftProtobuf/Google_Protobuf_Struct+Extensions.swift"; sourceTree = "<group>"; };
 		A473AB754E609BE49971D3A4EAB18845 /* CreekSDK */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = CreekSDK; path = CreekSDK.framework; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -826,7 +819,6 @@
 		A518424CA202A687877E0840200CB81B /* Base.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = Base.lproj; path = "Objective-C/TOCropViewController/Resources/Base.lproj"; sourceTree = "<group>"; };
 		A5D39DE61FD91CF8E1C800578CCA5FCF /* AfModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AfModel.swift; sourceTree = "<group>"; };
 		A62201F240886F1B4D2875D7AECD2FBD /* ConstraintMakerExtendable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintMakerExtendable.swift; path = Sources/ConstraintMakerExtendable.swift; sourceTree = "<group>"; };
-		A6FE7A5A339A878C9CFDBA4D7951D790 /* path_provider_foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = path_provider_foundation.framework; path = Creek/path_provider_foundation.framework; sourceTree = "<group>"; };
 		A815F4EBC1799C73533B49B6890F82DB /* ConstraintItem.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintItem.swift; path = Sources/ConstraintItem.swift; sourceTree = "<group>"; };
 		A925DB14621727D5EC2DD2939157E6B2 /* fi.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = fi.lproj; path = "Objective-C/TOCropViewController/Resources/fi.lproj"; sourceTree = "<group>"; };
 		A9C6FFBD55D2DC2DDAE959DED95F668E /* TOCropView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TOCropView.h; path = "Objective-C/TOCropViewController/Views/TOCropView.h"; sourceTree = "<group>"; };
@@ -839,11 +831,11 @@
 		AC9BCB3140458B74F572DC9C8F293C5C /* TOCropOverlayView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TOCropOverlayView.h; path = "Objective-C/TOCropViewController/Views/TOCropOverlayView.h"; sourceTree = "<group>"; };
 		AD5F4BAED290C1BBAD422143A13C86AD /* ConstraintInsets.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintInsets.swift; path = Sources/ConstraintInsets.swift; sourceTree = "<group>"; };
 		ADE0745F63EEA86F1141608CFF3B9D06 /* JSONEncodingError.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = JSONEncodingError.swift; path = Sources/SwiftProtobuf/JSONEncodingError.swift; sourceTree = "<group>"; };
+		AF6C6B6D78B3274D7E9526A8D9CDF3F7 /* path_provider_foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = path_provider_foundation.framework; path = Creek/path_provider_foundation.framework; sourceTree = "<group>"; };
 		AFB884EFACF50E37DBD309C91C426DE7 /* gomoreConfigSwitch.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = gomoreConfigSwitch.pb.swift; sourceTree = "<group>"; };
 		AFCDB2086BBCDC4790BE17E38291B0CE /* en.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = en.lproj; path = "Objective-C/TOCropViewController/Resources/en.lproj"; sourceTree = "<group>"; };
 		B058EF90E753B6E5B9DE6D4D2D5B7D6B /* FieldTag.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FieldTag.swift; path = Sources/SwiftProtobuf/FieldTag.swift; sourceTree = "<group>"; };
 		B0628154D94094862772D75C9E6B5AFF /* TOCropToolbar.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = TOCropToolbar.m; path = "Objective-C/TOCropViewController/Views/TOCropToolbar.m"; sourceTree = "<group>"; };
-		B140823837841419556408CEE86BC48F /* App.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = App.framework; path = Creek/App.framework; sourceTree = "<group>"; };
 		B235729EBADB5F7456254B677B90A99E /* CreekSDK-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "CreekSDK-umbrella.h"; sourceTree = "<group>"; };
 		B2599F35A49ADFB002B606FC0AE055A3 /* ConstraintPriorityTarget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintPriorityTarget.swift; path = Sources/ConstraintPriorityTarget.swift; sourceTree = "<group>"; };
 		B286C8E3B4B475DC5A2FF24721AFDAE0 /* type.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = type.pb.swift; path = Sources/SwiftProtobuf/type.pb.swift; sourceTree = "<group>"; };
@@ -855,7 +847,6 @@
 		B46025CF7DBFE06267F95D2CB905F669 /* TZPhotoPickerController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TZPhotoPickerController.h; path = TZImagePickerController/TZImagePickerController/TZPhotoPickerController.h; sourceTree = "<group>"; };
 		B533F04A7799B88E46CA3AA3B06F7EB3 /* hotKey.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = hotKey.pb.swift; sourceTree = "<group>"; };
 		B550B4B8394420659EBDF83758815956 /* ConstraintAttributes.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintAttributes.swift; path = Sources/ConstraintAttributes.swift; sourceTree = "<group>"; };
-		B56DEA98D8BF0CAEFC8EAC7DA09FC838 /* lz4.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = lz4.framework; path = Creek/lz4.framework; sourceTree = "<group>"; };
 		B5F3AB473A27A56B7B3D2BC98F917960 /* ro.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = ro.lproj; path = "Objective-C/TOCropViewController/Resources/ro.lproj"; sourceTree = "<group>"; };
 		B6833AE32195E7183A8E76F5961FDF48 /* api.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = api.pb.swift; path = Sources/SwiftProtobuf/api.pb.swift; sourceTree = "<group>"; };
 		B76E62DD99BE8697AAA55C22B71D7D6A /* Google_Protobuf_Any+Extensions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Google_Protobuf_Any+Extensions.swift"; path = "Sources/SwiftProtobuf/Google_Protobuf_Any+Extensions.swift"; sourceTree = "<group>"; };
@@ -883,6 +874,7 @@
 		C2476DF22279211ACBE612FD20620712 /* ZIPFoundation.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = ZIPFoundation.debug.xcconfig; sourceTree = "<group>"; };
 		C2773E17736B27D6CAE4BB421B4D1258 /* ConstraintView+Extensions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "ConstraintView+Extensions.swift"; path = "Sources/ConstraintView+Extensions.swift"; sourceTree = "<group>"; };
 		C2B9E03A176A26A6031236BF6921C1FD /* BinaryDecodingOptions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BinaryDecodingOptions.swift; path = Sources/SwiftProtobuf/BinaryDecodingOptions.swift; sourceTree = "<group>"; };
+		C309B0F36B68EA40A46752449F79D35B /* shared_preferences_foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = shared_preferences_foundation.framework; path = Creek/shared_preferences_foundation.framework; sourceTree = "<group>"; };
 		C37DC137F68252A43CEA7ACF59620477 /* SwiftProtobuf.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SwiftProtobuf.debug.xcconfig; sourceTree = "<group>"; };
 		C3BAF7738B66340B672D2B83B405EFB7 /* healthhead.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = healthhead.pb.swift; sourceTree = "<group>"; };
 		C3BCB0E2B4C8320E2E4EF4502BFC8C81 /* ConstraintDirectionalInsetTarget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintDirectionalInsetTarget.swift; path = Sources/ConstraintDirectionalInsetTarget.swift; sourceTree = "<group>"; };
@@ -890,9 +882,11 @@
 		C58016C4FC347869F1580B44271DC1E2 /* CropViewController.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CropViewController.debug.xcconfig; sourceTree = "<group>"; };
 		C62DFA78BAD99B48208A085A902C7B8E /* waterAssistant.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = waterAssistant.pb.swift; sourceTree = "<group>"; };
 		C738F80CAA1BA030315759B83EDCA509 /* AnyUnpackError.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AnyUnpackError.swift; path = Sources/SwiftProtobuf/AnyUnpackError.swift; sourceTree = "<group>"; };
+		C78260A648C8F78C113D6889CDF03575 /* Protobuf.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Protobuf.framework; path = Creek/Protobuf.framework; sourceTree = "<group>"; };
 		C7B5A7C974C8052FC31057D082540A8A /* SwiftProtobuf-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "SwiftProtobuf-dummy.m"; sourceTree = "<group>"; };
 		C8323FF6D94B3F2F92AFE7A37D4EBD46 /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/QuartzCore.framework; sourceTree = DEVELOPER_DIR; };
 		C87A6482269984BACBD05F9ECF8E05AC /* TOCropView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = TOCropView.m; path = "Objective-C/TOCropViewController/Views/TOCropView.m"; sourceTree = "<group>"; };
+		C8B6D8EA587AB30B6BA97B73EEA3E810 /* flutter_creek_blue_plus.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = flutter_creek_blue_plus.framework; path = Creek/flutter_creek_blue_plus.framework; sourceTree = "<group>"; };
 		C8E0B1CB2628439C1F8870318BFEA3D7 /* TZPhotoPreviewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TZPhotoPreviewController.h; path = TZImagePickerController/TZImagePickerController/TZPhotoPreviewController.h; sourceTree = "<group>"; };
 		C9B157FEDC1CA03E1E4086AF9CC8B9D6 /* ar.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = ar.lproj; path = "Objective-C/TOCropViewController/Resources/ar.lproj"; sourceTree = "<group>"; };
 		CA4A114775B98CEA4A566C18123B145F /* ZIPFoundation-ZIPFoundation_Privacy */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "ZIPFoundation-ZIPFoundation_Privacy"; path = ZIPFoundation_Privacy.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -911,11 +905,13 @@
 		D1BB1945AF9ADBF7371D01A60FA3B75D /* ConstraintDescription.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintDescription.swift; path = Sources/ConstraintDescription.swift; sourceTree = "<group>"; };
 		D2D3ADB4F3B050CF80E6AB833201D92C /* TZVideoEditedPreviewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = TZVideoEditedPreviewController.m; path = TZImagePickerController/TZImagePickerController/TZVideoEditedPreviewController.m; sourceTree = "<group>"; };
 		D32E062FB0BCB23B6640F52CD1DB089E /* TOCropOverlayView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = TOCropOverlayView.m; path = "Objective-C/TOCropViewController/Views/TOCropOverlayView.m"; sourceTree = "<group>"; };
+		D375BA3274B151DC39F037679418F0DA /* sqflite.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = sqflite.framework; path = Creek/sqflite.framework; sourceTree = "<group>"; };
 		D3829C4AC6D53DE3E33C1BB33A2106F9 /* ConstraintMakerRelatable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintMakerRelatable.swift; path = Sources/ConstraintMakerRelatable.swift; sourceTree = "<group>"; };
 		D4E8F0E6F67AD848CDDCB5384685C8EB /* multifileTran.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = multifileTran.pb.swift; sourceTree = "<group>"; };
 		D4FC38D57FAAC2E28351675EA162B695 /* EphemerisGPSModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EphemerisGPSModel.swift; sourceTree = "<group>"; };
 		D53174A01CAB68D94BEB05587414D9BC /* SnapKit.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = SnapKit.release.xcconfig; sourceTree = "<group>"; };
 		D550A5E1568E8433B713690E427A0BC3 /* Message+TextFormatAdditions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Message+TextFormatAdditions.swift"; path = "Sources/SwiftProtobuf/Message+TextFormatAdditions.swift"; sourceTree = "<group>"; };
+		D563D9BBFEAD471A18F97F9E9D15597D /* FlutterPluginRegistrant.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = FlutterPluginRegistrant.framework; path = Creek/FlutterPluginRegistrant.framework; sourceTree = "<group>"; };
 		D6043471C96F93DC41F7DD1E0D7D8B35 /* Toast-Swift */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Toast-Swift"; path = Toast_Swift.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		D70131B010B8A935FC0B479BB1C6280C /* BinaryDecodingError.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BinaryDecodingError.swift; path = Sources/SwiftProtobuf/BinaryDecodingError.swift; sourceTree = "<group>"; };
 		D7EBD6ED629D24D86EE520CA6114A630 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
@@ -925,11 +921,14 @@
 		DA5C753B740BF08AAC3DEF6180F46BA4 /* routeNavigationSwitch.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = routeNavigationSwitch.pb.swift; sourceTree = "<group>"; };
 		DA79AF17373FA6584DB324F142F59388 /* de.lproj */ = {isa = PBXFileReference; includeInIndex = 1; name = de.lproj; path = "Objective-C/TOCropViewController/Resources/de.lproj"; sourceTree = "<group>"; };
 		DBB886D96BD8A3185D9575607D43E1AC /* Pods-CreekSDK_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-CreekSDK_Example.debug.xcconfig"; sourceTree = "<group>"; };
+		DBE1A7F9DCD81FBFFC8B7CA078801CB9 /* App.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = App.framework; path = Creek/App.framework; sourceTree = "<group>"; };
 		DBE72ACFDF78F8D59F8257683924F337 /* Pods-CreekSDK_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-CreekSDK_Example.release.xcconfig"; sourceTree = "<group>"; };
+		DC414CDAE671761AEDA790B711CC5F48 /* objective_c.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = objective_c.framework; path = Creek/objective_c.framework; sourceTree = "<group>"; };
 		DD0C2B92580E583DE8ED843D726AC31B /* BinaryEncodingSizeVisitor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BinaryEncodingSizeVisitor.swift; path = Sources/SwiftProtobuf/BinaryEncodingSizeVisitor.swift; sourceTree = "<group>"; };
 		DD5AF561D624FB0D8152891A7BF67B7C /* TZImagePickerController.bundle */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = "wrapper.plug-in"; name = TZImagePickerController.bundle; path = TZImagePickerController/TZImagePickerController/TZImagePickerController.bundle; sourceTree = "<group>"; };
 		DDB4CD87418DD8154717889DD0A21A53 /* afServeSwitch.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = afServeSwitch.pb.swift; sourceTree = "<group>"; };
 		DDB7369F65CF45908B81991FAC5B58EB /* HrvModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HrvModel.swift; sourceTree = "<group>"; };
+		DE3219017A1420873659B3790CC4EA43 /* creek_sleep_stage_algorithm.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = creek_sleep_stage_algorithm.framework; path = Creek/creek_sleep_stage_algorithm.framework; sourceTree = "<group>"; };
 		DEC34D086C85061D309FF9DF016FEBE9 /* empty.pb.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = empty.pb.swift; path = Sources/SwiftProtobuf/empty.pb.swift; sourceTree = "<group>"; };
 		DF0BE29A3BEAA950D8416A0AE4012168 /* TZImageManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TZImageManager.h; path = TZImagePickerController/TZImagePickerController/TZImageManager.h; sourceTree = "<group>"; };
 		DF18CEBCF67D11B680035CBD24F4D2D3 /* TZAssetCell.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = TZAssetCell.h; path = TZImagePickerController/TZImagePickerController/TZAssetCell.h; sourceTree = "<group>"; };
@@ -982,6 +981,7 @@
 		FB50AA225D856680746F59D2C6518773 /* Archive+Reading.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Archive+Reading.swift"; path = "Sources/ZIPFoundation/Archive+Reading.swift"; sourceTree = "<group>"; };
 		FB53434C99C3AC5651836F97E897B476 /* ConstraintMakerRelatable+Extensions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "ConstraintMakerRelatable+Extensions.swift"; path = "Sources/ConstraintMakerRelatable+Extensions.swift"; sourceTree = "<group>"; };
 		FB7F9DFB00EB83F66DAB6BF004F68EED /* ConstraintRelatableTarget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ConstraintRelatableTarget.swift; path = Sources/ConstraintRelatableTarget.swift; sourceTree = "<group>"; };
+		FB94B9341110A5DA0D51902181E36372 /* creek_gnss_algorithm.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = creek_gnss_algorithm.framework; path = Creek/creek_gnss_algorithm.framework; sourceTree = "<group>"; };
 		FBEB22D67D163DB9CEEB6BA7D96F14FF /* Data+Extensions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Data+Extensions.swift"; path = "Sources/SwiftProtobuf/Data+Extensions.swift"; sourceTree = "<group>"; };
 		FC7F0F8159132B19C4B9E00EF325CE04 /* URL+ZIP.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "URL+ZIP.swift"; path = "Sources/ZIPFoundation/URL+ZIP.swift"; sourceTree = "<group>"; };
 		FCAF2B850D6862AB6FC67697334A2EB7 /* MBProgressHUD.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = MBProgressHUD.m; sourceTree = "<group>"; };
@@ -1460,6 +1460,29 @@
 			name = Pod;
 			sourceTree = "<group>";
 		};
+		5851497025FB8E5D01DC49E4D51D9A8D /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				DBE1A7F9DCD81FBFFC8B7CA078801CB9 /* App.framework */,
+				54BB636FE078D446C9D097BED555CCA3 /* creek_blue_manage.framework */,
+				FB94B9341110A5DA0D51902181E36372 /* creek_gnss_algorithm.framework */,
+				DE3219017A1420873659B3790CC4EA43 /* creek_sleep_stage_algorithm.framework */,
+				5B2933E73CB67E67FFA071857CDE7C21 /* CreekGnssAlgorithm.framework */,
+				3ADD0F217782EF9C668A58AFF5F06C71 /* Flutter.framework */,
+				C8B6D8EA587AB30B6BA97B73EEA3E810 /* flutter_creek_blue_plus.framework */,
+				D563D9BBFEAD471A18F97F9E9D15597D /* FlutterPluginRegistrant.framework */,
+				273CDE11E93BE80DA9F19A93827347F9 /* lz4.framework */,
+				DC414CDAE671761AEDA790B711CC5F48 /* objective_c.framework */,
+				AF6C6B6D78B3274D7E9526A8D9CDF3F7 /* path_provider_foundation.framework */,
+				1B718CF2E318636626AE16DF18507A2F /* permission_handler_apple.framework */,
+				C78260A648C8F78C113D6889CDF03575 /* Protobuf.framework */,
+				6C75627D38452D078342A8467C368735 /* sbc.framework */,
+				C309B0F36B68EA40A46752449F79D35B /* shared_preferences_foundation.framework */,
+				D375BA3274B151DC39F037679418F0DA /* sqflite.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		5AB091BE8294CD77AF33E698A04FE922 /* ZIPFoundation */ = {
 			isa = PBXGroup;
 			children = (
@@ -1646,7 +1669,7 @@
 				97E6DF7F3E3E0C13D777075C4C382209 /* CreekInterFace.swift */,
 				798CF540DF3CEE23ECC83033C8386F9D /* PrivacyInfo.xcprivacy */,
 				D3691D02D9D80D7D48615B43A0B6C6A3 /* extension */,
-				EDE4BC9377A7FCE94534975A0DA4133A /* Frameworks */,
+				5851497025FB8E5D01DC49E4D51D9A8D /* Frameworks */,
 				2ADECB8EAC7A43AEF83FE4C22486EA71 /* model */,
 				52ECBF21FA7E16294522571AC22FAA03 /* Pod */,
 				DB768384D7D7705BBEA42D97F577537A /* proto */,
@@ -1847,29 +1870,6 @@
 				0FFC9B2A79D78F59772655E667FEECED /* PrivacyInfo.xcprivacy */,
 			);
 			name = Resources;
-			sourceTree = "<group>";
-		};
-		EDE4BC9377A7FCE94534975A0DA4133A /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				B140823837841419556408CEE86BC48F /* App.framework */,
-				0D6E373CB72C8BCC078590FFAC3374AD /* creek_blue_manage.framework */,
-				449360822F0515A3BA30CD1723143528 /* creek_gnss_algorithm.framework */,
-				A1907503EC4205640F204DC5F69E67B9 /* creek_sleep_stage_algorithm.framework */,
-				040422B9920D9963629747C42C930D6D /* CreekGnssAlgorithm.framework */,
-				1492F46642300987EC32CC1B6706CE21 /* Flutter.framework */,
-				66D82D025E32207C0DCD352000B928B5 /* flutter_blue_plus.framework */,
-				74AC1FA68D2D5660CBC9A69AD72877B5 /* FlutterPluginRegistrant.framework */,
-				B56DEA98D8BF0CAEFC8EAC7DA09FC838 /* lz4.framework */,
-				1E79767A11877A90F4A49DC13549FACC /* objective_c.framework */,
-				A6FE7A5A339A878C9CFDBA4D7951D790 /* path_provider_foundation.framework */,
-				9A068A41C2C135C8B6E6C11BB007FA0A /* permission_handler_apple.framework */,
-				A256724C83F81F55787C910AE2255D56 /* Protobuf.framework */,
-				10792D2B8E376EB54C2AF8C3EFBD017B /* sbc.framework */,
-				9B7A55AA5FED057F23F5E38EFF5DFFBE /* shared_preferences_foundation.framework */,
-				043DEDB988158840D934C5D06265FF68 /* sqflite.framework */,
-			);
-			name = Frameworks;
 			sourceTree = "<group>";
 		};
 		F235A2B60CE4C8D5170A5B7A6ADE77EE /* Location */ = {
