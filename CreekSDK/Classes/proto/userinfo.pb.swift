@@ -8,6 +8,7 @@
 // For information on using the generated types, please see the documentation:
 //   https://github.com/apple/swift-protobuf/
 
+import Foundation
 import SwiftProtobuf
 
 // If the compiler emits an error on this type, it is because this file
@@ -180,6 +181,12 @@ public struct protocol_user_info_operate: @unchecked Sendable {
   public var hasGoalSetting: Bool {return _storage._goalSetting != nil}
   /// Clears the value of `goalSetting`. Subsequent reads from it will return its default value.
   public mutating func clearGoalSetting() {_uniqueStorage()._goalSetting = nil}
+
+  ///国家码，比如"CN","US",
+  public var countryCode: Data {
+    get {return _storage._countryCode}
+    set {_uniqueStorage()._countryCode = newValue}
+  }
 
   public var unknownFields = SwiftProtobuf.UnknownStorage()
 
@@ -521,6 +528,7 @@ extension protocol_user_info_operate: SwiftProtobuf.Message, SwiftProtobuf._Mess
     2: .standard(proto: "personal_info"),
     3: .same(proto: "perferences"),
     4: .standard(proto: "goal_setting"),
+    5: .standard(proto: "country_code"),
   ]
 
   fileprivate class _StorageClass {
@@ -528,6 +536,7 @@ extension protocol_user_info_operate: SwiftProtobuf.Message, SwiftProtobuf._Mess
     var _personalInfo: protocol_personal_info? = nil
     var _perferences: protocol_perferences? = nil
     var _goalSetting: protocol_goal_setting? = nil
+    var _countryCode: Data = Data()
 
     #if swift(>=5.10)
       // This property is used as the initial default value for new instances of the type.
@@ -546,6 +555,7 @@ extension protocol_user_info_operate: SwiftProtobuf.Message, SwiftProtobuf._Mess
       _personalInfo = source._personalInfo
       _perferences = source._perferences
       _goalSetting = source._goalSetting
+      _countryCode = source._countryCode
     }
   }
 
@@ -568,6 +578,7 @@ extension protocol_user_info_operate: SwiftProtobuf.Message, SwiftProtobuf._Mess
         case 2: try { try decoder.decodeSingularMessageField(value: &_storage._personalInfo) }()
         case 3: try { try decoder.decodeSingularMessageField(value: &_storage._perferences) }()
         case 4: try { try decoder.decodeSingularMessageField(value: &_storage._goalSetting) }()
+        case 5: try { try decoder.decodeSingularBytesField(value: &_storage._countryCode) }()
         default: break
         }
       }
@@ -592,6 +603,9 @@ extension protocol_user_info_operate: SwiftProtobuf.Message, SwiftProtobuf._Mess
       try { if let v = _storage._goalSetting {
         try visitor.visitSingularMessageField(value: v, fieldNumber: 4)
       } }()
+      if !_storage._countryCode.isEmpty {
+        try visitor.visitSingularBytesField(value: _storage._countryCode, fieldNumber: 5)
+      }
     }
     try unknownFields.traverse(visitor: &visitor)
   }
@@ -605,6 +619,7 @@ extension protocol_user_info_operate: SwiftProtobuf.Message, SwiftProtobuf._Mess
         if _storage._personalInfo != rhs_storage._personalInfo {return false}
         if _storage._perferences != rhs_storage._perferences {return false}
         if _storage._goalSetting != rhs_storage._goalSetting {return false}
+        if _storage._countryCode != rhs_storage._countryCode {return false}
         return true
       }
       if !storagesAreEqual {return false}

@@ -93,8 +93,8 @@ public struct custom_focus_mode_flags: Sendable {
   /// 震动
   public var motorFlag: Bool = false
 
-  /// 自动调节亮度
-  public var autoBrightness: Bool = false
+  ///控制亮度开关
+  public var brightnessControlFlag: Bool = false
 
   public var unknownFields = SwiftProtobuf.UnknownStorage()
 
@@ -374,7 +374,7 @@ extension custom_focus_mode_flags: SwiftProtobuf.Message, SwiftProtobuf._Message
     5: .standard(proto: "power_saving_flag"),
     6: .standard(proto: "raise_to_wake_flag"),
     7: .standard(proto: "motor_flag"),
-    8: .standard(proto: "auto_brightness"),
+    8: .standard(proto: "brightness_control_flag"),
   ]
 
   public mutating func decodeMessage<D: SwiftProtobuf.Decoder>(decoder: inout D) throws {
@@ -390,7 +390,7 @@ extension custom_focus_mode_flags: SwiftProtobuf.Message, SwiftProtobuf._Message
       case 5: try { try decoder.decodeSingularBoolField(value: &self.powerSavingFlag) }()
       case 6: try { try decoder.decodeSingularBoolField(value: &self.raiseToWakeFlag) }()
       case 7: try { try decoder.decodeSingularBoolField(value: &self.motorFlag) }()
-      case 8: try { try decoder.decodeSingularBoolField(value: &self.autoBrightness) }()
+      case 8: try { try decoder.decodeSingularBoolField(value: &self.brightnessControlFlag) }()
       default: break
       }
     }
@@ -418,8 +418,8 @@ extension custom_focus_mode_flags: SwiftProtobuf.Message, SwiftProtobuf._Message
     if self.motorFlag != false {
       try visitor.visitSingularBoolField(value: self.motorFlag, fieldNumber: 7)
     }
-    if self.autoBrightness != false {
-      try visitor.visitSingularBoolField(value: self.autoBrightness, fieldNumber: 8)
+    if self.brightnessControlFlag != false {
+      try visitor.visitSingularBoolField(value: self.brightnessControlFlag, fieldNumber: 8)
     }
     try unknownFields.traverse(visitor: &visitor)
   }
@@ -432,7 +432,7 @@ extension custom_focus_mode_flags: SwiftProtobuf.Message, SwiftProtobuf._Message
     if lhs.powerSavingFlag != rhs.powerSavingFlag {return false}
     if lhs.raiseToWakeFlag != rhs.raiseToWakeFlag {return false}
     if lhs.motorFlag != rhs.motorFlag {return false}
-    if lhs.autoBrightness != rhs.autoBrightness {return false}
+    if lhs.brightnessControlFlag != rhs.brightnessControlFlag {return false}
     if lhs.unknownFields != rhs.unknownFields {return false}
     return true
   }

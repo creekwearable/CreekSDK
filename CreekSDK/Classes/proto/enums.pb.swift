@@ -10535,7 +10535,7 @@ public enum whatsapp_operation_type: SwiftProtobuf.Enum, Swift.CaseIterable {
   ///解绑
   case operationUnlink // = 2
 
-  ///发送消息
+  /// 发送文字或已确认完整的原声。原声发送用 record_id 关联录音和结果
   case operationSendMsg // = 3
 
   ///推送新消息(app下发,带lid)
@@ -10543,6 +10543,18 @@ public enum whatsapp_operation_type: SwiftProtobuf.Enum, Swift.CaseIterable {
 
   ///查询状态/恢复已有会话并补推消息,禁止生成二维码
   case operationQueryState // = 5
+
+  /// 按contact_lid/msg_id/play_id取原音频；D6成功确认后才发D7，失败回本操作错误
+  case operationGetVoice // = 6
+
+  /// 停止或播放结束收尾；匹配play_id的明确成功回复保证旧文件帧已排空
+  case operationStopVoice // = 7
+
+  /// SDK 拒绝 REQUEST 或 END_TALK 音频校验失败。填写 APP_TRAN、原 record_id 和非零 error_code
+  case operationRecordError // = 8
+
+  /// WATCH 使用字段 22 请求已确认音频的转文字
+  case operationRecordControl // = 9
   case UNRECOGNIZED(Int)
 
   public init() {
@@ -10557,6 +10569,10 @@ public enum whatsapp_operation_type: SwiftProtobuf.Enum, Swift.CaseIterable {
     case 3: self = .operationSendMsg
     case 4: self = .operationPushMsg
     case 5: self = .operationQueryState
+    case 6: self = .operationGetVoice
+    case 7: self = .operationStopVoice
+    case 8: self = .operationRecordError
+    case 9: self = .operationRecordControl
     default: self = .UNRECOGNIZED(rawValue)
     }
   }
@@ -10569,6 +10585,10 @@ public enum whatsapp_operation_type: SwiftProtobuf.Enum, Swift.CaseIterable {
     case .operationSendMsg: return 3
     case .operationPushMsg: return 4
     case .operationQueryState: return 5
+    case .operationGetVoice: return 6
+    case .operationStopVoice: return 7
+    case .operationRecordError: return 8
+    case .operationRecordControl: return 9
     case .UNRECOGNIZED(let i): return i
     }
   }
@@ -10581,6 +10601,10 @@ public enum whatsapp_operation_type: SwiftProtobuf.Enum, Swift.CaseIterable {
     .operationSendMsg,
     .operationPushMsg,
     .operationQueryState,
+    .operationGetVoice,
+    .operationStopVoice,
+    .operationRecordError,
+    .operationRecordControl,
   ]
 
 }
@@ -11521,6 +11545,234 @@ public enum gps_presearch_action: SwiftProtobuf.Enum, Swift.CaseIterable {
     .gpsPresearchInvalid,
     .gpsPresearchStart,
     .gpsPresearchCancel,
+  ]
+
+}
+
+public enum wa_msg_type: SwiftProtobuf.Enum, Swift.CaseIterable {
+  public typealias RawValue = Int
+
+  /// 文字消息，缺省0兼容原文字报文
+  case text // = 0
+
+  /// 普通可重复播放的单聊原声语音
+  case voice // = 1
+
+  /// 图片占位
+  case image // = 2
+
+  /// 视频占位
+  case video // = 3
+
+  /// 文件占位，对应 SDK 的 document
+  case file // = 4
+
+  /// 普通音频占位
+  case audio // = 5
+
+  /// 贴纸占位
+  case sticker // = 6
+
+  /// 不可播放的语音占位，省略 send_content 和语音播放相关字段
+  case voicePlaceholder // = 7
+
+  /// 阅后即焚占位，省略 send_content 和语音播放相关字段
+  case viewOnce // = 8
+
+  /// 手表不支持的其他消息占位，可省略 send_content
+  case other // = 9
+  case UNRECOGNIZED(Int)
+
+  public init() {
+    self = .text
+  }
+
+  public init?(rawValue: Int) {
+    switch rawValue {
+    case 0: self = .text
+    case 1: self = .voice
+    case 2: self = .image
+    case 3: self = .video
+    case 4: self = .file
+    case 5: self = .audio
+    case 6: self = .sticker
+    case 7: self = .voicePlaceholder
+    case 8: self = .viewOnce
+    case 9: self = .other
+    default: self = .UNRECOGNIZED(rawValue)
+    }
+  }
+
+  public var rawValue: Int {
+    switch self {
+    case .text: return 0
+    case .voice: return 1
+    case .image: return 2
+    case .video: return 3
+    case .file: return 4
+    case .audio: return 5
+    case .sticker: return 6
+    case .voicePlaceholder: return 7
+    case .viewOnce: return 8
+    case .other: return 9
+    case .UNRECOGNIZED(let i): return i
+    }
+  }
+
+  // The compiler won't synthesize support with the UNRECOGNIZED case.
+  public static let allCases: [wa_msg_type] = [
+    .text,
+    .voice,
+    .image,
+    .video,
+    .file,
+    .audio,
+    .sticker,
+    .voicePlaceholder,
+    .viewOnce,
+    .other,
+  ]
+
+}
+
+public enum wa_voice_send_state: SwiftProtobuf.Enum, Swift.CaseIterable {
+  public typealias RawValue = Int
+
+  /// 未给出发送状态；看本次请求错误，不覆盖原任务状态
+  case waVoiceSendUnspecified // = 0
+
+  /// 原record_id已接受发送，最终结果尚未确定
+  case waVoiceSendPending // = 1
+
+  /// 底层明确发送成功，必须带原生msg_id；不表示对方已收听或已读
+  case waVoiceSendSent // = 2
+
+  /// 明确未发出的失败终态，重复同record_id只回原失败，不自动重跑
+  case waVoiceSendFailed // = 3
+
+  /// 无法确认是否发出；重复同record_id只取原状态，不重新上传或自动重发
+  case waVoiceSendUnknown // = 4
+  case UNRECOGNIZED(Int)
+
+  public init() {
+    self = .waVoiceSendUnspecified
+  }
+
+  public init?(rawValue: Int) {
+    switch rawValue {
+    case 0: self = .waVoiceSendUnspecified
+    case 1: self = .waVoiceSendPending
+    case 2: self = .waVoiceSendSent
+    case 3: self = .waVoiceSendFailed
+    case 4: self = .waVoiceSendUnknown
+    default: self = .UNRECOGNIZED(rawValue)
+    }
+  }
+
+  public var rawValue: Int {
+    switch self {
+    case .waVoiceSendUnspecified: return 0
+    case .waVoiceSendPending: return 1
+    case .waVoiceSendSent: return 2
+    case .waVoiceSendFailed: return 3
+    case .waVoiceSendUnknown: return 4
+    case .UNRECOGNIZED(let i): return i
+    }
+  }
+
+  // The compiler won't synthesize support with the UNRECOGNIZED case.
+  public static let allCases: [wa_voice_send_state] = [
+    .waVoiceSendUnspecified,
+    .waVoiceSendPending,
+    .waVoiceSendSent,
+    .waVoiceSendFailed,
+    .waVoiceSendUnknown,
+  ]
+
+}
+
+public enum wa_voice_error: SwiftProtobuf.Enum, Swift.CaseIterable {
+  public typealias RawValue = Int
+
+  /// 无附加错误；发送成功看send_state，AI与STOP成功还须核对对应操作和任务
+  case none // = 0
+
+  /// 参数、ID、模式、大小或时长限制校验不通过
+  case invalidArgument // = 1
+
+  /// 业务音频或文件通道忙；不是文件层BUSY=17，两个错误码空间不同
+  case busy // = 2
+
+  /// 音频未收齐，或字节、帧数、采样数及解码校验不通过
+  case audioIncomplete // = 3
+
+  /// 整段识别失败或无有效文字，不自动改发原音频
+  case asrFailed // = 4
+
+  /// 按msg_id播放的媒体不可取得或无法转码，新语音与历史语音均适用
+  case mediaUnavailable // = 5
+
+  /// 其他明确操作失败；发送结果不确定时应回UNKNOWN，细节写SDK日志
+  case failed // = 6
+
+  /// 原发送结果不能确认，配合UNKNOWN返回，不自动新建任务或重新发送
+  case resultUnknown // = 7
+
+  /// 相同record_id或play_id被用于不同联系人、模式、消息或音频参数
+  case conflict // = 8
+
+  /// 语音发送已接受，录音EXIT不能撤回该消息，需取得原发送结果
+  case tooLate // = 9
+  case UNRECOGNIZED(Int)
+
+  public init() {
+    self = .none
+  }
+
+  public init?(rawValue: Int) {
+    switch rawValue {
+    case 0: self = .none
+    case 1: self = .invalidArgument
+    case 2: self = .busy
+    case 3: self = .audioIncomplete
+    case 4: self = .asrFailed
+    case 5: self = .mediaUnavailable
+    case 6: self = .failed
+    case 7: self = .resultUnknown
+    case 8: self = .conflict
+    case 9: self = .tooLate
+    default: self = .UNRECOGNIZED(rawValue)
+    }
+  }
+
+  public var rawValue: Int {
+    switch self {
+    case .none: return 0
+    case .invalidArgument: return 1
+    case .busy: return 2
+    case .audioIncomplete: return 3
+    case .asrFailed: return 4
+    case .mediaUnavailable: return 5
+    case .failed: return 6
+    case .resultUnknown: return 7
+    case .conflict: return 8
+    case .tooLate: return 9
+    case .UNRECOGNIZED(let i): return i
+    }
+  }
+
+  // The compiler won't synthesize support with the UNRECOGNIZED case.
+  public static let allCases: [wa_voice_error] = [
+    .none,
+    .invalidArgument,
+    .busy,
+    .audioIncomplete,
+    .asrFailed,
+    .mediaUnavailable,
+    .failed,
+    .resultUnknown,
+    .conflict,
+    .tooLate,
   ]
 
 }
@@ -13429,6 +13681,10 @@ extension whatsapp_operation_type: SwiftProtobuf._ProtoNameProviding {
     3: .same(proto: "OPERATION_SEND_MSG"),
     4: .same(proto: "OPERATION_PUSH_MSG"),
     5: .same(proto: "OPERATION_QUERY_STATE"),
+    6: .same(proto: "OPERATION_GET_VOICE"),
+    7: .same(proto: "OPERATION_STOP_VOICE"),
+    8: .same(proto: "OPERATION_RECORD_ERROR"),
+    9: .same(proto: "OPERATION_RECORD_CONTROL"),
   ]
 }
 
@@ -13605,5 +13861,45 @@ extension gps_presearch_action: SwiftProtobuf._ProtoNameProviding {
     0: .same(proto: "GPS_PRESEARCH_INVALID"),
     1: .same(proto: "GPS_PRESEARCH_START"),
     2: .same(proto: "GPS_PRESEARCH_CANCEL"),
+  ]
+}
+
+extension wa_msg_type: SwiftProtobuf._ProtoNameProviding {
+  public static let _protobuf_nameMap: SwiftProtobuf._NameMap = [
+    0: .same(proto: "WA_MSG_TYPE_TEXT"),
+    1: .same(proto: "WA_MSG_TYPE_VOICE"),
+    2: .same(proto: "WA_MSG_TYPE_IMAGE"),
+    3: .same(proto: "WA_MSG_TYPE_VIDEO"),
+    4: .same(proto: "WA_MSG_TYPE_FILE"),
+    5: .same(proto: "WA_MSG_TYPE_AUDIO"),
+    6: .same(proto: "WA_MSG_TYPE_STICKER"),
+    7: .same(proto: "WA_MSG_TYPE_VOICE_PLACEHOLDER"),
+    8: .same(proto: "WA_MSG_TYPE_VIEW_ONCE"),
+    9: .same(proto: "WA_MSG_TYPE_OTHER"),
+  ]
+}
+
+extension wa_voice_send_state: SwiftProtobuf._ProtoNameProviding {
+  public static let _protobuf_nameMap: SwiftProtobuf._NameMap = [
+    0: .same(proto: "WA_VOICE_SEND_UNSPECIFIED"),
+    1: .same(proto: "WA_VOICE_SEND_PENDING"),
+    2: .same(proto: "WA_VOICE_SEND_SENT"),
+    3: .same(proto: "WA_VOICE_SEND_FAILED"),
+    4: .same(proto: "WA_VOICE_SEND_UNKNOWN"),
+  ]
+}
+
+extension wa_voice_error: SwiftProtobuf._ProtoNameProviding {
+  public static let _protobuf_nameMap: SwiftProtobuf._NameMap = [
+    0: .same(proto: "WA_VOICE_ERROR_NONE"),
+    1: .same(proto: "WA_VOICE_ERROR_INVALID_ARGUMENT"),
+    2: .same(proto: "WA_VOICE_ERROR_BUSY"),
+    3: .same(proto: "WA_VOICE_ERROR_AUDIO_INCOMPLETE"),
+    4: .same(proto: "WA_VOICE_ERROR_ASR_FAILED"),
+    5: .same(proto: "WA_VOICE_ERROR_MEDIA_UNAVAILABLE"),
+    6: .same(proto: "WA_VOICE_ERROR_FAILED"),
+    7: .same(proto: "WA_VOICE_ERROR_RESULT_UNKNOWN"),
+    8: .same(proto: "WA_VOICE_ERROR_CONFLICT"),
+    9: .same(proto: "WA_VOICE_ERROR_TOO_LATE"),
   ]
 }

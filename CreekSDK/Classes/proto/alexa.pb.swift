@@ -468,7 +468,7 @@ public struct protocol_voice_assistant_tran_operate: Sendable {
   public init() {}
 }
 
-public struct protocol_voice_assistant_status_operate: Sendable {
+public struct protocol_voice_assistant_status_operate: @unchecked Sendable {
   // SwiftProtobuf.Message conformance is added in an extension below. See the
   // `Message` and `Message+*Additions` files in the SwiftProtobuf library for
   // methods supported on all messages.
@@ -484,6 +484,15 @@ public struct protocol_voice_assistant_status_operate: Sendable {
 
   ///对话类型
   public var dialogType: voice_assistant_dialog_type = .aiDialogNormal
+
+  /// 手表生成的 16 字节录音 ID，整体非全零，允许部分字节为 0。REQUEST、END_TALK、EXIT 及回复原样携带
+  public var recordID: Data = Data()
+
+  /// 新增：END的完整mSBC音频字节数，不含文件帧头；VOICE成功回复核对后回带
+  public var encodedBytes: UInt32 = 0
+
+  /// 新增：16k单声道有效采样点数，不含尾部补零；END及VOICE成功回复携带
+  public var validSamples: UInt32 = 0
 
   public var unknownFields = SwiftProtobuf.UnknownStorage()
 
@@ -1821,6 +1830,9 @@ extension protocol_voice_assistant_status_operate: SwiftProtobuf.Message, SwiftP
     2: .standard(proto: "notice_type"),
     3: .standard(proto: "status_type"),
     4: .standard(proto: "dialog_type"),
+    5: .standard(proto: "record_id"),
+    6: .standard(proto: "encoded_bytes"),
+    7: .standard(proto: "valid_samples"),
   ]
 
   public mutating func decodeMessage<D: SwiftProtobuf.Decoder>(decoder: inout D) throws {
@@ -1833,6 +1845,9 @@ extension protocol_voice_assistant_status_operate: SwiftProtobuf.Message, SwiftP
       case 2: try { try decoder.decodeSingularEnumField(value: &self.noticeType) }()
       case 3: try { try decoder.decodeSingularEnumField(value: &self.statusType) }()
       case 4: try { try decoder.decodeSingularEnumField(value: &self.dialogType) }()
+      case 5: try { try decoder.decodeSingularBytesField(value: &self.recordID) }()
+      case 6: try { try decoder.decodeSingularUInt32Field(value: &self.encodedBytes) }()
+      case 7: try { try decoder.decodeSingularUInt32Field(value: &self.validSamples) }()
       default: break
       }
     }
@@ -1851,6 +1866,15 @@ extension protocol_voice_assistant_status_operate: SwiftProtobuf.Message, SwiftP
     if self.dialogType != .aiDialogNormal {
       try visitor.visitSingularEnumField(value: self.dialogType, fieldNumber: 4)
     }
+    if !self.recordID.isEmpty {
+      try visitor.visitSingularBytesField(value: self.recordID, fieldNumber: 5)
+    }
+    if self.encodedBytes != 0 {
+      try visitor.visitSingularUInt32Field(value: self.encodedBytes, fieldNumber: 6)
+    }
+    if self.validSamples != 0 {
+      try visitor.visitSingularUInt32Field(value: self.validSamples, fieldNumber: 7)
+    }
     try unknownFields.traverse(visitor: &visitor)
   }
 
@@ -1859,6 +1883,9 @@ extension protocol_voice_assistant_status_operate: SwiftProtobuf.Message, SwiftP
     if lhs.noticeType != rhs.noticeType {return false}
     if lhs.statusType != rhs.statusType {return false}
     if lhs.dialogType != rhs.dialogType {return false}
+    if lhs.recordID != rhs.recordID {return false}
+    if lhs.encodedBytes != rhs.encodedBytes {return false}
+    if lhs.validSamples != rhs.validSamples {return false}
     if lhs.unknownFields != rhs.unknownFields {return false}
     return true
   }
