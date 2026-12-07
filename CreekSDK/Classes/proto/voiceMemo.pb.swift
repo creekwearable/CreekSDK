@@ -34,6 +34,9 @@ public enum voice_memo_operate_type: SwiftProtobuf.Enum, Swift.CaseIterable {
 
   /// 开始同步数据
   case voiceMemoSync // = 3
+
+  /// 修改，只允许修改名称
+  case voiceMemoUpdate // = 4
   case UNRECOGNIZED(Int)
 
   public init() {
@@ -46,6 +49,7 @@ public enum voice_memo_operate_type: SwiftProtobuf.Enum, Swift.CaseIterable {
     case 1: self = .voiceMemoInquire
     case 2: self = .voiceMemoDelete
     case 3: self = .voiceMemoSync
+    case 4: self = .voiceMemoUpdate
     default: self = .UNRECOGNIZED(rawValue)
     }
   }
@@ -56,6 +60,7 @@ public enum voice_memo_operate_type: SwiftProtobuf.Enum, Swift.CaseIterable {
     case .voiceMemoInquire: return 1
     case .voiceMemoDelete: return 2
     case .voiceMemoSync: return 3
+    case .voiceMemoUpdate: return 4
     case .UNRECOGNIZED(let i): return i
     }
   }
@@ -66,6 +71,7 @@ public enum voice_memo_operate_type: SwiftProtobuf.Enum, Swift.CaseIterable {
     .voiceMemoInquire,
     .voiceMemoDelete,
     .voiceMemoSync,
+    .voiceMemoUpdate,
   ]
 
 }
@@ -141,6 +147,7 @@ extension voice_memo_operate_type: SwiftProtobuf._ProtoNameProviding {
     1: .same(proto: "VOICE_MEMO_INQUIRE"),
     2: .same(proto: "VOICE_MEMO_DELETE"),
     3: .same(proto: "VOICE_MEMO_SYNC"),
+    4: .same(proto: "VOICE_MEMO_UPDATE"),
   ]
 }
 

@@ -21,6 +21,22 @@ fileprivate struct _GeneratedWithProtocGenSwiftVersion: SwiftProtobuf.ProtobufAP
   typealias Version = _2
 }
 
+public struct nfc_set_default_script: @unchecked Sendable {
+  // SwiftProtobuf.Message conformance is added in an extension below. See the
+  // `Message` and `Message+*Additions` files in the SwiftProtobuf library for
+  // methods supported on all messages.
+
+  /// Complete SELECT PPSE C-APDU, binary bytes.
+  public var selectPpse: Data = Data()
+
+  /// Complete PUT TEMPLATE C-APDU for this instance.
+  public var putTemplate: Data = Data()
+
+  public var unknownFields = SwiftProtobuf.UnknownStorage()
+
+  public init() {}
+}
+
 public struct nfc_card_item: @unchecked Sendable {
   // SwiftProtobuf.Message conformance is added in an extension below. See the
   // `Message` and `Message+*Additions` files in the SwiftProtobuf library for
@@ -124,6 +140,16 @@ public struct nfc_card_item: @unchecked Sendable {
     set {_uniqueStorage()._issuerName = newValue}
   }
 
+  /// 切卡脚本
+  public var setDefaultScript: nfc_set_default_script {
+    get {return _storage._setDefaultScript ?? nfc_set_default_script()}
+    set {_uniqueStorage()._setDefaultScript = newValue}
+  }
+  /// Returns true if `setDefaultScript` has been explicitly set.
+  public var hasSetDefaultScript: Bool {return _storage._setDefaultScript != nil}
+  /// Clears the value of `setDefaultScript`. Subsequent reads from it will return its default value.
+  public mutating func clearSetDefaultScript() {_uniqueStorage()._setDefaultScript = nil}
+
   public var unknownFields = SwiftProtobuf.UnknownStorage()
 
   public init() {}
@@ -172,6 +198,44 @@ public struct protocol_nfc_card_inquire_reply: Sendable {
 
 // MARK: - Code below here is support for the SwiftProtobuf runtime.
 
+extension nfc_set_default_script: SwiftProtobuf.Message, SwiftProtobuf._MessageImplementationBase, SwiftProtobuf._ProtoNameProviding {
+  public static let protoMessageName: String = "nfc_set_default_script"
+  public static let _protobuf_nameMap: SwiftProtobuf._NameMap = [
+    1: .standard(proto: "select_ppse"),
+    2: .standard(proto: "put_template"),
+  ]
+
+  public mutating func decodeMessage<D: SwiftProtobuf.Decoder>(decoder: inout D) throws {
+    while let fieldNumber = try decoder.nextFieldNumber() {
+      // The use of inline closures is to circumvent an issue where the compiler
+      // allocates stack space for every case branch when no optimizations are
+      // enabled. https://github.com/apple/swift-protobuf/issues/1034
+      switch fieldNumber {
+      case 1: try { try decoder.decodeSingularBytesField(value: &self.selectPpse) }()
+      case 2: try { try decoder.decodeSingularBytesField(value: &self.putTemplate) }()
+      default: break
+      }
+    }
+  }
+
+  public func traverse<V: SwiftProtobuf.Visitor>(visitor: inout V) throws {
+    if !self.selectPpse.isEmpty {
+      try visitor.visitSingularBytesField(value: self.selectPpse, fieldNumber: 1)
+    }
+    if !self.putTemplate.isEmpty {
+      try visitor.visitSingularBytesField(value: self.putTemplate, fieldNumber: 2)
+    }
+    try unknownFields.traverse(visitor: &visitor)
+  }
+
+  public static func ==(lhs: nfc_set_default_script, rhs: nfc_set_default_script) -> Bool {
+    if lhs.selectPpse != rhs.selectPpse {return false}
+    if lhs.putTemplate != rhs.putTemplate {return false}
+    if lhs.unknownFields != rhs.unknownFields {return false}
+    return true
+  }
+}
+
 extension nfc_card_item: SwiftProtobuf.Message, SwiftProtobuf._MessageImplementationBase, SwiftProtobuf._ProtoNameProviding {
   public static let protoMessageName: String = "nfc_card_item"
   public static let _protobuf_nameMap: SwiftProtobuf._NameMap = [
@@ -192,6 +256,7 @@ extension nfc_card_item: SwiftProtobuf.Message, SwiftProtobuf._MessageImplementa
     15: .standard(proto: "token_expiry"),
     16: .same(proto: "dsrpCapable"),
     17: .standard(proto: "issuer_name"),
+    18: .standard(proto: "set_default_script"),
   ]
 
   fileprivate class _StorageClass {
@@ -212,6 +277,7 @@ extension nfc_card_item: SwiftProtobuf.Message, SwiftProtobuf._MessageImplementa
     var _tokenExpiry: UInt32 = 0
     var _dsrpCapable: Bool = false
     var _issuerName: Data = Data()
+    var _setDefaultScript: nfc_set_default_script? = nil
 
     #if swift(>=5.10)
       // This property is used as the initial default value for new instances of the type.
@@ -243,6 +309,7 @@ extension nfc_card_item: SwiftProtobuf.Message, SwiftProtobuf._MessageImplementa
       _tokenExpiry = source._tokenExpiry
       _dsrpCapable = source._dsrpCapable
       _issuerName = source._issuerName
+      _setDefaultScript = source._setDefaultScript
     }
   }
 
@@ -278,6 +345,7 @@ extension nfc_card_item: SwiftProtobuf.Message, SwiftProtobuf._MessageImplementa
         case 15: try { try decoder.decodeSingularUInt32Field(value: &_storage._tokenExpiry) }()
         case 16: try { try decoder.decodeSingularBoolField(value: &_storage._dsrpCapable) }()
         case 17: try { try decoder.decodeSingularBytesField(value: &_storage._issuerName) }()
+        case 18: try { try decoder.decodeSingularMessageField(value: &_storage._setDefaultScript) }()
         default: break
         }
       }
@@ -286,6 +354,10 @@ extension nfc_card_item: SwiftProtobuf.Message, SwiftProtobuf._MessageImplementa
 
   public func traverse<V: SwiftProtobuf.Visitor>(visitor: inout V) throws {
     try withExtendedLifetime(_storage) { (_storage: _StorageClass) in
+      // The use of inline closures is to circumvent an issue where the compiler
+      // allocates stack space for every if/case branch local when no optimizations
+      // are enabled. https://github.com/apple/swift-protobuf/issues/1034 and
+      // https://github.com/apple/swift-protobuf/issues/1182
       if !_storage._cardUuid.isEmpty {
         try visitor.visitSingularBytesField(value: _storage._cardUuid, fieldNumber: 1)
       }
@@ -337,6 +409,9 @@ extension nfc_card_item: SwiftProtobuf.Message, SwiftProtobuf._MessageImplementa
       if !_storage._issuerName.isEmpty {
         try visitor.visitSingularBytesField(value: _storage._issuerName, fieldNumber: 17)
       }
+      try { if let v = _storage._setDefaultScript {
+        try visitor.visitSingularMessageField(value: v, fieldNumber: 18)
+      } }()
     }
     try unknownFields.traverse(visitor: &visitor)
   }
@@ -363,6 +438,7 @@ extension nfc_card_item: SwiftProtobuf.Message, SwiftProtobuf._MessageImplementa
         if _storage._tokenExpiry != rhs_storage._tokenExpiry {return false}
         if _storage._dsrpCapable != rhs_storage._dsrpCapable {return false}
         if _storage._issuerName != rhs_storage._issuerName {return false}
+        if _storage._setDefaultScript != rhs_storage._setDefaultScript {return false}
         return true
       }
       if !storagesAreEqual {return false}

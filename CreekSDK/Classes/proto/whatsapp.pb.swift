@@ -26,48 +26,149 @@ public struct protocol_ios_whatsapp_operate: @unchecked Sendable {
   // `Message` and `Message+*Additions` files in the SwiftProtobuf library for
   // methods supported on all messages.
 
-  ///发起方
-  public var operate: tran_direction_type = .watchTran
+  /// 报文发起方。WATCH_TRAN=0，APP_TRAN=1
+  public var operate: tran_direction_type {
+    get {return _storage._operate}
+    set {_uniqueStorage()._operate = newValue}
+  }
 
   ///操作类型
-  public var operationType: whatsapp_operation_type = .operationNull
+  public var operationType: whatsapp_operation_type {
+    get {return _storage._operationType}
+    set {_uniqueStorage()._operationType = newValue}
+  }
 
   ///WhatsApp当前状态(app下发,BLE重连后须重推)
-  public var iosWhatsappState: ios_whatsapp_status_type = .notLoggedIn
+  public var iosWhatsappState: ios_whatsapp_status_type {
+    get {return _storage._iosWhatsappState}
+    set {_uniqueStorage()._iosWhatsappState = newValue}
+  }
 
   ///绑定链接->以二维码的形式显示(app下发)
-  public var whatsappLinking: Data = Data()
+  public var whatsappLinking: Data {
+    get {return _storage._whatsappLinking}
+    set {_uniqueStorage()._whatsappLinking = newValue}
+  }
 
   ///有效时间 单位(s)
-  public var linkValidityPeriod: UInt32 = 0
+  public var linkValidityPeriod: UInt32 {
+    get {return _storage._linkValidityPeriod}
+    set {_uniqueStorage()._linkValidityPeriod = newValue}
+  }
 
-  ///联系人lid(单聊JID,如"1234567890@s.whatsapp.net";预留群JID后缀)
-  public var contactLid: Data = Data()
+  /// 单聊联系人 LID，例如 "1234567890@s.whatsapp.net"。最多 63 字节，预留群 JID 后缀。OPERATION_RECORD_ERROR 省略
+  public var contactLid: Data {
+    get {return _storage._contactLid}
+    set {_uniqueStorage()._contactLid = newValue}
+  }
 
   ///联系人显示名(推送消息时app下发)
-  public var contactName: Data = Data()
+  public var contactName: Data {
+    get {return _storage._contactName}
+    set {_uniqueStorage()._contactName = newValue}
+  }
 
-  ///发送内容(手表回复正文/推送的消息正文)
-  public var sendContent: Data = Data()
+  /// 文字正文或媒体占位说明，UTF-8。原声音频走文件通道
+  public var sendContent: Data {
+    get {return _storage._sendContent}
+    set {_uniqueStorage()._sendContent = newValue}
+  }
 
-  ///发送结果 true发送成功 false发送失败
-  public var sendResult: Bool = false
+  /// 文字沿原结果和回显流程。原声仅 SENT 为 true，其余根据 send_state 处理
+  public var sendResult: Bool {
+    get {return _storage._sendResult}
+    set {_uniqueStorage()._sendResult = newValue}
+  }
 
-  ///推送消息时间戳(unix秒)
-  public var msgTimestamp: UInt32 = 0
+  /// PUSH 与原声 SENT 的原始消息时间，Unix 秒
+  public var msgTimestamp: UInt32 {
+    get {return _storage._msgTimestamp}
+    set {_uniqueStorage()._msgTimestamp = newValue}
+  }
 
   ///登录账户名(app随LOGIN_SUCCESSFUL状态下发,退出页显示)
-  public var accountName: Data = Data()
+  public var accountName: Data {
+    get {return _storage._accountName}
+    set {_uniqueStorage()._accountName = newValue}
+  }
 
-  ///消息方向(仅PUSH_MSG有效,见wa_msg_direction)
-  public var msgDirection: wa_msg_direction = .msgIn
+  /// PUSH 和原声 SENT 的消息方向。原声 SENT 填 MSG_OUT
+  public var msgDirection: wa_msg_direction {
+    get {return _storage._msgDirection}
+    set {_uniqueStorage()._msgDirection = newValue}
+  }
 
-  ///PUSH_MSG原生消息ID,不透明字节串,最多64字节;空=旧SDK
-  public var msgID: Data = Data()
+  /// WhatsApp 原生消息 ID，最多 64 字节。原声 PUSH/SENT、GET/STOP、媒体占位和带到期时间的 PUSH 必填
+  public var msgID: Data {
+    get {return _storage._msgID}
+    set {_uniqueStorage()._msgID = newValue}
+  }
+
+  /// SEND/PUSH 及语音发送结果的消息类型。媒体占位类型仅用于 APP 下发的 PUSH_MSG。GET/STOP 按 operation_type 处理，可不填。
+  public var msgType: wa_msg_type {
+    get {return _storage._msgType}
+    set {_uniqueStorage()._msgType = newValue}
+  }
+
+  /// 16 个原始字节，整体非全零。原声 SEND 及其结果、可关联的本人 PUSH 和 OPERATION_RECORD_ERROR 使用原录音 ID
+  public var recordID: Data {
+    get {return _storage._recordID}
+    set {_uniqueStorage()._recordID = newValue}
+  }
+
+  /// 新增：仅VOICE的SEND_MSG回复使用；TEXT保持原send_result与回显流程
+  public var sendState: wa_voice_send_state {
+    get {return _storage._sendState}
+    set {_uniqueStorage()._sendState = newValue}
+  }
+
+  /// 语音业务错误。OPERATION_RECORD_ERROR 必须为非零，原声发送结果结合 send_state 判断
+  public var errorCode: wa_voice_error {
+    get {return _storage._errorCode}
+    set {_uniqueStorage()._errorCode = newValue}
+  }
+
+  /// 新增：手表生成的16字节原始编号，整体非全零，允许部分字节为0；GET/STOP及回复必填，同次重试不换，重听换新
+  public var playID: Data {
+    get {return _storage._playID}
+    set {_uniqueStorage()._playID = newValue}
+  }
+
+  /// 新增：语音PUSH及SENT的有效时长，单位毫秒，不含补零；PUSH暂未知可为0
+  public var durationMs: UInt32 {
+    get {return _storage._durationMs}
+    set {_uniqueStorage()._durationMs = newValue}
+  }
+
+  /// SDK能力声明：仅APP的LINK/QUERY_STATE状态回复有效；每次均携带。1=完整支持本版语音流程；缺失/0/未知版本关闭新流程，保留旧转文字。不是AI功能表version。
+  public var voiceProtocolVersion: UInt32 {
+    get {return _storage._voiceProtocolVersion}
+    set {_uniqueStorage()._voiceProtocolVersion = newValue}
+  }
+
+  /// APP 下发的消息绝对到期时间（UTC Unix 秒），用于 PUSH_MSG 和 VOICE 的 SEND_MSG 成功回包（SENT）。0 或省略表示无到期时间。
+  public var expiresAt: UInt32 {
+    get {return _storage._expiresAt}
+    set {_uniqueStorage()._expiresAt = newValue}
+  }
+
+  /// 仅 WATCH 的 RECORD_CONTROL 填 true，使用同包 record_id 启动识别。
+  public var requestTranscription: Bool {
+    get {return _storage._requestTranscription}
+    set {_uniqueStorage()._requestTranscription = newValue}
+  }
+
+  /// TEXT 发送请求 ID，16 个原始字节且整体非全零；结果和自发回显原样回带
+  public var sendRequestID: Data {
+    get {return _storage._sendRequestID}
+    set {_uniqueStorage()._sendRequestID = newValue}
+  }
 
   public var unknownFields = SwiftProtobuf.UnknownStorage()
 
   public init() {}
+
+  fileprivate var _storage = _StorageClass.defaultInstance
 }
 
 // MARK: - Code below here is support for the SwiftProtobuf runtime.
@@ -88,89 +189,233 @@ extension protocol_ios_whatsapp_operate: SwiftProtobuf.Message, SwiftProtobuf._M
     11: .standard(proto: "account_name"),
     12: .standard(proto: "msg_direction"),
     13: .standard(proto: "msg_id"),
+    14: .standard(proto: "msg_type"),
+    15: .standard(proto: "record_id"),
+    16: .standard(proto: "send_state"),
+    17: .standard(proto: "error_code"),
+    18: .standard(proto: "play_id"),
+    19: .standard(proto: "duration_ms"),
+    20: .standard(proto: "voice_protocol_version"),
+    21: .standard(proto: "expires_at"),
+    22: .standard(proto: "request_transcription"),
+    23: .standard(proto: "send_request_id"),
   ]
 
+  fileprivate class _StorageClass {
+    var _operate: tran_direction_type = .watchTran
+    var _operationType: whatsapp_operation_type = .operationNull
+    var _iosWhatsappState: ios_whatsapp_status_type = .notLoggedIn
+    var _whatsappLinking: Data = Data()
+    var _linkValidityPeriod: UInt32 = 0
+    var _contactLid: Data = Data()
+    var _contactName: Data = Data()
+    var _sendContent: Data = Data()
+    var _sendResult: Bool = false
+    var _msgTimestamp: UInt32 = 0
+    var _accountName: Data = Data()
+    var _msgDirection: wa_msg_direction = .msgIn
+    var _msgID: Data = Data()
+    var _msgType: wa_msg_type = .text
+    var _recordID: Data = Data()
+    var _sendState: wa_voice_send_state = .waVoiceSendUnspecified
+    var _errorCode: wa_voice_error = .none
+    var _playID: Data = Data()
+    var _durationMs: UInt32 = 0
+    var _voiceProtocolVersion: UInt32 = 0
+    var _expiresAt: UInt32 = 0
+    var _requestTranscription: Bool = false
+    var _sendRequestID: Data = Data()
+
+    #if swift(>=5.10)
+      // This property is used as the initial default value for new instances of the type.
+      // The type itself is protecting the reference to its storage via CoW semantics.
+      // This will force a copy to be made of this reference when the first mutation occurs;
+      // hence, it is safe to mark this as `nonisolated(unsafe)`.
+      static nonisolated(unsafe) let defaultInstance = _StorageClass()
+    #else
+      static let defaultInstance = _StorageClass()
+    #endif
+
+    private init() {}
+
+    init(copying source: _StorageClass) {
+      _operate = source._operate
+      _operationType = source._operationType
+      _iosWhatsappState = source._iosWhatsappState
+      _whatsappLinking = source._whatsappLinking
+      _linkValidityPeriod = source._linkValidityPeriod
+      _contactLid = source._contactLid
+      _contactName = source._contactName
+      _sendContent = source._sendContent
+      _sendResult = source._sendResult
+      _msgTimestamp = source._msgTimestamp
+      _accountName = source._accountName
+      _msgDirection = source._msgDirection
+      _msgID = source._msgID
+      _msgType = source._msgType
+      _recordID = source._recordID
+      _sendState = source._sendState
+      _errorCode = source._errorCode
+      _playID = source._playID
+      _durationMs = source._durationMs
+      _voiceProtocolVersion = source._voiceProtocolVersion
+      _expiresAt = source._expiresAt
+      _requestTranscription = source._requestTranscription
+      _sendRequestID = source._sendRequestID
+    }
+  }
+
+  fileprivate mutating func _uniqueStorage() -> _StorageClass {
+    if !isKnownUniquelyReferenced(&_storage) {
+      _storage = _StorageClass(copying: _storage)
+    }
+    return _storage
+  }
+
   public mutating func decodeMessage<D: SwiftProtobuf.Decoder>(decoder: inout D) throws {
-    while let fieldNumber = try decoder.nextFieldNumber() {
-      // The use of inline closures is to circumvent an issue where the compiler
-      // allocates stack space for every case branch when no optimizations are
-      // enabled. https://github.com/apple/swift-protobuf/issues/1034
-      switch fieldNumber {
-      case 1: try { try decoder.decodeSingularEnumField(value: &self.operate) }()
-      case 2: try { try decoder.decodeSingularEnumField(value: &self.operationType) }()
-      case 3: try { try decoder.decodeSingularEnumField(value: &self.iosWhatsappState) }()
-      case 4: try { try decoder.decodeSingularBytesField(value: &self.whatsappLinking) }()
-      case 5: try { try decoder.decodeSingularUInt32Field(value: &self.linkValidityPeriod) }()
-      case 6: try { try decoder.decodeSingularBytesField(value: &self.contactLid) }()
-      case 7: try { try decoder.decodeSingularBytesField(value: &self.contactName) }()
-      case 8: try { try decoder.decodeSingularBytesField(value: &self.sendContent) }()
-      case 9: try { try decoder.decodeSingularBoolField(value: &self.sendResult) }()
-      case 10: try { try decoder.decodeSingularUInt32Field(value: &self.msgTimestamp) }()
-      case 11: try { try decoder.decodeSingularBytesField(value: &self.accountName) }()
-      case 12: try { try decoder.decodeSingularEnumField(value: &self.msgDirection) }()
-      case 13: try { try decoder.decodeSingularBytesField(value: &self.msgID) }()
-      default: break
+    _ = _uniqueStorage()
+    try withExtendedLifetime(_storage) { (_storage: _StorageClass) in
+      while let fieldNumber = try decoder.nextFieldNumber() {
+        // The use of inline closures is to circumvent an issue where the compiler
+        // allocates stack space for every case branch when no optimizations are
+        // enabled. https://github.com/apple/swift-protobuf/issues/1034
+        switch fieldNumber {
+        case 1: try { try decoder.decodeSingularEnumField(value: &_storage._operate) }()
+        case 2: try { try decoder.decodeSingularEnumField(value: &_storage._operationType) }()
+        case 3: try { try decoder.decodeSingularEnumField(value: &_storage._iosWhatsappState) }()
+        case 4: try { try decoder.decodeSingularBytesField(value: &_storage._whatsappLinking) }()
+        case 5: try { try decoder.decodeSingularUInt32Field(value: &_storage._linkValidityPeriod) }()
+        case 6: try { try decoder.decodeSingularBytesField(value: &_storage._contactLid) }()
+        case 7: try { try decoder.decodeSingularBytesField(value: &_storage._contactName) }()
+        case 8: try { try decoder.decodeSingularBytesField(value: &_storage._sendContent) }()
+        case 9: try { try decoder.decodeSingularBoolField(value: &_storage._sendResult) }()
+        case 10: try { try decoder.decodeSingularUInt32Field(value: &_storage._msgTimestamp) }()
+        case 11: try { try decoder.decodeSingularBytesField(value: &_storage._accountName) }()
+        case 12: try { try decoder.decodeSingularEnumField(value: &_storage._msgDirection) }()
+        case 13: try { try decoder.decodeSingularBytesField(value: &_storage._msgID) }()
+        case 14: try { try decoder.decodeSingularEnumField(value: &_storage._msgType) }()
+        case 15: try { try decoder.decodeSingularBytesField(value: &_storage._recordID) }()
+        case 16: try { try decoder.decodeSingularEnumField(value: &_storage._sendState) }()
+        case 17: try { try decoder.decodeSingularEnumField(value: &_storage._errorCode) }()
+        case 18: try { try decoder.decodeSingularBytesField(value: &_storage._playID) }()
+        case 19: try { try decoder.decodeSingularUInt32Field(value: &_storage._durationMs) }()
+        case 20: try { try decoder.decodeSingularUInt32Field(value: &_storage._voiceProtocolVersion) }()
+        case 21: try { try decoder.decodeSingularUInt32Field(value: &_storage._expiresAt) }()
+        case 22: try { try decoder.decodeSingularBoolField(value: &_storage._requestTranscription) }()
+        case 23: try { try decoder.decodeSingularBytesField(value: &_storage._sendRequestID) }()
+        default: break
+        }
       }
     }
   }
 
   public func traverse<V: SwiftProtobuf.Visitor>(visitor: inout V) throws {
-    if self.operate != .watchTran {
-      try visitor.visitSingularEnumField(value: self.operate, fieldNumber: 1)
-    }
-    if self.operationType != .operationNull {
-      try visitor.visitSingularEnumField(value: self.operationType, fieldNumber: 2)
-    }
-    if self.iosWhatsappState != .notLoggedIn {
-      try visitor.visitSingularEnumField(value: self.iosWhatsappState, fieldNumber: 3)
-    }
-    if !self.whatsappLinking.isEmpty {
-      try visitor.visitSingularBytesField(value: self.whatsappLinking, fieldNumber: 4)
-    }
-    if self.linkValidityPeriod != 0 {
-      try visitor.visitSingularUInt32Field(value: self.linkValidityPeriod, fieldNumber: 5)
-    }
-    if !self.contactLid.isEmpty {
-      try visitor.visitSingularBytesField(value: self.contactLid, fieldNumber: 6)
-    }
-    if !self.contactName.isEmpty {
-      try visitor.visitSingularBytesField(value: self.contactName, fieldNumber: 7)
-    }
-    if !self.sendContent.isEmpty {
-      try visitor.visitSingularBytesField(value: self.sendContent, fieldNumber: 8)
-    }
-    if self.sendResult != false {
-      try visitor.visitSingularBoolField(value: self.sendResult, fieldNumber: 9)
-    }
-    if self.msgTimestamp != 0 {
-      try visitor.visitSingularUInt32Field(value: self.msgTimestamp, fieldNumber: 10)
-    }
-    if !self.accountName.isEmpty {
-      try visitor.visitSingularBytesField(value: self.accountName, fieldNumber: 11)
-    }
-    if self.msgDirection != .msgIn {
-      try visitor.visitSingularEnumField(value: self.msgDirection, fieldNumber: 12)
-    }
-    if !self.msgID.isEmpty {
-      try visitor.visitSingularBytesField(value: self.msgID, fieldNumber: 13)
+    try withExtendedLifetime(_storage) { (_storage: _StorageClass) in
+      if _storage._operate != .watchTran {
+        try visitor.visitSingularEnumField(value: _storage._operate, fieldNumber: 1)
+      }
+      if _storage._operationType != .operationNull {
+        try visitor.visitSingularEnumField(value: _storage._operationType, fieldNumber: 2)
+      }
+      if _storage._iosWhatsappState != .notLoggedIn {
+        try visitor.visitSingularEnumField(value: _storage._iosWhatsappState, fieldNumber: 3)
+      }
+      if !_storage._whatsappLinking.isEmpty {
+        try visitor.visitSingularBytesField(value: _storage._whatsappLinking, fieldNumber: 4)
+      }
+      if _storage._linkValidityPeriod != 0 {
+        try visitor.visitSingularUInt32Field(value: _storage._linkValidityPeriod, fieldNumber: 5)
+      }
+      if !_storage._contactLid.isEmpty {
+        try visitor.visitSingularBytesField(value: _storage._contactLid, fieldNumber: 6)
+      }
+      if !_storage._contactName.isEmpty {
+        try visitor.visitSingularBytesField(value: _storage._contactName, fieldNumber: 7)
+      }
+      if !_storage._sendContent.isEmpty {
+        try visitor.visitSingularBytesField(value: _storage._sendContent, fieldNumber: 8)
+      }
+      if _storage._sendResult != false {
+        try visitor.visitSingularBoolField(value: _storage._sendResult, fieldNumber: 9)
+      }
+      if _storage._msgTimestamp != 0 {
+        try visitor.visitSingularUInt32Field(value: _storage._msgTimestamp, fieldNumber: 10)
+      }
+      if !_storage._accountName.isEmpty {
+        try visitor.visitSingularBytesField(value: _storage._accountName, fieldNumber: 11)
+      }
+      if _storage._msgDirection != .msgIn {
+        try visitor.visitSingularEnumField(value: _storage._msgDirection, fieldNumber: 12)
+      }
+      if !_storage._msgID.isEmpty {
+        try visitor.visitSingularBytesField(value: _storage._msgID, fieldNumber: 13)
+      }
+      if _storage._msgType != .text {
+        try visitor.visitSingularEnumField(value: _storage._msgType, fieldNumber: 14)
+      }
+      if !_storage._recordID.isEmpty {
+        try visitor.visitSingularBytesField(value: _storage._recordID, fieldNumber: 15)
+      }
+      if _storage._sendState != .waVoiceSendUnspecified {
+        try visitor.visitSingularEnumField(value: _storage._sendState, fieldNumber: 16)
+      }
+      if _storage._errorCode != .none {
+        try visitor.visitSingularEnumField(value: _storage._errorCode, fieldNumber: 17)
+      }
+      if !_storage._playID.isEmpty {
+        try visitor.visitSingularBytesField(value: _storage._playID, fieldNumber: 18)
+      }
+      if _storage._durationMs != 0 {
+        try visitor.visitSingularUInt32Field(value: _storage._durationMs, fieldNumber: 19)
+      }
+      if _storage._voiceProtocolVersion != 0 {
+        try visitor.visitSingularUInt32Field(value: _storage._voiceProtocolVersion, fieldNumber: 20)
+      }
+      if _storage._expiresAt != 0 {
+        try visitor.visitSingularUInt32Field(value: _storage._expiresAt, fieldNumber: 21)
+      }
+      if _storage._requestTranscription != false {
+        try visitor.visitSingularBoolField(value: _storage._requestTranscription, fieldNumber: 22)
+      }
+      if !_storage._sendRequestID.isEmpty {
+        try visitor.visitSingularBytesField(value: _storage._sendRequestID, fieldNumber: 23)
+      }
     }
     try unknownFields.traverse(visitor: &visitor)
   }
 
   public static func ==(lhs: protocol_ios_whatsapp_operate, rhs: protocol_ios_whatsapp_operate) -> Bool {
-    if lhs.operate != rhs.operate {return false}
-    if lhs.operationType != rhs.operationType {return false}
-    if lhs.iosWhatsappState != rhs.iosWhatsappState {return false}
-    if lhs.whatsappLinking != rhs.whatsappLinking {return false}
-    if lhs.linkValidityPeriod != rhs.linkValidityPeriod {return false}
-    if lhs.contactLid != rhs.contactLid {return false}
-    if lhs.contactName != rhs.contactName {return false}
-    if lhs.sendContent != rhs.sendContent {return false}
-    if lhs.sendResult != rhs.sendResult {return false}
-    if lhs.msgTimestamp != rhs.msgTimestamp {return false}
-    if lhs.accountName != rhs.accountName {return false}
-    if lhs.msgDirection != rhs.msgDirection {return false}
-    if lhs.msgID != rhs.msgID {return false}
+    if lhs._storage !== rhs._storage {
+      let storagesAreEqual: Bool = withExtendedLifetime((lhs._storage, rhs._storage)) { (_args: (_StorageClass, _StorageClass)) in
+        let _storage = _args.0
+        let rhs_storage = _args.1
+        if _storage._operate != rhs_storage._operate {return false}
+        if _storage._operationType != rhs_storage._operationType {return false}
+        if _storage._iosWhatsappState != rhs_storage._iosWhatsappState {return false}
+        if _storage._whatsappLinking != rhs_storage._whatsappLinking {return false}
+        if _storage._linkValidityPeriod != rhs_storage._linkValidityPeriod {return false}
+        if _storage._contactLid != rhs_storage._contactLid {return false}
+        if _storage._contactName != rhs_storage._contactName {return false}
+        if _storage._sendContent != rhs_storage._sendContent {return false}
+        if _storage._sendResult != rhs_storage._sendResult {return false}
+        if _storage._msgTimestamp != rhs_storage._msgTimestamp {return false}
+        if _storage._accountName != rhs_storage._accountName {return false}
+        if _storage._msgDirection != rhs_storage._msgDirection {return false}
+        if _storage._msgID != rhs_storage._msgID {return false}
+        if _storage._msgType != rhs_storage._msgType {return false}
+        if _storage._recordID != rhs_storage._recordID {return false}
+        if _storage._sendState != rhs_storage._sendState {return false}
+        if _storage._errorCode != rhs_storage._errorCode {return false}
+        if _storage._playID != rhs_storage._playID {return false}
+        if _storage._durationMs != rhs_storage._durationMs {return false}
+        if _storage._voiceProtocolVersion != rhs_storage._voiceProtocolVersion {return false}
+        if _storage._expiresAt != rhs_storage._expiresAt {return false}
+        if _storage._requestTranscription != rhs_storage._requestTranscription {return false}
+        if _storage._sendRequestID != rhs_storage._sendRequestID {return false}
+        return true
+      }
+      if !storagesAreEqual {return false}
+    }
     if lhs.unknownFields != rhs.unknownFields {return false}
     return true
   }
