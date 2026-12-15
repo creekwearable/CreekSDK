@@ -1,8 +1,11 @@
 PODS:
   - CreekSDK (0.1.101):
+    - IDOSDK-full (>= 4.5.12)
     - MicrosoftCognitiveServicesSpeech-iOS
     - SwiftProtobuf (~> 1.25.2)
   - CropViewController (3.1.1)
+  - IDOSDK-full (4.5.12):
+    - ZIPFoundation (~> 0.9.19)
   - MBProgressHUD (1.2.0)
   - MicrosoftCognitiveServicesSpeech-iOS (1.47.0)
   - SnapKit (5.7.1)
@@ -18,6 +21,7 @@ PODS:
 DEPENDENCIES:
   - CreekSDK (from `../`)
   - CropViewController
+  - IDOSDK-full (from `https://github.com/idoosmart/ios_sdk_full.git`, tag `4.5.12`)
   - MBProgressHUD
   - SnapKit
   - Toast-Swift
@@ -38,10 +42,19 @@ SPEC REPOS:
 EXTERNAL SOURCES:
   CreekSDK:
     :path: "../"
+  IDOSDK-full:
+    :git: https://github.com/idoosmart/ios_sdk_full.git
+    :tag: 4.5.12
+
+CHECKOUT OPTIONS:
+  IDOSDK-full:
+    :git: https://github.com/idoosmart/ios_sdk_full.git
+    :tag: 4.5.12
 
 SPEC CHECKSUMS:
-  CreekSDK: 5eebfb8468d92df133564163489d22491b7c8187
+  CreekSDK: e22f3ee42cc2cb70cbb00cc791f3d15323d4b74f
   CropViewController: af08195d81dc2b8e5778b1361c03986c2f0b50f9
+  IDOSDK-full: 64c40bb1a9a1d5822e752d7f7f3f0f8a4057f40b
   MBProgressHUD: 3ee5efcc380f6a79a7cc9b363dd669c5e1ae7406
   MicrosoftCognitiveServicesSpeech-iOS: c5f34dacbd69f7a28218c206aae757f5e2598606
   SnapKit: d612e99e678a2d3b95bf60b0705ed0a35c03484a
@@ -50,6 +63,6 @@ SPEC CHECKSUMS:
   TZImagePickerController: 456f470b5dea97b37226ec7a694994a8663340b2
   ZIPFoundation: dfd3d681c4053ff7e2f7350bc4e53b5dba3f5351
 
-PODFILE CHECKSUM: 12e28926e161338c00a61ede009868891ff21063
+PODFILE CHECKSUM: ad80c98dfc81ef6ff423aaa475049e4ec821de7d
 
 COCOAPODS: 1.16.2

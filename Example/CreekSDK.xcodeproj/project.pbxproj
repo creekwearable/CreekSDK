@@ -7,183 +7,45 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		0702F1B02BBA59BF00712684 /* ProtoExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0702F1AF2BBA59BF00712684 /* ProtoExtension.swift */; };
-		071814242F90C39B00992A74 /* TemperatureModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 071814232F90C39B00992A74 /* TemperatureModel.swift */; };
-		07266BF32DACF260000F8BED /* findphone.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BCA2DACF260000F8BED /* findphone.pb.swift */; };
-		07266BF42DACF260000F8BED /* sensor.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BDE2DACF260000F8BED /* sensor.pb.swift */; };
-		07266BF52DACF260000F8BED /* skill.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BDF2DACF260000F8BED /* skill.pb.swift */; };
-		07266BF62DACF260000F8BED /* language.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BD22DACF260000F8BED /* language.pb.swift */; };
-		07266BF72DACF260000F8BED /* alarm.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BB92DACF260000F8BED /* alarm.pb.swift */; };
-		07266BF82DACF260000F8BED /* disturb.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BC72DACF260000F8BED /* disturb.pb.swift */; };
-		07266BF92DACF260000F8BED /* healthsnapshot.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BD02DACF260000F8BED /* healthsnapshot.pb.swift */; };
-		07266BFA2DACF260000F8BED /* standing.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BE32DACF260000F8BED /* standing.pb.swift */; };
-		07266BFB2DACF260000F8BED /* watchdial.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BEB2DACF260000F8BED /* watchdial.pb.swift */; };
-		07266BFC2DACF260000F8BED /* appSleep.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BBE2DACF260000F8BED /* appSleep.pb.swift */; };
-		07266BFD2DACF260000F8BED /* font.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BCC2DACF260000F8BED /* font.pb.swift */; };
-		07266BFE2DACF260000F8BED /* morning.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BD72DACF260000F8BED /* morning.pb.swift */; };
-		07266BFF2DACF260000F8BED /* time.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BE62DACF260000F8BED /* time.pb.swift */; };
-		07266C002DACF260000F8BED /* call.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BC22DACF260000F8BED /* call.pb.swift */; };
-		07266C012DACF260000F8BED /* wtm.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BF22DACF260000F8BED /* wtm.pb.swift */; };
-		07266C022DACF260000F8BED /* mtu.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BD82DACF260000F8BED /* mtu.pb.swift */; };
-		07266C032DACF260000F8BED /* sportPrescription.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BE22DACF260000F8BED /* sportPrescription.pb.swift */; };
-		07266C042DACF260000F8BED /* appTable.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BBF2DACF260000F8BED /* appTable.pb.swift */; };
-		07266C052DACF260000F8BED /* update.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BE82DACF260000F8BED /* update.pb.swift */; };
-		07266C062DACF260000F8BED /* contacts.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BC42DACF260000F8BED /* contacts.pb.swift */; };
-		07266C072DACF260000F8BED /* deviceinfo.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BC62DACF260000F8BED /* deviceinfo.pb.swift */; };
-		07266C082DACF260000F8BED /* contactssos.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BC52DACF260000F8BED /* contactssos.pb.swift */; };
-		07266C092DACF260000F8BED /* appList.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BBD2DACF260000F8BED /* appList.pb.swift */; };
-		07266C0A2DACF260000F8BED /* focus.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BCB2DACF260000F8BED /* focus.pb.swift */; };
-		07266C0B2DACF260000F8BED /* menstrual.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BD42DACF260000F8BED /* menstrual.pb.swift */; };
-		07266C0C2DACF260000F8BED /* sport.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BE12DACF260000F8BED /* sport.pb.swift */; };
-		07266C0D2DACF260000F8BED /* hotKey.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BD12DACF260000F8BED /* hotKey.pb.swift */; };
-		07266C0E2DACF260000F8BED /* monitor.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BD62DACF260000F8BED /* monitor.pb.swift */; };
-		07266C0F2DACF260000F8BED /* weather.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BF02DACF260000F8BED /* weather.pb.swift */; };
-		07266C102DACF260000F8BED /* applets.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BBC2DACF260000F8BED /* applets.pb.swift */; };
-		07266C112DACF260000F8BED /* log.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BD32DACF260000F8BED /* log.pb.swift */; };
-		07266C122DACF260000F8BED /* watchdirection.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BEC2DACF260000F8BED /* watchdirection.pb.swift */; };
-		07266C132DACF260000F8BED /* wordtime.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BF12DACF260000F8BED /* wordtime.pb.swift */; };
-		07266C142DACF260000F8BED /* event.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BC92DACF260000F8BED /* event.pb.swift */; };
-		07266C152DACF260000F8BED /* binding.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BC02DACF260000F8BED /* binding.pb.swift */; };
-		07266C162DACF260000F8BED /* card.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BC32DACF260000F8BED /* card.pb.swift */; };
-		07266C172DACF260000F8BED /* healthhead.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BCF2DACF260000F8BED /* healthhead.pb.swift */; };
-		07266C182DACF260000F8BED /* message.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BD52DACF260000F8BED /* message.pb.swift */; };
-		07266C192DACF260000F8BED /* watchSensor.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BED2DACF260000F8BED /* watchSensor.pb.swift */; };
-		07266C1A2DACF260000F8BED /* gesture.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BCD2DACF260000F8BED /* gesture.pb.swift */; };
-		07266C1B2DACF260000F8BED /* alipay.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BBB2DACF260000F8BED /* alipay.pb.swift */; };
-		07266C1C2DACF260000F8BED /* enums.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BC82DACF260000F8BED /* enums.pb.swift */; };
-		07266C1D2DACF260000F8BED /* music.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BD92DACF260000F8BED /* music.pb.swift */; };
-		07266C1E2DACF260000F8BED /* userinfo.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BE92DACF260000F8BED /* userinfo.pb.swift */; };
-		07266C1F2DACF260000F8BED /* voice.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BEA2DACF260000F8BED /* voice.pb.swift */; };
-		07266C202DACF260000F8BED /* tracking.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BE72DACF260000F8BED /* tracking.pb.swift */; };
-		07266C212DACF260000F8BED /* schedule.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BDC2DACF260000F8BED /* schedule.pb.swift */; };
-		07266C222DACF260000F8BED /* alexa.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BBA2DACF260000F8BED /* alexa.pb.swift */; };
-		07266C232DACF260000F8BED /* waterMonitor.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BEF2DACF260000F8BED /* waterMonitor.pb.swift */; };
-		07266C242DACF260000F8BED /* system.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BE42DACF260000F8BED /* system.pb.swift */; };
-		07266C252DACF260000F8BED /* sleepMonitor.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BE02DACF260000F8BED /* sleepMonitor.pb.swift */; };
-		07266C262DACF260000F8BED /* calendar.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BC12DACF260000F8BED /* calendar.pb.swift */; };
-		07266C272DACF260000F8BED /* table.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BE52DACF260000F8BED /* table.pb.swift */; };
-		07266C282DACF260000F8BED /* waterAssistant.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BEE2DACF260000F8BED /* waterAssistant.pb.swift */; };
-		07266C292DACF260000F8BED /* health.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BCE2DACF260000F8BED /* health.pb.swift */; };
-		07266C2A2DACF260000F8BED /* ring.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BDB2DACF260000F8BED /* ring.pb.swift */; };
-		07266C2B2DACF260000F8BED /* screen.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BDD2DACF260000F8BED /* screen.pb.swift */; };
-		07266C2C2DACF260000F8BED /* pspkey.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266BDA2DACF260000F8BED /* pspkey.pb.swift */; };
-		07266C2E2DACFDEB000F8BED /* MusicModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266C2D2DACFDEB000F8BED /* MusicModel.swift */; };
-		07266C302DAD01DE000F8BED /* CourseModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266C2F2DAD01DE000F8BED /* CourseModel.swift */; };
 		07266C322DAD0575000F8BED /* LogViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266C312DAD0575000F8BED /* LogViewController.swift */; };
 		07266C342DAD1CAB000F8BED /* MusicViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266C332DAD1CAB000F8BED /* MusicViewController.swift */; };
-		07266C362DAF60F0000F8BED /* geo.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266C352DAF60F0000F8BED /* geo.pb.swift */; };
 		07266C382DAF64DA000F8BED /* SportCourseViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266C372DAF64DA000F8BED /* SportCourseViewController.swift */; };
 		07266C3A2DAFBBB4000F8BED /* RouteViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266C392DAFBBB4000F8BED /* RouteViewController.swift */; };
 		07266C3E2DAFEA29000F8BED /* OTAViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07266C3D2DAFEA29000F8BED /* OTAViewController.swift */; };
-		072B823A2EAA19A40093F88C /* RespiratoryModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 072B82392EAA19A40093F88C /* RespiratoryModel.swift */; };
-		072D41952C5BC62E00B1FB98 /* ContactsIconModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 072D41942C5BC62E00B1FB98 /* ContactsIconModel.swift */; };
 		072D41972C5C8FD500B1FB98 /* add.png in Resources */ = {isa = PBXBuildFile; fileRef = 072D41962C5C8FD500B1FB98 /* add.png */; };
-		0731EDEB2F1676F500092E00 /* exerciseSupport.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0731EDE92F1676F500092E00 /* exerciseSupport.pb.swift */; };
-		0731EDEC2F1676F500092E00 /* exerciseTarget.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0731EDEA2F1676F500092E00 /* exerciseTarget.pb.swift */; };
-		07322F9A2EBDF103003CD42C /* healthRealtime.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07322F992EBDF103003CD42C /* healthRealtime.pb.swift */; };
-		073C0BFA2F30A7950081A4A2 /* motorPreview.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 073C0BF82F30A7950081A4A2 /* motorPreview.pb.swift */; };
-		073C0BFB2F30A7950081A4A2 /* onekeyMeasure.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 073C0BF92F30A7950081A4A2 /* onekeyMeasure.pb.swift */; };
-		073D059E2E30DA7F00F000B3 /* GoalsModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 073D059D2E30DA7F00F000B3 /* GoalsModel.swift */; };
-		073D05E92E3A2AD700F000B3 /* activeOta.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 073D05E72E3A2AD700F000B3 /* activeOta.pb.swift */; };
-		073D05EA2E3A2AD700F000B3 /* zsWeather.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 073D05E82E3A2AD700F000B3 /* zsWeather.pb.swift */; };
-		073DE4A32E12DBD900FA2B97 /* netWork.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 073DE4A22E12DBD900FA2B97 /* netWork.pb.swift */; };
 		073DE4B92E1B6C8A00FA2B97 /* DialVideoViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 073DE4B82E1B6C8A00FA2B97 /* DialVideoViewController.swift */; };
 		073DE4BD2E1BE00000FA2B97 /* video.zip in Resources */ = {isa = PBXBuildFile; fileRef = 073DE4BC2E1BE00000FA2B97 /* video.zip */; };
 		073E04C32C19801A009EA116 /* CW06G_TITAD101_01.zip in Resources */ = {isa = PBXBuildFile; fileRef = 073E04C22C198019009EA116 /* CW06G_TITAD101_01.zip */; };
-		073FD2462E5D548A00652FCF /* cardioFitness.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 073FD2432E5D548A00652FCF /* cardioFitness.pb.swift */; };
-		073FD2472E5D548A00652FCF /* bloodPressure.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 073FD2422E5D548A00652FCF /* bloodPressure.pb.swift */; };
-		073FD2482E5D548A00652FCF /* ephemeris.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 073FD2442E5D548A00652FCF /* ephemeris.pb.swift */; };
-		073FD2492E5D548A00652FCF /* medicine.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 073FD2452E5D548A00652FCF /* medicine.pb.swift */; };
-		0740E3262FC42C5B00B8DB36 /* distanceAdjust.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0740E3222FC42C5B00B8DB36 /* distanceAdjust.pb.swift */; };
-		0740E3272FC42C5B00B8DB36 /* routeNavigationSwitch.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0740E3252FC42C5B00B8DB36 /* routeNavigationSwitch.pb.swift */; };
-		0740E3282FC42C5B00B8DB36 /* afServeSwitch.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0740E3212FC42C5B00B8DB36 /* afServeSwitch.pb.swift */; };
-		0740E3292FC42C5B00B8DB36 /* hrBroadcastSwitch.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0740E3232FC42C5B00B8DB36 /* hrBroadcastSwitch.pb.swift */; };
-		0740E32A2FC42C5B00B8DB36 /* passcodePage.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0740E3242FC42C5B00B8DB36 /* passcodePage.pb.swift */; };
-		07468E2C2F2A2AB60045BEBF /* offlineMap.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07468E2B2F2A2AB60045BEBF /* offlineMap.pb.swift */; };
 		0750C9322B99756400D8E7A0 /* func6_pink.zip in Resources */ = {isa = PBXBuildFile; fileRef = 0750C9312B99756400D8E7A0 /* func6_pink.zip */; };
 		0750C9342B99AC9F00D8E7A0 /* BaseSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0750C9332B99AC9F00D8E7A0 /* BaseSheetView.swift */; };
 		0750C9362B99AED500D8E7A0 /* CustomSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0750C9352B99AED500D8E7A0 /* CustomSheetView.swift */; };
-		075603EF30C6A53300B784C8 /* sensorV2RawdataTran.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 075603EE30C6A53300B784C8 /* sensorV2RawdataTran.pb.swift */; };
-		075603F030C6A53300B784C8 /* rawdataRealtimeData.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 075603ED30C6A53300B784C8 /* rawdataRealtimeData.pb.swift */; };
 		077A60B22B677ED100AFEB2B /* CASIO01_01.zip in Resources */ = {isa = PBXBuildFile; fileRef = 077A60B12B677ED100AFEB2B /* CASIO01_01.zip */; };
-		077A60B42B679A5300AFEB2B /* DialParseModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 077A60B32B679A5300AFEB2B /* DialParseModel.swift */; };
 		077A60B62B67AB8F00AFEB2B /* acti06_2.zip in Resources */ = {isa = PBXBuildFile; fileRef = 077A60B52B67AB8F00AFEB2B /* acti06_2.zip */; };
 		077A60B82B67AFDC00AFEB2B /* extension_color.swift in Sources */ = {isa = PBXBuildFile; fileRef = 077A60B72B67AFDC00AFEB2B /* extension_color.swift */; };
 		077A60BA2B67B37300AFEB2B /* DialViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 077A60B92B67B37300AFEB2B /* DialViewController.swift */; };
-		0786E92F308DF6A4005220F8 /* otaHistory.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0786E92D308DF6A4005220F8 /* otaHistory.pb.swift */; };
-		0786E930308DF6A4005220F8 /* voiceMemo.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0786E92E308DF6A4005220F8 /* voiceMemo.pb.swift */; };
-		0786E931308DF6A4005220F8 /* customFocusMode.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0786E92C308DF6A4005220F8 /* customFocusMode.pb.swift */; };
-		07941D2A2BCBE0CB00CBFB62 /* DialPhotoParseModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07941D292BCBE0CB00CBFB62 /* DialPhotoParseModel.swift */; };
 		07941D2C2BCBE58000CBFB62 /* circlePhoto.zip in Resources */ = {isa = PBXBuildFile; fileRef = 07941D2B2BCBE58000CBFB62 /* circlePhoto.zip */; };
 		07941D362BCEB4BB00CBFB62 /* squarePhoto.zip in Resources */ = {isa = PBXBuildFile; fileRef = 07941D352BCEB4BB00CBFB62 /* squarePhoto.zip */; };
 		07985AD22BA0816700F8EE01 /* Act06_1201_03.zip in Resources */ = {isa = PBXBuildFile; fileRef = 07985ACF2BA0816700F8EE01 /* Act06_1201_03.zip */; };
 		07985AD32BA0816700F8EE01 /* Fun_061211_05_2.zip in Resources */ = {isa = PBXBuildFile; fileRef = 07985AD02BA0816700F8EE01 /* Fun_061211_05_2.zip */; };
 		07985AD42BA0816700F8EE01 /* Fun061101_03.zip in Resources */ = {isa = PBXBuildFile; fileRef = 07985AD12BA0816700F8EE01 /* Fun061101_03.zip */; };
 		079A21592B29A24B00F5D013 /* .gitkeep in Resources */ = {isa = PBXBuildFile; fileRef = 079A21552B29A24A00F5D013 /* .gitkeep */; };
-		079A21612B29A71B00F5D013 /* CreekSDK.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079A215D2B29A71A00F5D013 /* CreekSDK.swift */; };
-		079A21622B29A71B00F5D013 /* Log.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079A215E2B29A71A00F5D013 /* Log.swift */; };
-		079A21632B29A71B00F5D013 /* CreekSDKExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079A215F2B29A71A00F5D013 /* CreekSDKExtension.swift */; };
-		079A21642B29A71B00F5D013 /* CreekEnum.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079A21602B29A71A00F5D013 /* CreekEnum.swift */; };
-		079A21762B29A72A00F5D013 /* NoiseModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079A21662B29A72A00F5D013 /* NoiseModel.swift */; };
-		079A21772B29A72A00F5D013 /* ParseJson.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079A21672B29A72A00F5D013 /* ParseJson.swift */; };
-		079A21782B29A72A00F5D013 /* StressModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079A21682B29A72A00F5D013 /* StressModel.swift */; };
-		079A21792B29A72A00F5D013 /* PhoneModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079A21692B29A72A00F5D013 /* PhoneModel.swift */; };
-		079A217A2B29A72A00F5D013 /* DeviceModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079A216A2B29A72A00F5D013 /* DeviceModel.swift */; };
-		079A217B2B29A72A00F5D013 /* EventReportModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079A216B2B29A72A00F5D013 /* EventReportModel.swift */; };
-		079A217C2B29A72A00F5D013 /* SportModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079A216C2B29A72A00F5D013 /* SportModel.swift */; };
-		079A217D2B29A72A00F5D013 /* SleepModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079A216D2B29A72A00F5D013 /* SleepModel.swift */; };
-		079A217E2B29A72A00F5D013 /* NoticeUpdateModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079A216E2B29A72A00F5D013 /* NoticeUpdateModel.swift */; };
-		079A217F2B29A72A00F5D013 /* BaseModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079A216F2B29A72A00F5D013 /* BaseModel.swift */; };
-		079A21802B29A72A00F5D013 /* OxygenModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079A21702B29A72A00F5D013 /* OxygenModel.swift */; };
-		079A21812B29A72A00F5D013 /* DeviceInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079A21712B29A72A00F5D013 /* DeviceInfo.swift */; };
-		079A21822B29A72A00F5D013 /* ActivityModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079A21722B29A72A00F5D013 /* ActivityModel.swift */; };
-		079A21832B29A72A00F5D013 /* HeartRateModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079A21732B29A72A00F5D013 /* HeartRateModel.swift */; };
-		079A21842B29A72A00F5D013 /* HrvModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079A21742B29A72A00F5D013 /* HrvModel.swift */; };
-		079A21852B29A72A00F5D013 /* EphemerisModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079A21752B29A72A00F5D013 /* EphemerisModel.swift */; };
-		079A21D62B29A7E600F5D013 /* CreekInterFace.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079A21D52B29A7E600F5D013 /* CreekInterFace.swift */; };
 		079A21DC2B29B0B700F5D013 /* GlobalDefine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079A21D92B29B0B700F5D013 /* GlobalDefine.swift */; };
 		079A21DD2B29B0B700F5D013 /* PonyAlert.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079A21DA2B29B0B700F5D013 /* PonyAlert.swift */; };
 		079A21DE2B29B0B700F5D013 /* PonyBaseViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079A21DB2B29B0B700F5D013 /* PonyBaseViewController.swift */; };
 		079A21E12B29B0FA00F5D013 /* ScanDeviceViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079A21DF2B29B0FA00F5D013 /* ScanDeviceViewController.swift */; };
 		079A21E22B29B0FA00F5D013 /* CommandReplyViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079A21E02B29B0FA00F5D013 /* CommandReplyViewController.swift */; };
-		079D06EF2E87CD570088C49A /* multifileTran.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079D06ED2E87CD570088C49A /* multifileTran.pb.swift */; };
-		079D06F02E87CD570088C49A /* hydrateAassistant.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079D06EC2E87CD570088C49A /* hydrateAassistant.pb.swift */; };
-		079D06F12E87CD570088C49A /* qrcodeList.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079D06EE2E87CD570088C49A /* qrcodeList.pb.swift */; };
 		079D06F32E9605720088C49A /* SportsLiveViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079D06F22E9605720088C49A /* SportsLiveViewController.swift */; };
 		079D06F52E9611BF0088C49A /* GlobalListenManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079D06F42E9611BF0088C49A /* GlobalListenManager.swift */; };
 		079D06F72E9659E70088C49A /* HealthMeasureViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079D06F62E9659E70088C49A /* HealthMeasureViewController.swift */; };
-		079D06F92E9964410088C49A /* commonError.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079D06F82E9964410088C49A /* commonError.pb.swift */; };
 		079D06FB2E9DF1170088C49A /* FindPhoneManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079D06FA2E9DF1170088C49A /* FindPhoneManager.swift */; };
 		079D06FD2E9DF2520088C49A /* find_phone.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 079D06FC2E9DF2520088C49A /* find_phone.mp3 */; };
 		079D06FF2E9E1E070088C49A /* silent.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 079D06FE2E9E1E070088C49A /* silent.mp3 */; };
-		07A73BB22BF20C67007EFFB3 /* UpgradeModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07A73BB12BF20C67007EFFB3 /* UpgradeModel.swift */; };
 		07A73BB42BF211C0007EFFB3 /* titan.zip in Resources */ = {isa = PBXBuildFile; fileRef = 07A73BB32BF211C0007EFFB3 /* titan.zip */; };
 		07AEC4472BE7916200D49A1B /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 07AEC4452BE7916200D49A1B /* PrivacyInfo.xcprivacy */; };
 		07BDFAF02B68D504009AD3D2 /* DialDetailsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07BDFAEF2B68D504009AD3D2 /* DialDetailsViewController.swift */; };
 		07BDFAF22B68E820009AD3D2 /* ZBSlideBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07BDFAF12B68E820009AD3D2 /* ZBSlideBar.swift */; };
-		07C2FEC2301A1A6400939B34 /* protocol_fifa.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07C2FEC1301A1A6400939B34 /* protocol_fifa.pb.swift */; };
-		07C2FEC3301A1A6400939B34 /* gomoreFitnessLevel.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07C2FEC0301A1A6400939B34 /* gomoreFitnessLevel.pb.swift */; };
-		07C2FEC4301A1A6400939B34 /* gomoreConfigSwitch.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07C2FEBF301A1A6400939B34 /* gomoreConfigSwitch.pb.swift */; };
-		07C8FBAE2BD7F2620047D112 /* EphemerisGPSModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07C8FBAD2BD7F2620047D112 /* EphemerisGPSModel.swift */; };
 		07D139782BC51EF8009405D2 /* DialPhotoViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07D139772BC51EF8009405D2 /* DialPhotoViewController.swift */; };
 		07D1397A2BC64592009405D2 /* CameraPopView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07D139792BC64592009405D2 /* CameraPopView.swift */; };
-		07D91DD92EEBFE7700E155A6 /* deviceStatus.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07D91DD72EEBFE7700E155A6 /* deviceStatus.pb.swift */; };
-		07D91DDA2EEBFE7700E155A6 /* vitalityScore.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07D91DD82EEBFE7700E155A6 /* vitalityScore.pb.swift */; };
-		07E2C672307F1B2700EDA466 /* httpPublicKey.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07E2C66B307F1B2700EDA466 /* httpPublicKey.pb.swift */; };
-		07E2C673307F1B2700EDA466 /* fileBatchTransferNotify.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07E2C669307F1B2700EDA466 /* fileBatchTransferNotify.pb.swift */; };
-		07E2C674307F1B2700EDA466 /* calendar_v2.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07E2C667307F1B2700EDA466 /* calendar_v2.pb.swift */; };
-		07E2C675307F1B2700EDA466 /* recovery.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07E2C66D307F1B2700EDA466 /* recovery.pb.swift */; };
-		07E2C676307F1B2700EDA466 /* broadcastSwitch.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07E2C666307F1B2700EDA466 /* broadcastSwitch.pb.swift */; };
-		07E2C677307F1B2700EDA466 /* ringtone.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07E2C66E307F1B2700EDA466 /* ringtone.pb.swift */; };
-		07E2C678307F1B2700EDA466 /* whatsapp.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07E2C66F307F1B2700EDA466 /* whatsapp.pb.swift */; };
-		07E2C679307F1B2700EDA466 /* wifiFileTransfer.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07E2C670307F1B2700EDA466 /* wifiFileTransfer.pb.swift */; };
-		07E2C67A307F1B2700EDA466 /* wifiFileTransferNotify.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07E2C671307F1B2700EDA466 /* wifiFileTransferNotify.pb.swift */; };
-		07E2C67B307F1B2700EDA466 /* nfcCard.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07E2C66C307F1B2700EDA466 /* nfcCard.pb.swift */; };
-		07E2C67C307F1B2700EDA466 /* fileBatchTransfer.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07E2C668307F1B2700EDA466 /* fileBatchTransfer.pb.swift */; };
-		07E2C67D307F1B2700EDA466 /* frequentContactsV2.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07E2C66A307F1B2700EDA466 /* frequentContactsV2.pb.swift */; };
-		07E975F32F0D55A600D14B87 /* irCalibrationButton.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07E975F22F0D55A600D14B87 /* irCalibrationButton.pb.swift */; };
-		07F125DF2EF2BBF1004AE0DE /* prayer.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07F125DE2EF2BBF1004AE0DE /* prayer.pb.swift */; };
-		36F599EDA8AD0F635A504A62 /* CreekPrayerModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAC2BCF5A15311AA8C11C70D /* CreekPrayerModels.swift */; };
 		4ADBCA62C349B648744043ED /* Pods_CreekSDK_Example.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5B9F1989C1F7E6B6DC7E2067 /* Pods_CreekSDK_Example.framework */; };
 		607FACD61AFB9204008FA782 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 607FACD51AFB9204008FA782 /* AppDelegate.swift */; };
 		607FACD81AFB9204008FA782 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 607FACD71AFB9204008FA782 /* ViewController.swift */; };
@@ -191,19 +53,11 @@
 		607FACDD1AFB9204008FA782 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 607FACDC1AFB9204008FA782 /* Images.xcassets */; };
 		607FACE01AFB9204008FA782 /* LaunchScreen.xib in Resources */ = {isa = PBXBuildFile; fileRef = 607FACDE1AFB9204008FA782 /* LaunchScreen.xib */; };
 		6F1E8C2A524AA7D1B174A67B /* PrayerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A289EEF466477640F75D8AF3 /* PrayerViewController.swift */; };
-		81B8D14ADDBF26CC96DDE82C /* CreekPrayerExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70D47A70B53FDF60A513A000 /* CreekPrayerExtension.swift */; };
 		A17E0001305A000100000001 /* SportAdjustViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A17E0001305A000100000002 /* SportAdjustViewController.swift */; };
 		A17E0002305A000100000001 /* RingtoneUploadViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A17E0002305A000100000002 /* RingtoneUploadViewController.swift */; };
-		A17E0003305A000100000001 /* CreekRingtoneModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A17E0003305A000100000002 /* CreekRingtoneModel.swift */; };
 		A17E0004305A000100000001 /* CalendarV2ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A17E0004305A000100000002 /* CalendarV2ViewController.swift */; };
 		A17E0005305A000100000001 /* CalendarV2SyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A17E0005305A000100000002 /* CalendarV2SyncService.swift */; };
 		A17E0006305A000100000001 /* CustomFocusModeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A17E0006305A000100000002 /* CustomFocusModeViewController.swift */; };
-		C44BFBA52E8A400400E63C19 /* GPSModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C44BFBA42E8A400200E63C19 /* GPSModel.swift */; };
-		C4524E342E797EA800F91EBA /* trainingLoad.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4524E332E797EA800F91EBA /* trainingLoad.pb.swift */; };
-		C4524E362E797EE700F91EBA /* cardioFitness.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4524E352E797EE700F91EBA /* cardioFitness.pb.swift */; };
-		C46B44CA2E6840CA00069759 /* volumeAdjust.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = C46B44C92E6840CA00069759 /* volumeAdjust.pb.swift */; };
-		C47349322E86C59300DE8374 /* AfModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C47349312E86C58A00DE8374 /* AfModel.swift */; };
-		C47349342E86C5A200DE8374 /* AfPpgModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C47349332E86C59900DE8374 /* AfPpgModel.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -305,6 +159,8 @@
 		0750C9352B99AED500D8E7A0 /* CustomSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomSheetView.swift; sourceTree = "<group>"; };
 		075603ED30C6A53300B784C8 /* rawdataRealtimeData.pb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = rawdataRealtimeData.pb.swift; sourceTree = "<group>"; };
 		075603EE30C6A53300B784C8 /* sensorV2RawdataTran.pb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = sensorV2RawdataTran.pb.swift; sourceTree = "<group>"; };
+		075603F430D0DEE600B784C8 /* CreekPluginRegistrant.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CreekPluginRegistrant.h; sourceTree = "<group>"; };
+		075603F530D0DEE600B784C8 /* CreekPluginRegistrant.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CreekPluginRegistrant.m; sourceTree = "<group>"; };
 		077A60B12B677ED100AFEB2B /* CASIO01_01.zip */ = {isa = PBXFileReference; lastKnownFileType = archive.zip; path = CASIO01_01.zip; sourceTree = "<group>"; };
 		077A60B32B679A5300AFEB2B /* DialParseModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DialParseModel.swift; sourceTree = "<group>"; };
 		077A60B52B67AB8F00AFEB2B /* acti06_2.zip */ = {isa = PBXFileReference; lastKnownFileType = archive.zip; path = acti06_2.zip; sourceTree = "<group>"; };
@@ -439,6 +295,8 @@
 		079A21542B29A24A00F5D013 /* Classes */ = {
 			isa = PBXGroup;
 			children = (
+				075603F430D0DEE600B784C8 /* CreekPluginRegistrant.h */,
+				075603F530D0DEE600B784C8 /* CreekPluginRegistrant.m */,
 				079A21862B29A74300F5D013 /* proto */,
 				079A21652B29A72A00F5D013 /* model */,
 				079A215C2B29A71A00F5D013 /* extension */,
@@ -786,7 +644,7 @@
 					607FACCF1AFB9204008FA782 = {
 						CreatedOnToolsVersion = 6.3.1;
 						DevelopmentTeam = T65EE75V48;
-						LastSwiftMigration = 0900;
+						LastSwiftMigration = 2620;
 					};
 				};
 			};
@@ -869,10 +727,9 @@
 			inputPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-CreekSDK_Example/Pods-CreekSDK_Example-frameworks.sh",
 				"${PODS_ROOT}/../../Creek/sbc.framework",
-				"${PODS_ROOT}/../../Creek/App.framework",
+				"${PODS_ROOT}/../../Creek/CreekApp.framework",
 				"${PODS_ROOT}/../../Creek/creek_blue_manage.framework",
 				"${PODS_ROOT}/../../Creek/flutter_creek_contacts.framework",
-				"${PODS_ROOT}/../../Creek/Flutter.framework",
 				"${PODS_ROOT}/../../Creek/sqflite_darwin.framework",
 				"${PODS_ROOT}/../../Creek/Protobuf.framework",
 				"${PODS_ROOT}/../../Creek/shared_preferences_foundation.framework",
@@ -916,15 +773,19 @@
 				"${BUILT_PRODUCTS_DIR}/TZImagePickerController/TZImagePickerController.framework",
 				"${BUILT_PRODUCTS_DIR}/Toast-Swift/Toast_Swift.framework",
 				"${BUILT_PRODUCTS_DIR}/ZIPFoundation/ZIPFoundation.framework",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/IDOSDK-full/App.framework/App",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/IDOSDK-full/flutter_bluetooth.framework/flutter_bluetooth",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/IDOSDK-full/Flutter.framework/Flutter",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/IDOSDK-full/protocol_channel.framework/protocol_channel",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/IDOSDK-full/protocol_c.framework/protocol_c",
 				"${PODS_XCFRAMEWORKS_BUILD_DIR}/MicrosoftCognitiveServicesSpeech-iOS/MicrosoftCognitiveServicesSpeech.framework/MicrosoftCognitiveServicesSpeech",
 			);
 			name = "[CP] Embed Pods Frameworks";
 			outputPaths = (
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/sbc.framework",
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/App.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/CreekApp.framework",
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/creek_blue_manage.framework",
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/flutter_creek_contacts.framework",
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Flutter.framework",
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/sqflite_darwin.framework",
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Protobuf.framework",
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/shared_preferences_foundation.framework",
@@ -968,6 +829,11 @@
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/TZImagePickerController.framework",
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Toast_Swift.framework",
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/ZIPFoundation.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/App.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/flutter_bluetooth.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Flutter.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/protocol_channel.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/protocol_c.framework",
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/MicrosoftCognitiveServicesSpeech.framework",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -983,10 +849,12 @@
 			inputPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-CreekSDK_Example/Pods-CreekSDK_Example-resources.sh",
 				"${PODS_CONFIGURATION_BUILD_DIR}/CreekSDK/CreekSDKPrivacy.bundle",
+				"${PODS_ROOT}/IDOSDK-full/IDOSDK-full/icon_assets.bundle",
 			);
 			name = "[CP] Copy Pods Resources";
 			outputPaths = (
 				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/CreekSDKPrivacy.bundle",
+				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/icon_assets.bundle",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -1000,166 +868,24 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				079A21822B29A72A00F5D013 /* ActivityModel.swift in Sources */,
-				07D91DD92EEBFE7700E155A6 /* deviceStatus.pb.swift in Sources */,
-				07D91DDA2EEBFE7700E155A6 /* vitalityScore.pb.swift in Sources */,
-				07A73BB22BF20C67007EFFB3 /* UpgradeModel.swift in Sources */,
-				079A21782B29A72A00F5D013 /* StressModel.swift in Sources */,
 				079A21DD2B29B0B700F5D013 /* PonyAlert.swift in Sources */,
 				0750C9362B99AED500D8E7A0 /* CustomSheetView.swift in Sources */,
-				079A21612B29A71B00F5D013 /* CreekSDK.swift in Sources */,
-				079A21772B29A72A00F5D013 /* ParseJson.swift in Sources */,
-				079A217C2B29A72A00F5D013 /* SportModel.swift in Sources */,
-				C47349342E86C5A200DE8374 /* AfPpgModel.swift in Sources */,
-				07266C362DAF60F0000F8BED /* geo.pb.swift in Sources */,
-				079A21792B29A72A00F5D013 /* PhoneModel.swift in Sources */,
 				079A21E12B29B0FA00F5D013 /* ScanDeviceViewController.swift in Sources */,
-				07266BF32DACF260000F8BED /* findphone.pb.swift in Sources */,
-				07266BF42DACF260000F8BED /* sensor.pb.swift in Sources */,
-				07266BF52DACF260000F8BED /* skill.pb.swift in Sources */,
-				07266BF62DACF260000F8BED /* language.pb.swift in Sources */,
-				07266BF72DACF260000F8BED /* alarm.pb.swift in Sources */,
-				07C2FEC2301A1A6400939B34 /* protocol_fifa.pb.swift in Sources */,
-				07C2FEC3301A1A6400939B34 /* gomoreFitnessLevel.pb.swift in Sources */,
-				07C2FEC4301A1A6400939B34 /* gomoreConfigSwitch.pb.swift in Sources */,
-				07266BF82DACF260000F8BED /* disturb.pb.swift in Sources */,
-				07266BF92DACF260000F8BED /* healthsnapshot.pb.swift in Sources */,
-				07266BFA2DACF260000F8BED /* standing.pb.swift in Sources */,
-				07266C302DAD01DE000F8BED /* CourseModel.swift in Sources */,
-				07266BFB2DACF260000F8BED /* watchdial.pb.swift in Sources */,
-				079D06F92E9964410088C49A /* commonError.pb.swift in Sources */,
-				07266BFC2DACF260000F8BED /* appSleep.pb.swift in Sources */,
-				07266BFD2DACF260000F8BED /* font.pb.swift in Sources */,
-				07266BFE2DACF260000F8BED /* morning.pb.swift in Sources */,
-				07266BFF2DACF260000F8BED /* time.pb.swift in Sources */,
-				073D059E2E30DA7F00F000B3 /* GoalsModel.swift in Sources */,
-				07266C002DACF260000F8BED /* call.pb.swift in Sources */,
 				07266C3E2DAFEA29000F8BED /* OTAViewController.swift in Sources */,
-				07266C012DACF260000F8BED /* wtm.pb.swift in Sources */,
-				07266C022DACF260000F8BED /* mtu.pb.swift in Sources */,
-				07266C032DACF260000F8BED /* sportPrescription.pb.swift in Sources */,
-				07468E2C2F2A2AB60045BEBF /* offlineMap.pb.swift in Sources */,
-				07266C042DACF260000F8BED /* appTable.pb.swift in Sources */,
-				07266C052DACF260000F8BED /* update.pb.swift in Sources */,
-				07266C062DACF260000F8BED /* contacts.pb.swift in Sources */,
-				07266C2E2DACFDEB000F8BED /* MusicModel.swift in Sources */,
-				07266C072DACF260000F8BED /* deviceinfo.pb.swift in Sources */,
-				07266C082DACF260000F8BED /* contactssos.pb.swift in Sources */,
-				07266C092DACF260000F8BED /* appList.pb.swift in Sources */,
-				07266C0A2DACF260000F8BED /* focus.pb.swift in Sources */,
-				07266C0B2DACF260000F8BED /* menstrual.pb.swift in Sources */,
-				07266C0C2DACF260000F8BED /* sport.pb.swift in Sources */,
-				07266C0D2DACF260000F8BED /* hotKey.pb.swift in Sources */,
-				07266C0E2DACF260000F8BED /* monitor.pb.swift in Sources */,
-				07266C0F2DACF260000F8BED /* weather.pb.swift in Sources */,
-				072B823A2EAA19A40093F88C /* RespiratoryModel.swift in Sources */,
-				07266C102DACF260000F8BED /* applets.pb.swift in Sources */,
-				07266C112DACF260000F8BED /* log.pb.swift in Sources */,
-				07322F9A2EBDF103003CD42C /* healthRealtime.pb.swift in Sources */,
 				07266C382DAF64DA000F8BED /* SportCourseViewController.swift in Sources */,
-				07266C122DACF260000F8BED /* watchdirection.pb.swift in Sources */,
-				07266C132DACF260000F8BED /* wordtime.pb.swift in Sources */,
-				07266C142DACF260000F8BED /* event.pb.swift in Sources */,
-				07266C152DACF260000F8BED /* binding.pb.swift in Sources */,
-				07266C162DACF260000F8BED /* card.pb.swift in Sources */,
-				07266C172DACF260000F8BED /* healthhead.pb.swift in Sources */,
-				07266C182DACF260000F8BED /* message.pb.swift in Sources */,
-				07266C192DACF260000F8BED /* watchSensor.pb.swift in Sources */,
-				C4524E362E797EE700F91EBA /* cardioFitness.pb.swift in Sources */,
-				07266C1A2DACF260000F8BED /* gesture.pb.swift in Sources */,
-				071814242F90C39B00992A74 /* TemperatureModel.swift in Sources */,
-				07266C1B2DACF260000F8BED /* alipay.pb.swift in Sources */,
 				079D06F32E9605720088C49A /* SportsLiveViewController.swift in Sources */,
-				07266C1C2DACF260000F8BED /* enums.pb.swift in Sources */,
-				07E975F32F0D55A600D14B87 /* irCalibrationButton.pb.swift in Sources */,
-				0786E92F308DF6A4005220F8 /* otaHistory.pb.swift in Sources */,
-				0786E930308DF6A4005220F8 /* voiceMemo.pb.swift in Sources */,
-				0786E931308DF6A4005220F8 /* customFocusMode.pb.swift in Sources */,
-				07266C1D2DACF260000F8BED /* music.pb.swift in Sources */,
-				07266C1E2DACF260000F8BED /* userinfo.pb.swift in Sources */,
-				073FD2462E5D548A00652FCF /* cardioFitness.pb.swift in Sources */,
-				073C0BFA2F30A7950081A4A2 /* motorPreview.pb.swift in Sources */,
-				073C0BFB2F30A7950081A4A2 /* onekeyMeasure.pb.swift in Sources */,
-				073FD2472E5D548A00652FCF /* bloodPressure.pb.swift in Sources */,
-				073FD2482E5D548A00652FCF /* ephemeris.pb.swift in Sources */,
-				073FD2492E5D548A00652FCF /* medicine.pb.swift in Sources */,
-				07E2C672307F1B2700EDA466 /* httpPublicKey.pb.swift in Sources */,
-				07E2C673307F1B2700EDA466 /* fileBatchTransferNotify.pb.swift in Sources */,
-				07E2C674307F1B2700EDA466 /* calendar_v2.pb.swift in Sources */,
-				07E2C675307F1B2700EDA466 /* recovery.pb.swift in Sources */,
-				07E2C676307F1B2700EDA466 /* broadcastSwitch.pb.swift in Sources */,
-				07E2C677307F1B2700EDA466 /* ringtone.pb.swift in Sources */,
-				07E2C678307F1B2700EDA466 /* whatsapp.pb.swift in Sources */,
-				07E2C679307F1B2700EDA466 /* wifiFileTransfer.pb.swift in Sources */,
-				07E2C67A307F1B2700EDA466 /* wifiFileTransferNotify.pb.swift in Sources */,
-				07E2C67B307F1B2700EDA466 /* nfcCard.pb.swift in Sources */,
-				07E2C67C307F1B2700EDA466 /* fileBatchTransfer.pb.swift in Sources */,
-				07E2C67D307F1B2700EDA466 /* frequentContactsV2.pb.swift in Sources */,
-				07266C1F2DACF260000F8BED /* voice.pb.swift in Sources */,
-				07266C202DACF260000F8BED /* tracking.pb.swift in Sources */,
-				07266C212DACF260000F8BED /* schedule.pb.swift in Sources */,
-				07266C222DACF260000F8BED /* alexa.pb.swift in Sources */,
-				C47349322E86C59300DE8374 /* AfModel.swift in Sources */,
-				07266C232DACF260000F8BED /* waterMonitor.pb.swift in Sources */,
 				07266C322DAD0575000F8BED /* LogViewController.swift in Sources */,
-				07266C242DACF260000F8BED /* system.pb.swift in Sources */,
-				07266C252DACF260000F8BED /* sleepMonitor.pb.swift in Sources */,
-				C4524E342E797EA800F91EBA /* trainingLoad.pb.swift in Sources */,
-				07266C262DACF260000F8BED /* calendar.pb.swift in Sources */,
-				07266C272DACF260000F8BED /* table.pb.swift in Sources */,
-				07266C282DACF260000F8BED /* waterAssistant.pb.swift in Sources */,
-				07266C292DACF260000F8BED /* health.pb.swift in Sources */,
-				07266C2A2DACF260000F8BED /* ring.pb.swift in Sources */,
-				07266C2B2DACF260000F8BED /* screen.pb.swift in Sources */,
-				07266C2C2DACF260000F8BED /* pspkey.pb.swift in Sources */,
 				07BDFAF02B68D504009AD3D2 /* DialDetailsViewController.swift in Sources */,
-				079A217A2B29A72A00F5D013 /* DeviceModel.swift in Sources */,
 				079A21DC2B29B0B700F5D013 /* GlobalDefine.swift in Sources */,
-				C44BFBA52E8A400400E63C19 /* GPSModel.swift in Sources */,
-				07F125DF2EF2BBF1004AE0DE /* prayer.pb.swift in Sources */,
-				079A21762B29A72A00F5D013 /* NoiseModel.swift in Sources */,
-				079A21812B29A72A00F5D013 /* DeviceInfo.swift in Sources */,
-				079D06EF2E87CD570088C49A /* multifileTran.pb.swift in Sources */,
-				079D06F02E87CD570088C49A /* hydrateAassistant.pb.swift in Sources */,
-				0731EDEB2F1676F500092E00 /* exerciseSupport.pb.swift in Sources */,
-				0731EDEC2F1676F500092E00 /* exerciseTarget.pb.swift in Sources */,
-				079D06F12E87CD570088C49A /* qrcodeList.pb.swift in Sources */,
-				079A217E2B29A72A00F5D013 /* NoticeUpdateModel.swift in Sources */,
-				072D41952C5BC62E00B1FB98 /* ContactsIconModel.swift in Sources */,
-				A17E0003305A000100000001 /* CreekRingtoneModel.swift in Sources */,
 				0750C9342B99AC9F00D8E7A0 /* BaseSheetView.swift in Sources */,
-				0702F1B02BBA59BF00712684 /* ProtoExtension.swift in Sources */,
 				079D06FB2E9DF1170088C49A /* FindPhoneManager.swift in Sources */,
-				079A21852B29A72A00F5D013 /* EphemerisModel.swift in Sources */,
-				079A21802B29A72A00F5D013 /* OxygenModel.swift in Sources */,
-				079A21622B29A71B00F5D013 /* Log.swift in Sources */,
-				C46B44CA2E6840CA00069759 /* volumeAdjust.pb.swift in Sources */,
-				073D05E92E3A2AD700F000B3 /* activeOta.pb.swift in Sources */,
-				073D05EA2E3A2AD700F000B3 /* zsWeather.pb.swift in Sources */,
 				07BDFAF22B68E820009AD3D2 /* ZBSlideBar.swift in Sources */,
 				607FACD81AFB9204008FA782 /* ViewController.swift in Sources */,
-				079A21832B29A72A00F5D013 /* HeartRateModel.swift in Sources */,
 				079A21E22B29B0FA00F5D013 /* CommandReplyViewController.swift in Sources */,
 				077A60B82B67AFDC00AFEB2B /* extension_color.swift in Sources */,
-				079A21D62B29A7E600F5D013 /* CreekInterFace.swift in Sources */,
 				077A60BA2B67B37300AFEB2B /* DialViewController.swift in Sources */,
-				07941D2A2BCBE0CB00CBFB62 /* DialPhotoParseModel.swift in Sources */,
 				079D06F52E9611BF0088C49A /* GlobalListenManager.swift in Sources */,
-				077A60B42B679A5300AFEB2B /* DialParseModel.swift in Sources */,
-				079A217F2B29A72A00F5D013 /* BaseModel.swift in Sources */,
-				079A217D2B29A72A00F5D013 /* SleepModel.swift in Sources */,
-				07C8FBAE2BD7F2620047D112 /* EphemerisGPSModel.swift in Sources */,
 				607FACD61AFB9204008FA782 /* AppDelegate.swift in Sources */,
-				073DE4A32E12DBD900FA2B97 /* netWork.pb.swift in Sources */,
-				0740E3262FC42C5B00B8DB36 /* distanceAdjust.pb.swift in Sources */,
-				0740E3272FC42C5B00B8DB36 /* routeNavigationSwitch.pb.swift in Sources */,
-				0740E3282FC42C5B00B8DB36 /* afServeSwitch.pb.swift in Sources */,
-				075603EF30C6A53300B784C8 /* sensorV2RawdataTran.pb.swift in Sources */,
-				075603F030C6A53300B784C8 /* rawdataRealtimeData.pb.swift in Sources */,
-				0740E3292FC42C5B00B8DB36 /* hrBroadcastSwitch.pb.swift in Sources */,
-				0740E32A2FC42C5B00B8DB36 /* passcodePage.pb.swift in Sources */,
-				079A21842B29A72A00F5D013 /* HrvModel.swift in Sources */,
-				079A21632B29A71B00F5D013 /* CreekSDKExtension.swift in Sources */,
 				07D139782BC51EF8009405D2 /* DialPhotoViewController.swift in Sources */,
 				079D06F72E9659E70088C49A /* HealthMeasureViewController.swift in Sources */,
 				A17E0001305A000100000001 /* SportAdjustViewController.swift in Sources */,
@@ -1167,16 +893,12 @@
 				A17E0004305A000100000001 /* CalendarV2ViewController.swift in Sources */,
 				A17E0005305A000100000001 /* CalendarV2SyncService.swift in Sources */,
 				A17E0006305A000100000001 /* CustomFocusModeViewController.swift in Sources */,
-				079A217B2B29A72A00F5D013 /* EventReportModel.swift in Sources */,
 				07266C342DAD1CAB000F8BED /* MusicViewController.swift in Sources */,
 				07266C3A2DAFBBB4000F8BED /* RouteViewController.swift in Sources */,
 				07D1397A2BC64592009405D2 /* CameraPopView.swift in Sources */,
 				073DE4B92E1B6C8A00FA2B97 /* DialVideoViewController.swift in Sources */,
-				079A21642B29A71B00F5D013 /* CreekEnum.swift in Sources */,
 				079A21DE2B29B0B700F5D013 /* PonyBaseViewController.swift in Sources */,
 				6F1E8C2A524AA7D1B174A67B /* PrayerViewController.swift in Sources */,
-				81B8D14ADDBF26CC96DDE82C /* CreekPrayerExtension.swift in Sources */,
-				36F599EDA8AD0F635A504A62 /* CreekPrayerModels.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1305,7 +1027,12 @@
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 41D8A88C06A2AB38F6B43DBA /* Pods-CreekSDK_Example.debug.xcconfig */;
 			buildSettings = {
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(PODS_XCFRAMEWORKS_BUILD_DIR)/IDOSDK-full",
+					"$(inherited)",
+				);
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
 				DEVELOPMENT_TEAM = T65EE75V48;
 				INFOPLIST_FILE = CreekSDK/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
@@ -1313,6 +1040,7 @@
 				MODULE_NAME = ExampleApp;
 				PRODUCT_BUNDLE_IDENTIFIER = com.dome.app.CreekSDKDemo1;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
 				SWIFT_VERSION = 5.0;
 			};
@@ -1322,7 +1050,12 @@
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 0E8D4E99CF53DF6D7CE84C56 /* Pods-CreekSDK_Example.release.xcconfig */;
 			buildSettings = {
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(PODS_XCFRAMEWORKS_BUILD_DIR)/IDOSDK-full",
+					"$(inherited)",
+				);
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
 				DEVELOPMENT_TEAM = T65EE75V48;
 				INFOPLIST_FILE = CreekSDK/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 13.0;

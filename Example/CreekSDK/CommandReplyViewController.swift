@@ -8,8 +8,10 @@
 import UIKit
 import CreekSDK
 import Foundation
+import protocol_channel
 
 class CommandReplyViewController: CreekBaseViewController {
+   private let idoScanDelegate = IDOScanDelegate()
    
    lazy var seedBtn:UIButton = {
       let btn = UIButton.init()
@@ -1663,4 +1665,13 @@ class CommandReplyViewController: CreekBaseViewController {
       }
    }
    
+}
+
+private final class IDOScanDelegate: NSObject, IDOBleDelegate {
+    var onResults: (([IDODeviceModel]) -> Void)?
+    var onState: ((IDOBluetoothStateModel) -> Void)?
+    func scanResult(list: [IDODeviceModel]?) { onResults?(list ?? []) }
+    func bluetoothState(state: IDOBluetoothStateModel) { onState?(state) }
+    func deviceState(state: IDODeviceStateModel) {}
+    func receiveData(data: IDOReceiveData) {}
 }

@@ -10,6 +10,7 @@
 #endif
 #endif
 
+#import "CreekPluginRegistrant.h"
 
 FOUNDATION_EXPORT double CreekSDKVersionNumber;
 FOUNDATION_EXPORT const unsigned char CreekSDKVersionString[];

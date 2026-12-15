@@ -1,0 +1,3994 @@
+{
+  "Africa/Abidjan": {
+    "canonicalZone": "Africa/Abidjan",
+    "cityId": 7480,
+    "countryCode": "CI",
+    "name": "Abidjan",
+    "referenceDistanceKm": 2.69,
+    "selection": "name"
+  },
+  "Africa/Accra": {
+    "canonicalZone": "Africa/Accra",
+    "cityId": 17916,
+    "countryCode": "GH",
+    "name": "Accra",
+    "referenceDistanceKm": 2.15,
+    "selection": "name"
+  },
+  "Africa/Addis_Ababa": {
+    "canonicalZone": "Africa/Addis_Ababa",
+    "cityId": 14135,
+    "countryCode": "ET",
+    "name": "Addis Ababa",
+    "referenceDistanceKm": 5.69,
+    "selection": "name"
+  },
+  "Africa/Algiers": {
+    "canonicalZone": "Africa/Algiers",
+    "cityId": 569,
+    "countryCode": "DZ",
+    "name": "Algiers",
+    "referenceDistanceKm": 3.81,
+    "selection": "name"
+  },
+  "Africa/Asmara": {
+    "canonicalZone": "Africa/Asmara",
+    "cityId": 12823,
+    "countryCode": "ER",
+    "name": "Asmara",
+    "referenceDistanceKm": 5.06,
+    "selection": "name"
+  },
+  "Africa/Asmera": {
+    "canonicalZone": "Africa/Nairobi",
+    "cityId": 25912,
+    "countryCode": "KE",
+    "name": "Nairobi",
+    "referenceDistanceKm": 0.52,
+    "selection": "name"
+  },
+  "Africa/Bamako": {
+    "canonicalZone": "Africa/Bamako",
+    "cityId": 27197,
+    "countryCode": "ML",
+    "name": "Bamako",
+    "referenceDistanceKm": 0.0,
+    "selection": "name"
+  },
+  "Africa/Bangui": {
+    "canonicalZone": "Africa/Bangui",
+    "cityId": 7058,
+    "countryCode": "CF",
+    "name": "Bangui",
+    "referenceDistanceKm": 3.77,
+    "selection": "name"
+  },
+  "Africa/Banjul": {
+    "canonicalZone": "Africa/Banjul",
+    "cityId": 17938,
+    "countryCode": "GM",
+    "name": "Banjul",
+    "referenceDistanceKm": 7.79,
+    "selection": "name"
+  },
+  "Africa/Bissau": {
+    "canonicalZone": "Africa/Bissau",
+    "cityId": 18485,
+    "countryCode": "GW",
+    "name": "Bissau",
+    "referenceDistanceKm": 2.13,
+    "selection": "name"
+  },
+  "Africa/Blantyre": {
+    "canonicalZone": "Africa/Blantyre",
+    "cityId": 27496,
+    "countryCode": "MW",
+    "name": "Blantyre",
+    "referenceDistanceKm": 1.13,
+    "selection": "name"
+  },
+  "Africa/Brazzaville": {
+    "canonicalZone": "Africa/Brazzaville",
+    "cityId": 7075,
+    "countryCode": "CG",
+    "name": "Brazzaville",
+    "referenceDistanceKm": 0.52,
+    "selection": "name"
+  },
+  "Africa/Bujumbura": {
+    "canonicalZone": "Africa/Bujumbura",
+    "cityId": 4305,
+    "countryCode": "BI",
+    "name": "Bujumbura",
+    "referenceDistanceKm": 0.83,
+    "selection": "name"
+  },
+  "Africa/Cairo": {
+    "canonicalZone": "Africa/Cairo",
+    "cityId": 699,
+    "countryCode": "EG",
+    "name": "Cairo",
+    "referenceDistanceKm": 1.11,
+    "selection": "name"
+  },
+  "Africa/Casablanca": {
+    "canonicalZone": "Africa/Casablanca",
+    "cityId": 1,
+    "countryCode": "MA",
+    "name": "Casablanca",
+    "referenceDistanceKm": 8.92,
+    "selection": "name"
+  },
+  "Africa/Ceuta": {
+    "canonicalZone": "Africa/Ceuta",
+    "cityId": 13993,
+    "countryCode": "ES",
+    "name": "Ceuta",
+    "referenceDistanceKm": 0.8,
+    "selection": "name"
+  },
+  "Africa/Conakry": {
+    "canonicalZone": "Africa/Conakry",
+    "cityId": 17974,
+    "countryCode": "GN",
+    "name": "Conakry",
+    "referenceDistanceKm": 4.79,
+    "selection": "name"
+  },
+  "Africa/Dakar": {
+    "canonicalZone": "Africa/Dakar",
+    "cityId": 38093,
+    "countryCode": "SN",
+    "name": "Dakar",
+    "referenceDistanceKm": 2.69,
+    "selection": "name"
+  },
+  "Africa/Dar_es_Salaam": {
+    "canonicalZone": "Africa/Dar_es_Salaam",
+    "cityId": 39800,
+    "countryCode": "TZ",
+    "name": "Dar es Salaam",
+    "referenceDistanceKm": 2.67,
+    "selection": "name"
+  },
+  "Africa/Djibouti": {
+    "canonicalZone": "Africa/Djibouti",
+    "cityId": 12428,
+    "countryCode": "DJ",
+    "name": "Djibouti",
+    "referenceDistanceKm": 1.11,
+    "selection": "name"
+  },
+  "Africa/Douala": {
+    "canonicalZone": "Africa/Douala",
+    "cityId": 7672,
+    "countryCode": "CM",
+    "name": "Douala",
+    "referenceDistanceKm": 0.0,
+    "selection": "name"
+  },
+  "Africa/Freetown": {
+    "canonicalZone": "Africa/Freetown",
+    "cityId": 38019,
+    "countryCode": "SL",
+    "name": "Freetown",
+    "referenceDistanceKm": 3.13,
+    "selection": "name"
+  },
+  "Africa/Gaborone": {
+    "canonicalZone": "Africa/Gaborone",
+    "cityId": 6379,
+    "countryCode": "BW",
+    "name": "Gaborone",
+    "referenceDistanceKm": 0.67,
+    "selection": "name"
+  },
+  "Africa/Harare": {
+    "canonicalZone": "Africa/Harare",
+    "cityId": 48157,
+    "countryCode": "ZW",
+    "name": "Harare",
+    "referenceDistanceKm": 0.37,
+    "selection": "name"
+  },
+  "Africa/Johannesburg": {
+    "canonicalZone": "Africa/Johannesburg",
+    "cityId": 47974,
+    "countryCode": "ZA",
+    "name": "Johannesburg",
+    "referenceDistanceKm": 6.84,
+    "selection": "name"
+  },
+  "Africa/Juba": {
+    "canonicalZone": "Africa/Juba",
+    "cityId": 38165,
+    "countryCode": "SS",
+    "name": "Juba",
+    "referenceDistanceKm": 4.06,
+    "selection": "name"
+  },
+  "Africa/Kampala": {
+    "canonicalZone": "Africa/Kampala",
+    "cityId": 40561,
+    "countryCode": "UG",
+    "name": "Kampala",
+    "referenceDistanceKm": 18.17,
+    "selection": "name"
+  },
+  "Africa/Khartoum": {
+    "canonicalZone": "Africa/Khartoum",
+    "cityId": 37396,
+    "countryCode": "SD",
+    "name": "Khartoum",
+    "referenceDistanceKm": 5.57,
+    "selection": "name"
+  },
+  "Africa/Kigali": {
+    "canonicalZone": "Africa/Kigali",
+    "cityId": 37319,
+    "countryCode": "RW",
+    "name": "Kigali",
+    "referenceDistanceKm": 0.74,
+    "selection": "name"
+  },
+  "Africa/Kinshasa": {
+    "canonicalZone": "Africa/Kinshasa",
+    "cityId": 7013,
+    "countryCode": "CD",
+    "name": "Kinshasa",
+    "referenceDistanceKm": 3.52,
+    "selection": "name"
+  },
+  "Africa/Lagos": {
+    "canonicalZone": "Africa/Lagos",
+    "cityId": 29485,
+    "countryCode": "NG",
+    "name": "Lagos",
+    "referenceDistanceKm": 1.1,
+    "selection": "name"
+  },
+  "Africa/Libreville": {
+    "canonicalZone": "Africa/Libreville",
+    "cityId": 16270,
+    "countryCode": "GA",
+    "name": "Libreville",
+    "referenceDistanceKm": 0.74,
+    "selection": "name"
+  },
+  "Africa/Lome": {
+    "canonicalZone": "Africa/Lome",
+    "cityId": 38394,
+    "countryCode": "TG",
+    "name": "Lome",
+    "referenceDistanceKm": 1.05,
+    "selection": "name"
+  },
+  "Africa/Luanda": {
+    "canonicalZone": "Africa/Luanda",
+    "cityId": 1860,
+    "countryCode": "AO",
+    "name": "Luanda",
+    "referenceDistanceKm": 4.46,
+    "selection": "name"
+  },
+  "Africa/Lubumbashi": {
+    "canonicalZone": "Africa/Lubumbashi",
+    "cityId": 6999,
+    "countryCode": "CD",
+    "name": "Lubumbashi",
+    "referenceDistanceKm": 1.63,
+    "selection": "name"
+  },
+  "Africa/Lusaka": {
+    "canonicalZone": "Africa/Lusaka",
+    "cityId": 48106,
+    "countryCode": "ZM",
+    "name": "Lusaka",
+    "referenceDistanceKm": 1.03,
+    "selection": "name"
+  },
+  "Africa/Malabo": {
+    "canonicalZone": "Africa/Malabo",
+    "cityId": 18007,
+    "countryCode": "GQ",
+    "name": "Malabo",
+    "referenceDistanceKm": 0.37,
+    "selection": "name"
+  },
+  "Africa/Maputo": {
+    "canonicalZone": "Africa/Maputo",
+    "cityId": 29230,
+    "countryCode": "MZ",
+    "name": "Maputo",
+    "referenceDistanceKm": 0.5,
+    "selection": "name"
+  },
+  "Africa/Maseru": {
+    "canonicalZone": "Africa/Maseru",
+    "cityId": 26597,
+    "countryCode": "LS",
+    "name": "Maseru",
+    "referenceDistanceKm": 16.42,
+    "selection": "name"
+  },
+  "Africa/Mbabane": {
+    "canonicalZone": "Africa/Mbabane",
+    "cityId": 38332,
+    "countryCode": "SZ",
+    "name": "Mbabane",
+    "referenceDistanceKm": 3.73,
+    "selection": "name"
+  },
+  "Africa/Mogadishu": {
+    "canonicalZone": "Africa/Mogadishu",
+    "cityId": 38105,
+    "countryCode": "SO",
+    "name": "Mogadishu",
+    "referenceDistanceKm": 4.19,
+    "selection": "name"
+  },
+  "Africa/Monrovia": {
+    "canonicalZone": "Africa/Monrovia",
+    "cityId": 26581,
+    "countryCode": "LR",
+    "name": "Monrovia",
+    "referenceDistanceKm": 1.84,
+    "selection": "name"
+  },
+  "Africa/Nairobi": {
+    "canonicalZone": "Africa/Nairobi",
+    "cityId": 25912,
+    "countryCode": "KE",
+    "name": "Nairobi",
+    "referenceDistanceKm": 0.52,
+    "selection": "name"
+  },
+  "Africa/Ndjamena": {
+    "canonicalZone": "Africa/Ndjamena",
+    "cityId": 38350,
+    "countryCode": "TD",
+    "name": "N'Djamena",
+    "referenceDistanceKm": 1.32,
+    "selection": "name"
+  },
+  "Africa/Niamey": {
+    "canonicalZone": "Africa/Niamey",
+    "cityId": 29293,
+    "countryCode": "NE",
+    "name": "Niamey",
+    "referenceDistanceKm": 1.03,
+    "selection": "name"
+  },
+  "Africa/Nouakchott": {
+    "canonicalZone": "Africa/Nouakchott",
+    "cityId": 27320,
+    "countryCode": "MR",
+    "name": "Nouakchott",
+    "referenceDistanceKm": 3.36,
+    "selection": "name"
+  },
+  "Africa/Ouagadougou": {
+    "canonicalZone": "Africa/Ouagadougou",
+    "cityId": 4125,
+    "countryCode": "BF",
+    "name": "Ouagadougou",
+    "referenceDistanceKm": 1.49,
+    "selection": "name"
+  },
+  "Africa/Porto-Novo": {
+    "canonicalZone": "Africa/Porto-Novo",
+    "cityId": 4323,
+    "countryCode": "BJ",
+    "name": "Porto-Novo",
+    "referenceDistanceKm": 2.61,
+    "selection": "name"
+  },
+  "Africa/Sao_Tome": {
+    "canonicalZone": "Africa/Sao_Tome",
+    "cityId": 38170,
+    "countryCode": "ST",
+    "name": "Sao Tome",
+    "referenceDistanceKm": 0.83,
+    "selection": "name"
+  },
+  "Africa/Timbuktu": {
+    "canonicalZone": "Africa/Abidjan",
+    "cityId": 7480,
+    "countryCode": "CI",
+    "name": "Abidjan",
+    "referenceDistanceKm": 2.69,
+    "selection": "name"
+  },
+  "Africa/Tripoli": {
+    "canonicalZone": "Africa/Tripoli",
+    "cityId": 26828,
+    "countryCode": "LY",
+    "name": "Tripoli",
+    "referenceDistanceKm": 2.31,
+    "selection": "name"
+  },
+  "Africa/Tunis": {
+    "canonicalZone": "Africa/Tunis",
+    "cityId": 1210,
+    "countryCode": "TN",
+    "name": "Tunis",
+    "referenceDistanceKm": 2.52,
+    "selection": "name"
+  },
+  "Africa/Windhoek": {
+    "canonicalZone": "Africa/Windhoek",
+    "cityId": 29242,
+    "countryCode": "NA",
+    "name": "Windhoek",
+    "referenceDistanceKm": 2.18,
+    "selection": "name"
+  },
+  "America/Anchorage": {
+    "canonicalZone": "America/Anchorage",
+    "cityId": 47244,
+    "countryCode": "US",
+    "name": "Anchorage",
+    "referenceDistanceKm": 0.22,
+    "selection": "name"
+  },
+  "America/Anguilla": {
+    "canonicalZone": "America/Anguilla",
+    "cityId": 1762,
+    "countryCode": "AI",
+    "name": "George Hill",
+    "referenceDistanceKm": 0.35,
+    "selection": "timezone-reference"
+  },
+  "America/Antigua": {
+    "canonicalZone": "America/Antigua",
+    "cityId": 1749,
+    "countryCode": "AG",
+    "name": "Falmouth",
+    "referenceDistanceKm": 3.08,
+    "selection": "timezone-reference"
+  },
+  "America/Araguaina": {
+    "canonicalZone": "America/Araguaina",
+    "cityId": 4924,
+    "countryCode": "BR",
+    "name": "Araguaina",
+    "referenceDistanceKm": 1.57,
+    "selection": "name"
+  },
+  "America/Argentina/Buenos_Aires": {
+    "canonicalZone": "America/Argentina/Buenos_Aires",
+    "cityId": 1997,
+    "countryCode": "AR",
+    "name": "Buenos Aires",
+    "referenceDistanceKm": 6.5,
+    "selection": "name"
+  },
+  "America/Argentina/Catamarca": {
+    "canonicalZone": "America/Argentina/Catamarca",
+    "cityId": 2085,
+    "countryCode": "AR",
+    "name": "San Fernando del Valle de Catamarca",
+    "referenceDistanceKm": 0.75,
+    "selection": "timezone-reference"
+  },
+  "America/Argentina/ComodRivadavia": {
+    "canonicalZone": "America/Argentina/Catamarca",
+    "cityId": 2085,
+    "countryCode": "AR",
+    "name": "San Fernando del Valle de Catamarca",
+    "referenceDistanceKm": 0.75,
+    "selection": "timezone-reference"
+  },
+  "America/Argentina/Cordoba": {
+    "canonicalZone": "America/Argentina/Cordoba",
+    "cityId": 2240,
+    "countryCode": "AR",
+    "name": "Cordoba",
+    "referenceDistanceKm": 1.16,
+    "selection": "name"
+  },
+  "America/Argentina/Jujuy": {
+    "canonicalZone": "America/Argentina/Jujuy",
+    "cityId": 2070,
+    "countryCode": "AR",
+    "name": "San Salvador de Jujuy",
+    "referenceDistanceKm": 0.74,
+    "selection": "timezone-reference"
+  },
+  "America/Argentina/La_Rioja": {
+    "canonicalZone": "America/Argentina/La_Rioja",
+    "cityId": 2160,
+    "countryCode": "AR",
+    "name": "La Rioja",
+    "referenceDistanceKm": 2.59,
+    "selection": "name"
+  },
+  "America/Argentina/Mendoza": {
+    "canonicalZone": "America/Argentina/Mendoza",
+    "cityId": 2141,
+    "countryCode": "AR",
+    "name": "Mendoza",
+    "referenceDistanceKm": 1.45,
+    "selection": "name"
+  },
+  "America/Argentina/Rio_Gallegos": {
+    "canonicalZone": "America/Argentina/Rio_Gallegos",
+    "cityId": 2100,
+    "countryCode": "AR",
+    "name": "Rio Gallegos",
+    "referenceDistanceKm": 1.5,
+    "selection": "name"
+  },
+  "America/Argentina/Salta": {
+    "canonicalZone": "America/Argentina/Salta",
+    "cityId": 2093,
+    "countryCode": "AR",
+    "name": "Salta",
+    "referenceDistanceKm": 1.0,
+    "selection": "name"
+  },
+  "America/Argentina/San_Juan": {
+    "canonicalZone": "America/Argentina/San_Juan",
+    "cityId": 2081,
+    "countryCode": "AR",
+    "name": "San Juan",
+    "referenceDistanceKm": 2.33,
+    "selection": "name"
+  },
+  "America/Argentina/San_Luis": {
+    "canonicalZone": "America/Argentina/San_Luis",
+    "cityId": 2079,
+    "countryCode": "AR",
+    "name": "San Luis",
+    "referenceDistanceKm": 2.07,
+    "selection": "name"
+  },
+  "America/Argentina/Tucuman": {
+    "canonicalZone": "America/Argentina/Tucuman",
+    "cityId": 2075,
+    "countryCode": "AR",
+    "name": "San Miguel de Tucuman",
+    "referenceDistanceKm": 0.5,
+    "selection": "timezone-reference"
+  },
+  "America/Argentina/Ushuaia": {
+    "canonicalZone": "America/Argentina/Ushuaia",
+    "cityId": 2038,
+    "countryCode": "AR",
+    "name": "Ushuaia",
+    "referenceDistanceKm": 0.0,
+    "selection": "name"
+  },
+  "America/Aruba": {
+    "canonicalZone": "America/Aruba",
+    "cityId": 3315,
+    "countryCode": "AW",
+    "name": "Angochi",
+    "referenceDistanceKm": 2.87,
+    "selection": "timezone-reference"
+  },
+  "America/Asuncion": {
+    "canonicalZone": "America/Asuncion",
+    "cityId": 33762,
+    "countryCode": "PY",
+    "name": "Asuncion",
+    "referenceDistanceKm": 4.57,
+    "selection": "name"
+  },
+  "America/Atikokan": {
+    "canonicalZone": "America/Panama",
+    "cityId": 30479,
+    "countryCode": "PA",
+    "name": "Panama",
+    "referenceDistanceKm": 2.98,
+    "selection": "name"
+  },
+  "America/Bahia": {
+    "canonicalZone": "America/Bahia",
+    "cityId": 5223,
+    "countryCode": "BR",
+    "name": "Salvador",
+    "referenceDistanceKm": 1.65,
+    "selection": "timezone-reference"
+  },
+  "America/Bahia_Banderas": {
+    "canonicalZone": "America/Bahia_Banderas",
+    "cityId": 28401,
+    "countryCode": "MX",
+    "name": "Valle de Banderas",
+    "referenceDistanceKm": 1.11,
+    "selection": "timezone-reference"
+  },
+  "America/Barbados": {
+    "canonicalZone": "America/Barbados",
+    "cityId": 3556,
+    "countryCode": "BB",
+    "name": "Bridgetown",
+    "referenceDistanceKm": 0.36,
+    "selection": "timezone-reference"
+  },
+  "America/Belem": {
+    "canonicalZone": "America/Belem",
+    "cityId": 4885,
+    "countryCode": "BR",
+    "name": "Belem",
+    "referenceDistanceKm": 2.16,
+    "selection": "name"
+  },
+  "America/Belize": {
+    "canonicalZone": "America/Belize",
+    "cityId": 6526,
+    "countryCode": "BZ",
+    "name": "Belize City",
+    "referenceDistanceKm": 0.0,
+    "selection": "name"
+  },
+  "America/Blanc-Sablon": {
+    "canonicalZone": "America/Puerto_Rico",
+    "cityId": 33208,
+    "countryCode": "PR",
+    "name": "San Juan",
+    "referenceDistanceKm": 0.45,
+    "selection": "timezone-reference"
+  },
+  "America/Boa_Vista": {
+    "canonicalZone": "America/Boa_Vista",
+    "cityId": 6271,
+    "countryCode": "BR",
+    "name": "Boa Vista",
+    "referenceDistanceKm": 0.52,
+    "selection": "name"
+  },
+  "America/Bogota": {
+    "canonicalZone": "America/Bogota",
+    "cityId": 8985,
+    "countryCode": "CO",
+    "name": "Bogota",
+    "referenceDistanceKm": 1.17,
+    "selection": "name"
+  },
+  "America/Boise": {
+    "canonicalZone": "America/Boise",
+    "cityId": 46749,
+    "countryCode": "US",
+    "name": "Boise",
+    "referenceDistanceKm": 0.45,
+    "selection": "name"
+  },
+  "America/Buenos_Aires": {
+    "canonicalZone": "America/Argentina/Buenos_Aires",
+    "cityId": 1997,
+    "countryCode": "AR",
+    "name": "Buenos Aires",
+    "referenceDistanceKm": 6.5,
+    "selection": "name"
+  },
+  "America/Campo_Grande": {
+    "canonicalZone": "America/Campo_Grande",
+    "cityId": 6025,
+    "countryCode": "BR",
+    "name": "Campo Grande",
+    "referenceDistanceKm": 3.65,
+    "selection": "name"
+  },
+  "America/Cancun": {
+    "canonicalZone": "America/Cancun",
+    "cityId": 28136,
+    "countryCode": "MX",
+    "name": "Cancun",
+    "referenceDistanceKm": 12.95,
+    "selection": "name"
+  },
+  "America/Caracas": {
+    "canonicalZone": "America/Caracas",
+    "cityId": 47669,
+    "countryCode": "VE",
+    "name": "Caracas",
+    "referenceDistanceKm": 5.94,
+    "selection": "name"
+  },
+  "America/Catamarca": {
+    "canonicalZone": "America/Argentina/Catamarca",
+    "cityId": 2085,
+    "countryCode": "AR",
+    "name": "San Fernando del Valle de Catamarca",
+    "referenceDistanceKm": 0.75,
+    "selection": "timezone-reference"
+  },
+  "America/Cayenne": {
+    "canonicalZone": "America/Cayenne",
+    "cityId": 17849,
+    "countryCode": "GF",
+    "name": "Cayenne",
+    "referenceDistanceKm": 0.52,
+    "selection": "name"
+  },
+  "America/Cayman": {
+    "canonicalZone": "America/Cayman",
+    "cityId": 26272,
+    "countryCode": "KY",
+    "name": "George Town",
+    "referenceDistanceKm": 1.79,
+    "selection": "timezone-reference"
+  },
+  "America/Chicago": {
+    "canonicalZone": "America/Chicago",
+    "cityId": 43572,
+    "countryCode": "US",
+    "name": "Chicago",
+    "referenceDistanceKm": 0.0,
+    "selection": "name"
+  },
+  "America/Chihuahua": {
+    "canonicalZone": "America/Chihuahua",
+    "cityId": 28784,
+    "countryCode": "MX",
+    "name": "Chihuahua",
+    "referenceDistanceKm": 0.99,
+    "selection": "name"
+  },
+  "America/Ciudad_Juarez": {
+    "canonicalZone": "America/Ciudad_Juarez",
+    "cityId": 28772,
+    "countryCode": "MX",
+    "name": "Ciudad Juarez",
+    "referenceDistanceKm": 0.49,
+    "selection": "name"
+  },
+  "America/Coral_Harbour": {
+    "canonicalZone": "America/Panama",
+    "cityId": 30479,
+    "countryCode": "PA",
+    "name": "Panama",
+    "referenceDistanceKm": 2.98,
+    "selection": "name"
+  },
+  "America/Cordoba": {
+    "canonicalZone": "America/Argentina/Cordoba",
+    "cityId": 2240,
+    "countryCode": "AR",
+    "name": "Cordoba",
+    "referenceDistanceKm": 1.16,
+    "selection": "name"
+  },
+  "America/Costa_Rica": {
+    "canonicalZone": "America/Costa_Rica",
+    "cityId": 9086,
+    "countryCode": "CR",
+    "name": "San Jose",
+    "referenceDistanceKm": 0.52,
+    "selection": "timezone-reference"
+  },
+  "America/Coyhaique": {
+    "canonicalZone": "America/Coyhaique",
+    "cityId": 7577,
+    "countryCode": "CL",
+    "name": "Coihaique",
+    "referenceDistanceKm": 1.51,
+    "selection": "timezone-reference"
+  },
+  "America/Creston": {
+    "canonicalZone": "America/Phoenix",
+    "cityId": 45819,
+    "countryCode": "US",
+    "name": "Phoenix",
+    "referenceDistanceKm": 0.36,
+    "selection": "name"
+  },
+  "America/Cuiaba": {
+    "canonicalZone": "America/Cuiaba",
+    "cityId": 5891,
+    "countryCode": "BR",
+    "name": "Cuiaba",
+    "referenceDistanceKm": 2.57,
+    "selection": "name"
+  },
+  "America/Curacao": {
+    "canonicalZone": "America/Curacao",
+    "cityId": 9310,
+    "countryCode": "CW",
+    "name": "Sint Michiel Liber",
+    "referenceDistanceKm": 4.3,
+    "selection": "timezone-reference"
+  },
+  "America/Dawson_Creek": {
+    "canonicalZone": "America/Dawson_Creek",
+    "cityId": 6607,
+    "countryCode": "CA",
+    "name": "Dawson Creek",
+    "referenceDistanceKm": 0.85,
+    "selection": "name"
+  },
+  "America/Denver": {
+    "canonicalZone": "America/Denver",
+    "cityId": 46502,
+    "countryCode": "US",
+    "name": "Denver",
+    "referenceDistanceKm": 0.37,
+    "selection": "name"
+  },
+  "America/Detroit": {
+    "canonicalZone": "America/Detroit",
+    "cityId": 44170,
+    "countryCode": "US",
+    "name": "Detroit",
+    "referenceDistanceKm": 0.38,
+    "selection": "name"
+  },
+  "America/Dominica": {
+    "canonicalZone": "America/Dominica",
+    "cityId": 12566,
+    "countryCode": "DM",
+    "name": "Roseau",
+    "referenceDistanceKm": 1.07,
+    "selection": "timezone-reference"
+  },
+  "America/Edmonton": {
+    "canonicalZone": "America/Edmonton",
+    "cityId": 6621,
+    "countryCode": "CA",
+    "name": "Edmonton",
+    "referenceDistanceKm": 0.22,
+    "selection": "name"
+  },
+  "America/Eirunepe": {
+    "canonicalZone": "America/Eirunepe",
+    "cityId": 6264,
+    "countryCode": "BR",
+    "name": "Eirunepe",
+    "referenceDistanceKm": 0.83,
+    "selection": "name"
+  },
+  "America/El_Salvador": {
+    "canonicalZone": "America/El_Salvador",
+    "cityId": 38190,
+    "countryCode": "SV",
+    "name": "San Salvador",
+    "referenceDistanceKm": 1.55,
+    "selection": "timezone-reference"
+  },
+  "America/Ensenada": {
+    "canonicalZone": "America/Tijuana",
+    "cityId": 28424,
+    "countryCode": "MX",
+    "name": "Tijuana",
+    "referenceDistanceKm": 4.02,
+    "selection": "name"
+  },
+  "America/Fort_Wayne": {
+    "canonicalZone": "America/Indiana/Indianapolis",
+    "cityId": 41476,
+    "countryCode": "US",
+    "name": "Indianapolis",
+    "referenceDistanceKm": 0.25,
+    "selection": "name"
+  },
+  "America/Fortaleza": {
+    "canonicalZone": "America/Fortaleza",
+    "cityId": 4767,
+    "countryCode": "BR",
+    "name": "Fortaleza",
+    "referenceDistanceKm": 4.45,
+    "selection": "name"
+  },
+  "America/Glace_Bay": {
+    "canonicalZone": "America/Glace_Bay",
+    "cityId": 6639,
+    "countryCode": "CA",
+    "name": "Glace Bay",
+    "referenceDistanceKm": 0.77,
+    "selection": "name"
+  },
+  "America/Godthab": {
+    "canonicalZone": "America/Nuuk",
+    "cityId": 17922,
+    "countryCode": "GL",
+    "name": "Nuuk",
+    "referenceDistanceKm": 0.74,
+    "selection": "name"
+  },
+  "America/Goose_Bay": {
+    "canonicalZone": "America/Goose_Bay",
+    "cityId": 6653,
+    "countryCode": "CA",
+    "name": "Happy Valley-Goose Bay",
+    "referenceDistanceKm": 6.85,
+    "selection": "timezone-reference"
+  },
+  "America/Grand_Turk": {
+    "canonicalZone": "America/Grand_Turk",
+    "cityId": 38339,
+    "countryCode": "TC",
+    "name": "Cockburn Town",
+    "referenceDistanceKm": 1.01,
+    "selection": "timezone-reference"
+  },
+  "America/Grenada": {
+    "canonicalZone": "America/Grenada",
+    "cityId": 17785,
+    "countryCode": "GD",
+    "name": "Saint George's",
+    "referenceDistanceKm": 1.11,
+    "selection": "timezone-reference"
+  },
+  "America/Guadeloupe": {
+    "canonicalZone": "America/Guadeloupe",
+    "cityId": 17986,
+    "countryCode": "GP",
+    "name": "Pointe-a-Pitre",
+    "referenceDistanceKm": 1.03,
+    "selection": "timezone-reference"
+  },
+  "America/Guatemala": {
+    "canonicalZone": "America/Guatemala",
+    "cityId": 18427,
+    "countryCode": "GT",
+    "name": "Guatemala City",
+    "referenceDistanceKm": 1.03,
+    "selection": "name"
+  },
+  "America/Guayaquil": {
+    "canonicalZone": "America/Guayaquil",
+    "cityId": 12760,
+    "countryCode": "EC",
+    "name": "Guayaquil",
+    "referenceDistanceKm": 9.79,
+    "selection": "name"
+  },
+  "America/Guyana": {
+    "canonicalZone": "America/Guyana",
+    "cityId": 18495,
+    "countryCode": "GY",
+    "name": "Georgetown",
+    "referenceDistanceKm": 0.74,
+    "selection": "timezone-reference"
+  },
+  "America/Halifax": {
+    "canonicalZone": "America/Halifax",
+    "cityId": 6908,
+    "countryCode": "CA",
+    "name": "Halifax",
+    "referenceDistanceKm": 2.37,
+    "selection": "name"
+  },
+  "America/Havana": {
+    "canonicalZone": "America/Havana",
+    "cityId": 9205,
+    "countryCode": "CU",
+    "name": "Havana",
+    "referenceDistanceKm": 1.41,
+    "selection": "name"
+  },
+  "America/Hermosillo": {
+    "canonicalZone": "America/Hermosillo",
+    "cityId": 28678,
+    "countryCode": "MX",
+    "name": "Hermosillo",
+    "referenceDistanceKm": 3.93,
+    "selection": "name"
+  },
+  "America/Indiana/Indianapolis": {
+    "canonicalZone": "America/Indiana/Indianapolis",
+    "cityId": 41476,
+    "countryCode": "US",
+    "name": "Indianapolis",
+    "referenceDistanceKm": 0.25,
+    "selection": "name"
+  },
+  "America/Indiana/Knox": {
+    "canonicalZone": "America/Indiana/Knox",
+    "cityId": 43864,
+    "countryCode": "US",
+    "name": "Plymouth",
+    "referenceDistanceKm": 26.76,
+    "selection": "timezone-reference"
+  },
+  "America/Indiana/Tell_City": {
+    "canonicalZone": "America/Indiana/Tell_City",
+    "cityId": 41503,
+    "countryCode": "US",
+    "name": "Tell City",
+    "referenceDistanceKm": 0.83,
+    "selection": "name"
+  },
+  "America/Indiana/Vevay": {
+    "canonicalZone": "America/Indiana/Vevay",
+    "cityId": 41483,
+    "countryCode": "US",
+    "name": "Madison",
+    "referenceDistanceKm": 27.14,
+    "selection": "timezone-reference"
+  },
+  "America/Indiana/Vincennes": {
+    "canonicalZone": "America/Indiana/Vincennes",
+    "cityId": 41505,
+    "countryCode": "US",
+    "name": "Vincennes",
+    "referenceDistanceKm": 0.33,
+    "selection": "name"
+  },
+  "America/Indiana/Winamac": {
+    "canonicalZone": "America/Indiana/Winamac",
+    "cityId": 43868,
+    "countryCode": "US",
+    "name": "Rochester",
+    "referenceDistanceKm": 32.13,
+    "selection": "timezone-reference"
+  },
+  "America/Indianapolis": {
+    "canonicalZone": "America/Indiana/Indianapolis",
+    "cityId": 41476,
+    "countryCode": "US",
+    "name": "Indianapolis",
+    "referenceDistanceKm": 0.25,
+    "selection": "name"
+  },
+  "America/Iqaluit": {
+    "canonicalZone": "America/Iqaluit",
+    "cityId": 6662,
+    "countryCode": "CA",
+    "name": "Iqaluit",
+    "referenceDistanceKm": 3.21,
+    "selection": "name"
+  },
+  "America/Jamaica": {
+    "canonicalZone": "America/Jamaica",
+    "cityId": 25130,
+    "countryCode": "JM",
+    "name": "Kingston",
+    "referenceDistanceKm": 3.57,
+    "selection": "timezone-reference"
+  },
+  "America/Jujuy": {
+    "canonicalZone": "America/Argentina/Jujuy",
+    "cityId": 2070,
+    "countryCode": "AR",
+    "name": "San Salvador de Jujuy",
+    "referenceDistanceKm": 0.74,
+    "selection": "timezone-reference"
+  },
+  "America/Juneau": {
+    "canonicalZone": "America/Juneau",
+    "cityId": 46708,
+    "countryCode": "US",
+    "name": "Juneau",
+    "referenceDistanceKm": 0.22,
+    "selection": "name"
+  },
+  "America/Kentucky/Louisville": {
+    "canonicalZone": "America/Kentucky/Louisville",
+    "cityId": 41613,
+    "countryCode": "US",
+    "name": "Louisville",
+    "referenceDistanceKm": 0.47,
+    "selection": "name"
+  },
+  "America/Kentucky/Monticello": {
+    "canonicalZone": "America/Kentucky/Monticello",
+    "cityId": 41621,
+    "countryCode": "US",
+    "name": "Monticello",
+    "referenceDistanceKm": 0.08,
+    "selection": "name"
+  },
+  "America/Knox_IN": {
+    "canonicalZone": "America/Indiana/Knox",
+    "cityId": 43864,
+    "countryCode": "US",
+    "name": "Plymouth",
+    "referenceDistanceKm": 26.76,
+    "selection": "timezone-reference"
+  },
+  "America/Kralendijk": {
+    "canonicalZone": "America/Kralendijk",
+    "cityId": 4413,
+    "countryCode": "BQ",
+    "name": "Kralendijk",
+    "referenceDistanceKm": 0.73,
+    "selection": "name"
+  },
+  "America/La_Paz": {
+    "canonicalZone": "America/La_Paz",
+    "cityId": 4394,
+    "countryCode": "BO",
+    "name": "La Paz",
+    "referenceDistanceKm": 0.0,
+    "selection": "name"
+  },
+  "America/Lima": {
+    "canonicalZone": "America/Lima",
+    "cityId": 30697,
+    "countryCode": "PE",
+    "name": "Lima",
+    "referenceDistanceKm": 2.44,
+    "selection": "name"
+  },
+  "America/Los_Angeles": {
+    "canonicalZone": "America/Los_Angeles",
+    "cityId": 46162,
+    "countryCode": "US",
+    "name": "Los Angeles",
+    "referenceDistanceKm": 0.36,
+    "selection": "name"
+  },
+  "America/Louisville": {
+    "canonicalZone": "America/Kentucky/Louisville",
+    "cityId": 41613,
+    "countryCode": "US",
+    "name": "Louisville",
+    "referenceDistanceKm": 0.47,
+    "selection": "name"
+  },
+  "America/Lower_Princes": {
+    "canonicalZone": "America/Lower_Princes",
+    "cityId": 38245,
+    "countryCode": "SX",
+    "name": "Philipsburg",
+    "referenceDistanceKm": 2.4,
+    "selection": "timezone-reference"
+  },
+  "America/Maceio": {
+    "canonicalZone": "America/Maceio",
+    "cityId": 4676,
+    "countryCode": "BR",
+    "name": "Maceio",
+    "referenceDistanceKm": 2.58,
+    "selection": "name"
+  },
+  "America/Managua": {
+    "canonicalZone": "America/Managua",
+    "cityId": 29811,
+    "countryCode": "NI",
+    "name": "Managua",
+    "referenceDistanceKm": 4.25,
+    "selection": "name"
+  },
+  "America/Manaus": {
+    "canonicalZone": "America/Manaus",
+    "cityId": 6256,
+    "countryCode": "BR",
+    "name": "Manaus",
+    "referenceDistanceKm": 3.99,
+    "selection": "name"
+  },
+  "America/Marigot": {
+    "canonicalZone": "America/Marigot",
+    "cityId": 26938,
+    "countryCode": "MF",
+    "name": "Marigot",
+    "referenceDistanceKm": 0.51,
+    "selection": "name"
+  },
+  "America/Martinique": {
+    "canonicalZone": "America/Martinique",
+    "cityId": 27313,
+    "countryCode": "MQ",
+    "name": "Fort-de-France",
+    "referenceDistanceKm": 1.82,
+    "selection": "timezone-reference"
+  },
+  "America/Mazatlan": {
+    "canonicalZone": "America/Mazatlan",
+    "cityId": 28600,
+    "countryCode": "MX",
+    "name": "Mazatlan",
+    "referenceDistanceKm": 1.63,
+    "selection": "name"
+  },
+  "America/Mendoza": {
+    "canonicalZone": "America/Argentina/Mendoza",
+    "cityId": 2141,
+    "countryCode": "AR",
+    "name": "Mendoza",
+    "referenceDistanceKm": 1.45,
+    "selection": "name"
+  },
+  "America/Menominee": {
+    "canonicalZone": "America/Menominee",
+    "cityId": 44240,
+    "countryCode": "US",
+    "name": "Menominee",
+    "referenceDistanceKm": 0.41,
+    "selection": "name"
+  },
+  "America/Merida": {
+    "canonicalZone": "America/Merida",
+    "cityId": 27917,
+    "countryCode": "MX",
+    "name": "Merida",
+    "referenceDistanceKm": 1.52,
+    "selection": "name"
+  },
+  "America/Metlakatla": {
+    "canonicalZone": "America/Metlakatla",
+    "cityId": 46709,
+    "countryCode": "US",
+    "name": "Ketchikan",
+    "referenceDistanceKm": 24.15,
+    "selection": "timezone-reference"
+  },
+  "America/Mexico_City": {
+    "canonicalZone": "America/Mexico_City",
+    "cityId": 28095,
+    "countryCode": "MX",
+    "name": "Mexico City",
+    "referenceDistanceKm": 3.94,
+    "selection": "name"
+  },
+  "America/Miquelon": {
+    "canonicalZone": "America/Miquelon",
+    "cityId": 33127,
+    "countryCode": "PM",
+    "name": "Miquelon",
+    "referenceDistanceKm": 6.59,
+    "selection": "name"
+  },
+  "America/Moncton": {
+    "canonicalZone": "America/Moncton",
+    "cityId": 6715,
+    "countryCode": "CA",
+    "name": "Moncton",
+    "referenceDistanceKm": 1.7,
+    "selection": "name"
+  },
+  "America/Monterrey": {
+    "canonicalZone": "America/Monterrey",
+    "cityId": 28592,
+    "countryCode": "MX",
+    "name": "Monterrey",
+    "referenceDistanceKm": 1.52,
+    "selection": "name"
+  },
+  "America/Montevideo": {
+    "canonicalZone": "America/Montevideo",
+    "cityId": 47434,
+    "countryCode": "UY",
+    "name": "Montevideo",
+    "referenceDistanceKm": 2.29,
+    "selection": "name"
+  },
+  "America/Montreal": {
+    "canonicalZone": "America/Toronto",
+    "cityId": 6870,
+    "countryCode": "CA",
+    "name": "Toronto",
+    "referenceDistanceKm": 6.29,
+    "selection": "name"
+  },
+  "America/Montserrat": {
+    "canonicalZone": "America/Montserrat",
+    "cityId": 27331,
+    "countryCode": "MS",
+    "name": "Plymouth",
+    "referenceDistanceKm": 1.03,
+    "selection": "timezone-reference"
+  },
+  "America/Nassau": {
+    "canonicalZone": "America/Nassau",
+    "cityId": 6313,
+    "countryCode": "BS",
+    "name": "Nassau",
+    "referenceDistanceKm": 2.78,
+    "selection": "name"
+  },
+  "America/New_York": {
+    "canonicalZone": "America/New_York",
+    "cityId": 45004,
+    "countryCode": "US",
+    "name": "New York City",
+    "referenceDistanceKm": 0.55,
+    "selection": "name"
+  },
+  "America/Nipigon": {
+    "canonicalZone": "America/Toronto",
+    "cityId": 6870,
+    "countryCode": "CA",
+    "name": "Toronto",
+    "referenceDistanceKm": 6.29,
+    "selection": "name"
+  },
+  "America/North_Dakota/New_Salem": {
+    "canonicalZone": "America/North_Dakota/New_Salem",
+    "cityId": 46800,
+    "countryCode": "US",
+    "name": "Mandan",
+    "referenceDistanceKm": 39.65,
+    "selection": "timezone-reference"
+  },
+  "America/Nuuk": {
+    "canonicalZone": "America/Nuuk",
+    "cityId": 17922,
+    "countryCode": "GL",
+    "name": "Nuuk",
+    "referenceDistanceKm": 0.74,
+    "selection": "name"
+  },
+  "America/Ojinaga": {
+    "canonicalZone": "America/Ojinaga",
+    "cityId": 28570,
+    "countryCode": "MX",
+    "name": "Ojinaga",
+    "referenceDistanceKm": 11.93,
+    "selection": "name"
+  },
+  "America/Panama": {
+    "canonicalZone": "America/Panama",
+    "cityId": 30479,
+    "countryCode": "PA",
+    "name": "Panama",
+    "referenceDistanceKm": 2.98,
+    "selection": "name"
+  },
+  "America/Pangnirtung": {
+    "canonicalZone": "America/Iqaluit",
+    "cityId": 6662,
+    "countryCode": "CA",
+    "name": "Iqaluit",
+    "referenceDistanceKm": 3.21,
+    "selection": "name"
+  },
+  "America/Paramaribo": {
+    "canonicalZone": "America/Paramaribo",
+    "cityId": 38143,
+    "countryCode": "SR",
+    "name": "Paramaribo",
+    "referenceDistanceKm": 4.09,
+    "selection": "name"
+  },
+  "America/Phoenix": {
+    "canonicalZone": "America/Phoenix",
+    "cityId": 45819,
+    "countryCode": "US",
+    "name": "Phoenix",
+    "referenceDistanceKm": 0.36,
+    "selection": "name"
+  },
+  "America/Port-au-Prince": {
+    "canonicalZone": "America/Port-au-Prince",
+    "cityId": 18667,
+    "countryCode": "HT",
+    "name": "Port-au-Prince",
+    "referenceDistanceKm": 1.02,
+    "selection": "name"
+  },
+  "America/Port_of_Spain": {
+    "canonicalZone": "America/Port_of_Spain",
+    "cityId": 39547,
+    "countryCode": "TT",
+    "name": "Port of Spain",
+    "referenceDistanceKm": 2.25,
+    "selection": "name"
+  },
+  "America/Porto_Acre": {
+    "canonicalZone": "America/Rio_Branco",
+    "cityId": 6250,
+    "countryCode": "BR",
+    "name": "Rio Branco",
+    "referenceDistanceKm": 1.16,
+    "selection": "name"
+  },
+  "America/Porto_Velho": {
+    "canonicalZone": "America/Porto_Velho",
+    "cityId": 6251,
+    "countryCode": "BR",
+    "name": "Porto Velho",
+    "referenceDistanceKm": 0.74,
+    "selection": "name"
+  },
+  "America/Puerto_Rico": {
+    "canonicalZone": "America/Puerto_Rico",
+    "cityId": 33208,
+    "countryCode": "PR",
+    "name": "San Juan",
+    "referenceDistanceKm": 0.45,
+    "selection": "timezone-reference"
+  },
+  "America/Punta_Arenas": {
+    "canonicalZone": "America/Punta_Arenas",
+    "cityId": 7522,
+    "countryCode": "CL",
+    "name": "Punta Arenas",
+    "referenceDistanceKm": 0.44,
+    "selection": "name"
+  },
+  "America/Rainy_River": {
+    "canonicalZone": "America/Winnipeg",
+    "cityId": 6902,
+    "countryCode": "CA",
+    "name": "Winnipeg",
+    "referenceDistanceKm": 0.37,
+    "selection": "name"
+  },
+  "America/Recife": {
+    "canonicalZone": "America/Recife",
+    "cityId": 4552,
+    "countryCode": "BR",
+    "name": "Recife",
+    "referenceDistanceKm": 2.2,
+    "selection": "name"
+  },
+  "America/Regina": {
+    "canonicalZone": "America/Regina",
+    "cityId": 6787,
+    "countryCode": "CA",
+    "name": "Regina",
+    "referenceDistanceKm": 5.95,
+    "selection": "name"
+  },
+  "America/Rio_Branco": {
+    "canonicalZone": "America/Rio_Branco",
+    "cityId": 6250,
+    "countryCode": "BR",
+    "name": "Rio Branco",
+    "referenceDistanceKm": 1.16,
+    "selection": "name"
+  },
+  "America/Rosario": {
+    "canonicalZone": "America/Argentina/Cordoba",
+    "cityId": 2240,
+    "countryCode": "AR",
+    "name": "Cordoba",
+    "referenceDistanceKm": 1.16,
+    "selection": "name"
+  },
+  "America/Santa_Isabel": {
+    "canonicalZone": "America/Tijuana",
+    "cityId": 28424,
+    "countryCode": "MX",
+    "name": "Tijuana",
+    "referenceDistanceKm": 4.02,
+    "selection": "name"
+  },
+  "America/Santarem": {
+    "canonicalZone": "America/Santarem",
+    "cityId": 4525,
+    "countryCode": "BR",
+    "name": "Santarem",
+    "referenceDistanceKm": 17.42,
+    "selection": "name"
+  },
+  "America/Santiago": {
+    "canonicalZone": "America/Santiago",
+    "cityId": 7506,
+    "countryCode": "CL",
+    "name": "Santiago",
+    "referenceDistanceKm": 1.9,
+    "selection": "name"
+  },
+  "America/Santo_Domingo": {
+    "canonicalZone": "America/Santo_Domingo",
+    "cityId": 12591,
+    "countryCode": "DO",
+    "name": "Santo Domingo",
+    "referenceDistanceKm": 10.19,
+    "selection": "name"
+  },
+  "America/Sao_Paulo": {
+    "canonicalZone": "America/Sao_Paulo",
+    "cityId": 5122,
+    "countryCode": "BR",
+    "name": "Sao Paulo",
+    "referenceDistanceKm": 3.02,
+    "selection": "name"
+  },
+  "America/Shiprock": {
+    "canonicalZone": "America/Denver",
+    "cityId": 46502,
+    "countryCode": "US",
+    "name": "Denver",
+    "referenceDistanceKm": 0.37,
+    "selection": "name"
+  },
+  "America/Sitka": {
+    "canonicalZone": "America/Sitka",
+    "cityId": 46713,
+    "countryCode": "US",
+    "name": "Sitka",
+    "referenceDistanceKm": 14.16,
+    "selection": "name"
+  },
+  "America/St_Barthelemy": {
+    "canonicalZone": "America/St_Barthelemy",
+    "cityId": 4351,
+    "countryCode": "BL",
+    "name": "Gustavia",
+    "referenceDistanceKm": 1.85,
+    "selection": "timezone-reference"
+  },
+  "America/St_Johns": {
+    "canonicalZone": "America/St_Johns",
+    "cityId": 6909,
+    "countryCode": "CA",
+    "name": "St. John's",
+    "referenceDistanceKm": 0.89,
+    "selection": "name"
+  },
+  "America/St_Kitts": {
+    "canonicalZone": "America/St_Kitts",
+    "cityId": 26072,
+    "countryCode": "KN",
+    "name": "Basseterre",
+    "referenceDistanceKm": 1.8,
+    "selection": "timezone-reference"
+  },
+  "America/St_Lucia": {
+    "canonicalZone": "America/St_Lucia",
+    "cityId": 26497,
+    "countryCode": "LC",
+    "name": "Castries",
+    "referenceDistanceKm": 2.14,
+    "selection": "timezone-reference"
+  },
+  "America/St_Thomas": {
+    "canonicalZone": "America/St_Thomas",
+    "cityId": 47691,
+    "countryCode": "VI",
+    "name": "Charlotte Amalie",
+    "referenceDistanceKm": 1.17,
+    "selection": "timezone-reference"
+  },
+  "America/St_Vincent": {
+    "canonicalZone": "America/St_Vincent",
+    "cityId": 47581,
+    "countryCode": "VC",
+    "name": "Kingstown Park",
+    "referenceDistanceKm": 1.33,
+    "selection": "timezone-reference"
+  },
+  "America/Swift_Current": {
+    "canonicalZone": "America/Swift_Current",
+    "cityId": 6859,
+    "countryCode": "CA",
+    "name": "Swift Current",
+    "referenceDistanceKm": 2.4,
+    "selection": "name"
+  },
+  "America/Tegucigalpa": {
+    "canonicalZone": "America/Tegucigalpa",
+    "cityId": 18522,
+    "countryCode": "HN",
+    "name": "Tegucigalpa",
+    "referenceDistanceKm": 2.34,
+    "selection": "name"
+  },
+  "America/Thunder_Bay": {
+    "canonicalZone": "America/Toronto",
+    "cityId": 6870,
+    "countryCode": "CA",
+    "name": "Toronto",
+    "referenceDistanceKm": 6.29,
+    "selection": "name"
+  },
+  "America/Tijuana": {
+    "canonicalZone": "America/Tijuana",
+    "cityId": 28424,
+    "countryCode": "MX",
+    "name": "Tijuana",
+    "referenceDistanceKm": 4.02,
+    "selection": "name"
+  },
+  "America/Toronto": {
+    "canonicalZone": "America/Toronto",
+    "cityId": 6870,
+    "countryCode": "CA",
+    "name": "Toronto",
+    "referenceDistanceKm": 6.29,
+    "selection": "name"
+  },
+  "America/Tortola": {
+    "canonicalZone": "America/Tortola",
+    "cityId": 47690,
+    "countryCode": "VG",
+    "name": "Road Town",
+    "referenceDistanceKm": 2.25,
+    "selection": "timezone-reference"
+  },
+  "America/Vancouver": {
+    "canonicalZone": "America/Vancouver",
+    "cityId": 6877,
+    "countryCode": "CA",
+    "name": "Vancouver",
+    "referenceDistanceKm": 1.87,
+    "selection": "name"
+  },
+  "America/Virgin": {
+    "canonicalZone": "America/Puerto_Rico",
+    "cityId": 33208,
+    "countryCode": "PR",
+    "name": "San Juan",
+    "referenceDistanceKm": 0.45,
+    "selection": "timezone-reference"
+  },
+  "America/Whitehorse": {
+    "canonicalZone": "America/Whitehorse",
+    "cityId": 6896,
+    "countryCode": "CA",
+    "name": "Whitehorse",
+    "referenceDistanceKm": 0.37,
+    "selection": "name"
+  },
+  "America/Winnipeg": {
+    "canonicalZone": "America/Winnipeg",
+    "cityId": 6902,
+    "countryCode": "CA",
+    "name": "Winnipeg",
+    "referenceDistanceKm": 0.37,
+    "selection": "name"
+  },
+  "America/Yellowknife": {
+    "canonicalZone": "America/Edmonton",
+    "cityId": 6621,
+    "countryCode": "CA",
+    "name": "Edmonton",
+    "referenceDistanceKm": 0.22,
+    "selection": "name"
+  },
+  "Antarctica/DumontDUrville": {
+    "canonicalZone": "Pacific/Port_Moresby",
+    "cityId": 30766,
+    "countryCode": "PG",
+    "name": "Port Moresby",
+    "referenceDistanceKm": 6.83,
+    "selection": "name"
+  },
+  "Antarctica/McMurdo": {
+    "canonicalZone": "Pacific/Auckland",
+    "cityId": 30435,
+    "countryCode": "NZ",
+    "name": "Auckland",
+    "referenceDistanceKm": 0.47,
+    "selection": "name"
+  },
+  "Antarctica/South_Pole": {
+    "canonicalZone": "Pacific/Auckland",
+    "cityId": 30435,
+    "countryCode": "NZ",
+    "name": "Auckland",
+    "referenceDistanceKm": 0.47,
+    "selection": "name"
+  },
+  "Antarctica/Syowa": {
+    "canonicalZone": "Asia/Riyadh",
+    "cityId": 1154,
+    "countryCode": "SA",
+    "name": "Riyadh",
+    "referenceDistanceKm": 6.31,
+    "selection": "name"
+  },
+  "Arctic/Longyearbyen": {
+    "canonicalZone": "Arctic/Longyearbyen",
+    "cityId": 37875,
+    "countryCode": "SJ",
+    "name": "Longyearbyen",
+    "referenceDistanceKm": 25.74,
+    "selection": "name"
+  },
+  "Asia/Aden": {
+    "canonicalZone": "Asia/Aden",
+    "cityId": 1599,
+    "countryCode": "YE",
+    "name": "Aden",
+    "referenceDistanceKm": 17.67,
+    "selection": "name"
+  },
+  "Asia/Almaty": {
+    "canonicalZone": "Asia/Almaty",
+    "cityId": 26456,
+    "countryCode": "KZ",
+    "name": "Almaty",
+    "referenceDistanceKm": 1.96,
+    "selection": "name"
+  },
+  "Asia/Amman": {
+    "canonicalZone": "Asia/Amman",
+    "cityId": 967,
+    "countryCode": "JO",
+    "name": "Amman",
+    "referenceDistanceKm": 1.93,
+    "selection": "name"
+  },
+  "Asia/Anadyr": {
+    "canonicalZone": "Asia/Anadyr",
+    "cityId": 37265,
+    "countryCode": "RU",
+    "name": "Anadyr",
+    "referenceDistanceKm": 2.56,
+    "selection": "name"
+  },
+  "Asia/Aqtobe": {
+    "canonicalZone": "Asia/Aqtobe",
+    "cityId": 26312,
+    "countryCode": "KZ",
+    "name": "Aqtobe",
+    "referenceDistanceKm": 3.1,
+    "selection": "name"
+  },
+  "Asia/Ashgabat": {
+    "canonicalZone": "Asia/Ashgabat",
+    "cityId": 38789,
+    "countryCode": "TM",
+    "name": "Ashgabat",
+    "referenceDistanceKm": 0.29,
+    "selection": "name"
+  },
+  "Asia/Ashkhabad": {
+    "canonicalZone": "Asia/Ashgabat",
+    "cityId": 38789,
+    "countryCode": "TM",
+    "name": "Ashgabat",
+    "referenceDistanceKm": 0.29,
+    "selection": "name"
+  },
+  "Asia/Atyrau": {
+    "canonicalZone": "Asia/Atyrau",
+    "cityId": 26311,
+    "countryCode": "KZ",
+    "name": "Atyrau",
+    "referenceDistanceKm": 4.05,
+    "selection": "name"
+  },
+  "Asia/Baghdad": {
+    "canonicalZone": "Asia/Baghdad",
+    "cityId": 796,
+    "countryCode": "IQ",
+    "name": "Baghdad",
+    "referenceDistanceKm": 1.91,
+    "selection": "name"
+  },
+  "Asia/Bahrain": {
+    "canonicalZone": "Asia/Bahrain",
+    "cityId": 4296,
+    "countryCode": "BH",
+    "name": "Al Muharraq",
+    "referenceDistanceKm": 13.97,
+    "selection": "timezone-reference"
+  },
+  "Asia/Baku": {
+    "canonicalZone": "Asia/Baku",
+    "cityId": 3420,
+    "countryCode": "AZ",
+    "name": "Baku",
+    "referenceDistanceKm": 3.41,
+    "selection": "name"
+  },
+  "Asia/Bangkok": {
+    "canonicalZone": "Asia/Bangkok",
+    "cityId": 38629,
+    "countryCode": "TH",
+    "name": "Bangkok",
+    "referenceDistanceKm": 1.8,
+    "selection": "name"
+  },
+  "Asia/Barnaul": {
+    "canonicalZone": "Asia/Barnaul",
+    "cityId": 36976,
+    "countryCode": "RU",
+    "name": "Barnaul",
+    "referenceDistanceKm": 0.99,
+    "selection": "name"
+  },
+  "Asia/Beirut": {
+    "canonicalZone": "Asia/Beirut",
+    "cityId": 1054,
+    "countryCode": "LB",
+    "name": "Beirut",
+    "referenceDistanceKm": 1.18,
+    "selection": "name"
+  },
+  "Asia/Bishkek": {
+    "canonicalZone": "Asia/Bishkek",
+    "cityId": 26004,
+    "countryCode": "KG",
+    "name": "Bishkek",
+    "referenceDistanceKm": 3.43,
+    "selection": "name"
+  },
+  "Asia/Brunei": {
+    "canonicalZone": "Asia/Brunei",
+    "cityId": 4357,
+    "countryCode": "BN",
+    "name": "Bandar Seri Begawan",
+    "referenceDistanceKm": 3.77,
+    "selection": "timezone-reference"
+  },
+  "Asia/Calcutta": {
+    "canonicalZone": "Asia/Kolkata",
+    "cityId": 22265,
+    "countryCode": "IN",
+    "name": "Kolkata",
+    "referenceDistanceKm": 3.04,
+    "selection": "name"
+  },
+  "Asia/Chita": {
+    "canonicalZone": "Asia/Chita",
+    "cityId": 37194,
+    "countryCode": "RU",
+    "name": "Chita",
+    "referenceDistanceKm": 3.18,
+    "selection": "name"
+  },
+  "Asia/Choibalsan": {
+    "canonicalZone": "Asia/Ulaanbaatar",
+    "cityId": 27272,
+    "countryCode": "MN",
+    "name": "Ulan Bator",
+    "referenceDistanceKm": 0.78,
+    "selection": "timezone-reference"
+  },
+  "Asia/Chongqing": {
+    "canonicalZone": "Asia/Shanghai",
+    "cityId": 7970,
+    "countryCode": "CN",
+    "name": "Shanghai",
+    "referenceDistanceKm": 1.61,
+    "selection": "name"
+  },
+  "Asia/Chungking": {
+    "canonicalZone": "Asia/Shanghai",
+    "cityId": 7970,
+    "countryCode": "CN",
+    "name": "Shanghai",
+    "referenceDistanceKm": 1.61,
+    "selection": "name"
+  },
+  "Asia/Colombo": {
+    "canonicalZone": "Asia/Colombo",
+    "cityId": 26560,
+    "countryCode": "LK",
+    "name": "Colombo",
+    "referenceDistanceKm": 0.37,
+    "selection": "name"
+  },
+  "Asia/Dacca": {
+    "canonicalZone": "Asia/Dhaka",
+    "cityId": 3603,
+    "countryCode": "BD",
+    "name": "Dhaka",
+    "referenceDistanceKm": 1.01,
+    "selection": "name"
+  },
+  "Asia/Damascus": {
+    "canonicalZone": "Asia/Damascus",
+    "cityId": 38294,
+    "countryCode": "SY",
+    "name": "Damascus",
+    "referenceDistanceKm": 1.45,
+    "selection": "name"
+  },
+  "Asia/Dhaka": {
+    "canonicalZone": "Asia/Dhaka",
+    "cityId": 3603,
+    "countryCode": "BD",
+    "name": "Dhaka",
+    "referenceDistanceKm": 1.01,
+    "selection": "name"
+  },
+  "Asia/Dili": {
+    "canonicalZone": "Asia/Dili",
+    "cityId": 38774,
+    "countryCode": "TL",
+    "name": "Dili",
+    "referenceDistanceKm": 1.84,
+    "selection": "name"
+  },
+  "Asia/Dubai": {
+    "canonicalZone": "Asia/Dubai",
+    "cityId": 337,
+    "countryCode": "AE",
+    "name": "Dubai",
+    "referenceDistanceKm": 28.73,
+    "selection": "name"
+  },
+  "Asia/Dushanbe": {
+    "canonicalZone": "Asia/Dushanbe",
+    "cityId": 38747,
+    "countryCode": "TJ",
+    "name": "Dushanbe",
+    "referenceDistanceKm": 5.12,
+    "selection": "name"
+  },
+  "Asia/Famagusta": {
+    "canonicalZone": "Asia/Famagusta",
+    "cityId": 9328,
+    "countryCode": "CY",
+    "name": "Famagusta",
+    "referenceDistanceKm": 0.98,
+    "selection": "name"
+  },
+  "Asia/Gaza": {
+    "canonicalZone": "Asia/Gaza",
+    "cityId": 33228,
+    "countryCode": "PS",
+    "name": "Gaza",
+    "referenceDistanceKm": 0.32,
+    "selection": "name"
+  },
+  "Asia/Harbin": {
+    "canonicalZone": "Asia/Shanghai",
+    "cityId": 7970,
+    "countryCode": "CN",
+    "name": "Shanghai",
+    "referenceDistanceKm": 1.61,
+    "selection": "name"
+  },
+  "Asia/Hebron": {
+    "canonicalZone": "Asia/Hebron",
+    "cityId": 33316,
+    "countryCode": "PS",
+    "name": "Hebron",
+    "referenceDistanceKm": 0.6,
+    "selection": "name"
+  },
+  "Asia/Ho_Chi_Minh": {
+    "canonicalZone": "Asia/Ho_Chi_Minh",
+    "cityId": 47707,
+    "countryCode": "VN",
+    "name": "Ho Chi Minh City",
+    "referenceDistanceKm": 8.75,
+    "selection": "name"
+  },
+  "Asia/Hong_Kong": {
+    "canonicalZone": "Asia/Hong_Kong",
+    "cityId": 18510,
+    "countryCode": "HK",
+    "name": "Hong Kong",
+    "referenceDistanceKm": 1.27,
+    "selection": "name"
+  },
+  "Asia/Irkutsk": {
+    "canonicalZone": "Asia/Irkutsk",
+    "cityId": 37183,
+    "countryCode": "RU",
+    "name": "Irkutsk",
+    "referenceDistanceKm": 4.35,
+    "selection": "name"
+  },
+  "Asia/Istanbul": {
+    "canonicalZone": "Europe/Istanbul",
+    "cityId": 39391,
+    "countryCode": "TR",
+    "name": "Istanbul",
+    "referenceDistanceKm": 1.58,
+    "selection": "name"
+  },
+  "Asia/Jakarta": {
+    "canonicalZone": "Asia/Jakarta",
+    "cityId": 19272,
+    "countryCode": "ID",
+    "name": "Jakarta",
+    "referenceDistanceKm": 7.33,
+    "selection": "name"
+  },
+  "Asia/Jayapura": {
+    "canonicalZone": "Asia/Jayapura",
+    "cityId": 19377,
+    "countryCode": "ID",
+    "name": "Jayapura",
+    "referenceDistanceKm": 2.25,
+    "selection": "name"
+  },
+  "Asia/Kabul": {
+    "canonicalZone": "Asia/Kabul",
+    "cityId": 1708,
+    "countryCode": "AF",
+    "name": "Kabul",
+    "referenceDistanceKm": 3.12,
+    "selection": "name"
+  },
+  "Asia/Kamchatka": {
+    "canonicalZone": "Asia/Kamchatka",
+    "cityId": 37249,
+    "countryCode": "RU",
+    "name": "Petropavlovsk-Kamchatsky",
+    "referenceDistanceKm": 2.59,
+    "selection": "timezone-reference"
+  },
+  "Asia/Karachi": {
+    "canonicalZone": "Asia/Karachi",
+    "cityId": 32293,
+    "countryCode": "PK",
+    "name": "Karachi",
+    "referenceDistanceKm": 5.69,
+    "selection": "name"
+  },
+  "Asia/Kashgar": {
+    "canonicalZone": "Asia/Urumqi",
+    "cityId": 7721,
+    "countryCode": "CN",
+    "name": "UEruemqi",
+    "referenceDistanceKm": 1.34,
+    "selection": "timezone-reference"
+  },
+  "Asia/Kathmandu": {
+    "canonicalZone": "Asia/Kathmandu",
+    "cityId": 30370,
+    "countryCode": "NP",
+    "name": "Kathmandu",
+    "referenceDistanceKm": 1.88,
+    "selection": "name"
+  },
+  "Asia/Katmandu": {
+    "canonicalZone": "Asia/Kathmandu",
+    "cityId": 30370,
+    "countryCode": "NP",
+    "name": "Kathmandu",
+    "referenceDistanceKm": 1.88,
+    "selection": "name"
+  },
+  "Asia/Khandyga": {
+    "canonicalZone": "Asia/Khandyga",
+    "cityId": 37175,
+    "countryCode": "RU",
+    "name": "Khandyga",
+    "referenceDistanceKm": 1.09,
+    "selection": "name"
+  },
+  "Asia/Kolkata": {
+    "canonicalZone": "Asia/Kolkata",
+    "cityId": 22265,
+    "countryCode": "IN",
+    "name": "Kolkata",
+    "referenceDistanceKm": 3.04,
+    "selection": "name"
+  },
+  "Asia/Krasnoyarsk": {
+    "canonicalZone": "Asia/Krasnoyarsk",
+    "cityId": 36854,
+    "countryCode": "RU",
+    "name": "Krasnoyarsk",
+    "referenceDistanceKm": 2.31,
+    "selection": "name"
+  },
+  "Asia/Kuala_Lumpur": {
+    "canonicalZone": "Asia/Kuala_Lumpur",
+    "cityId": 29145,
+    "countryCode": "MY",
+    "name": "Kuala Lumpur",
+    "referenceDistanceKm": 3.17,
+    "selection": "name"
+  },
+  "Asia/Kuching": {
+    "canonicalZone": "Asia/Kuching",
+    "cityId": 29160,
+    "countryCode": "MY",
+    "name": "Kuching",
+    "referenceDistanceKm": 0.37,
+    "selection": "name"
+  },
+  "Asia/Kuwait": {
+    "canonicalZone": "Asia/Kuwait",
+    "cityId": 1022,
+    "countryCode": "KW",
+    "name": "Kuwait City",
+    "referenceDistanceKm": 4.09,
+    "selection": "name"
+  },
+  "Asia/Macao": {
+    "canonicalZone": "Asia/Macau",
+    "cityId": 27295,
+    "countryCode": "MO",
+    "name": "Macau",
+    "referenceDistanceKm": 0.91,
+    "selection": "name"
+  },
+  "Asia/Macau": {
+    "canonicalZone": "Asia/Macau",
+    "cityId": 27295,
+    "countryCode": "MO",
+    "name": "Macau",
+    "referenceDistanceKm": 0.91,
+    "selection": "name"
+  },
+  "Asia/Magadan": {
+    "canonicalZone": "Asia/Magadan",
+    "cityId": 37257,
+    "countryCode": "RU",
+    "name": "Magadan",
+    "referenceDistanceKm": 0.74,
+    "selection": "name"
+  },
+  "Asia/Makassar": {
+    "canonicalZone": "Asia/Makassar",
+    "cityId": 19050,
+    "countryCode": "ID",
+    "name": "Makassar",
+    "referenceDistanceKm": 4.98,
+    "selection": "name"
+  },
+  "Asia/Manila": {
+    "canonicalZone": "Asia/Manila",
+    "cityId": 31354,
+    "countryCode": "PH",
+    "name": "Manila",
+    "referenceDistanceKm": 1.98,
+    "selection": "name"
+  },
+  "Asia/Muscat": {
+    "canonicalZone": "Asia/Muscat",
+    "cityId": 1073,
+    "countryCode": "OM",
+    "name": "Muscat",
+    "referenceDistanceKm": 17.8,
+    "selection": "name"
+  },
+  "Asia/Nicosia": {
+    "canonicalZone": "Asia/Nicosia",
+    "cityId": 9320,
+    "countryCode": "CY",
+    "name": "Nicosia",
+    "referenceDistanceKm": 1.6,
+    "selection": "name"
+  },
+  "Asia/Novokuznetsk": {
+    "canonicalZone": "Asia/Novokuznetsk",
+    "cityId": 36784,
+    "countryCode": "RU",
+    "name": "Novokuznetsk",
+    "referenceDistanceKm": 1.2,
+    "selection": "name"
+  },
+  "Asia/Novosibirsk": {
+    "canonicalZone": "Asia/Novosibirsk",
+    "cityId": 36783,
+    "countryCode": "RU",
+    "name": "Novosibirsk",
+    "referenceDistanceKm": 1.13,
+    "selection": "name"
+  },
+  "Asia/Omsk": {
+    "canonicalZone": "Asia/Omsk",
+    "cityId": 36773,
+    "countryCode": "RU",
+    "name": "Omsk",
+    "referenceDistanceKm": 2.21,
+    "selection": "name"
+  },
+  "Asia/Oral": {
+    "canonicalZone": "Asia/Oral",
+    "cityId": 26284,
+    "countryCode": "KZ",
+    "name": "Oral",
+    "referenceDistanceKm": 2.03,
+    "selection": "name"
+  },
+  "Asia/Phnom_Penh": {
+    "canonicalZone": "Asia/Phnom_Penh",
+    "cityId": 26010,
+    "countryCode": "KH",
+    "name": "Phnom Penh",
+    "referenceDistanceKm": 1.17,
+    "selection": "name"
+  },
+  "Asia/Pontianak": {
+    "canonicalZone": "Asia/Pontianak",
+    "cityId": 19140,
+    "countryCode": "ID",
+    "name": "Pontianak",
+    "referenceDistanceKm": 0.52,
+    "selection": "name"
+  },
+  "Asia/Pyongyang": {
+    "canonicalZone": "Asia/Pyongyang",
+    "cityId": 26088,
+    "countryCode": "KP",
+    "name": "Pyongyang",
+    "referenceDistanceKm": 1.48,
+    "selection": "name"
+  },
+  "Asia/Qatar": {
+    "canonicalZone": "Asia/Qatar",
+    "cityId": 1110,
+    "countryCode": "QA",
+    "name": "Doha",
+    "referenceDistanceKm": 1.39,
+    "selection": "timezone-reference"
+  },
+  "Asia/Qostanay": {
+    "canonicalZone": "Asia/Qostanay",
+    "cityId": 26365,
+    "countryCode": "KZ",
+    "name": "Kostanay",
+    "referenceDistanceKm": 1.13,
+    "selection": "timezone-reference"
+  },
+  "Asia/Qyzylorda": {
+    "canonicalZone": "Asia/Qyzylorda",
+    "cityId": 26467,
+    "countryCode": "KZ",
+    "name": "Kyzyl-Orda",
+    "referenceDistanceKm": 6.15,
+    "selection": "timezone-reference"
+  },
+  "Asia/Rangoon": {
+    "canonicalZone": "Asia/Yangon",
+    "cityId": 27220,
+    "countryCode": "MM",
+    "name": "Yangon",
+    "referenceDistanceKm": 3.05,
+    "selection": "name"
+  },
+  "Asia/Riyadh": {
+    "canonicalZone": "Asia/Riyadh",
+    "cityId": 1154,
+    "countryCode": "SA",
+    "name": "Riyadh",
+    "referenceDistanceKm": 6.31,
+    "selection": "name"
+  },
+  "Asia/Saigon": {
+    "canonicalZone": "Asia/Ho_Chi_Minh",
+    "cityId": 47707,
+    "countryCode": "VN",
+    "name": "Ho Chi Minh City",
+    "referenceDistanceKm": 8.75,
+    "selection": "name"
+  },
+  "Asia/Sakhalin": {
+    "canonicalZone": "Asia/Sakhalin",
+    "cityId": 37237,
+    "countryCode": "RU",
+    "name": "Yuzhno-Sakhalinsk",
+    "referenceDistanceKm": 3.56,
+    "selection": "timezone-reference"
+  },
+  "Asia/Samarkand": {
+    "canonicalZone": "Asia/Samarkand",
+    "cityId": 47491,
+    "countryCode": "UZ",
+    "name": "Charxin",
+    "referenceDistanceKm": 4.51,
+    "selection": "timezone-reference"
+  },
+  "Asia/Seoul": {
+    "canonicalZone": "Asia/Seoul",
+    "cityId": 26175,
+    "countryCode": "KR",
+    "name": "Seoul",
+    "referenceDistanceKm": 2.52,
+    "selection": "name"
+  },
+  "Asia/Shanghai": {
+    "canonicalZone": "Asia/Shanghai",
+    "cityId": 7970,
+    "countryCode": "CN",
+    "name": "Shanghai",
+    "referenceDistanceKm": 1.61,
+    "selection": "name"
+  },
+  "Asia/Singapore": {
+    "canonicalZone": "Asia/Singapore",
+    "cityId": 37660,
+    "countryCode": "SG",
+    "name": "Singapore",
+    "referenceDistanceKm": 0.74,
+    "selection": "name"
+  },
+  "Asia/Taipei": {
+    "canonicalZone": "Asia/Taipei",
+    "cityId": 39567,
+    "countryCode": "TW",
+    "name": "Taipei",
+    "referenceDistanceKm": 3.02,
+    "selection": "name"
+  },
+  "Asia/Tashkent": {
+    "canonicalZone": "Asia/Tashkent",
+    "cityId": 47514,
+    "countryCode": "UZ",
+    "name": "Tashkent",
+    "referenceDistanceKm": 10.54,
+    "selection": "name"
+  },
+  "Asia/Tbilisi": {
+    "canonicalZone": "Asia/Tbilisi",
+    "cityId": 17798,
+    "countryCode": "GE",
+    "name": "Tbilisi",
+    "referenceDistanceKm": 3.17,
+    "selection": "name"
+  },
+  "Asia/Tehran": {
+    "canonicalZone": "Asia/Tehran",
+    "cityId": 22984,
+    "countryCode": "IR",
+    "name": "Tehran",
+    "referenceDistanceKm": 2.86,
+    "selection": "name"
+  },
+  "Asia/Thimbu": {
+    "canonicalZone": "Asia/Thimphu",
+    "cityId": 6334,
+    "countryCode": "BT",
+    "name": "Thimphu",
+    "referenceDistanceKm": 1.05,
+    "selection": "name"
+  },
+  "Asia/Thimphu": {
+    "canonicalZone": "Asia/Thimphu",
+    "cityId": 6334,
+    "countryCode": "BT",
+    "name": "Thimphu",
+    "referenceDistanceKm": 1.05,
+    "selection": "name"
+  },
+  "Asia/Tokyo": {
+    "canonicalZone": "Asia/Tokyo",
+    "cityId": 25218,
+    "countryCode": "JP",
+    "name": "Tokyo",
+    "referenceDistanceKm": 6.33,
+    "selection": "name"
+  },
+  "Asia/Tomsk": {
+    "canonicalZone": "Asia/Tomsk",
+    "cityId": 36673,
+    "countryCode": "RU",
+    "name": "Tomsk",
+    "referenceDistanceKm": 0.2,
+    "selection": "name"
+  },
+  "Asia/Ujung_Pandang": {
+    "canonicalZone": "Asia/Makassar",
+    "cityId": 19050,
+    "countryCode": "ID",
+    "name": "Makassar",
+    "referenceDistanceKm": 4.98,
+    "selection": "name"
+  },
+  "Asia/Ulaanbaatar": {
+    "canonicalZone": "Asia/Ulaanbaatar",
+    "cityId": 27272,
+    "countryCode": "MN",
+    "name": "Ulan Bator",
+    "referenceDistanceKm": 0.78,
+    "selection": "timezone-reference"
+  },
+  "Asia/Ulan_Bator": {
+    "canonicalZone": "Asia/Ulaanbaatar",
+    "cityId": 27272,
+    "countryCode": "MN",
+    "name": "Ulan Bator",
+    "referenceDistanceKm": 0.78,
+    "selection": "timezone-reference"
+  },
+  "Asia/Urumqi": {
+    "canonicalZone": "Asia/Urumqi",
+    "cityId": 7721,
+    "countryCode": "CN",
+    "name": "UEruemqi",
+    "referenceDistanceKm": 1.34,
+    "selection": "timezone-reference"
+  },
+  "Asia/Ust-Nera": {
+    "canonicalZone": "Asia/Ust-Nera",
+    "cityId": 37241,
+    "countryCode": "RU",
+    "name": "Ust-Nera",
+    "referenceDistanceKm": 1.25,
+    "selection": "name"
+  },
+  "Asia/Vientiane": {
+    "canonicalZone": "Asia/Vientiane",
+    "cityId": 26468,
+    "countryCode": "LA",
+    "name": "Vientiane",
+    "referenceDistanceKm": 0.37,
+    "selection": "name"
+  },
+  "Asia/Vladivostok": {
+    "canonicalZone": "Asia/Vladivostok",
+    "cityId": 37054,
+    "countryCode": "RU",
+    "name": "Vladivostok",
+    "referenceDistanceKm": 8.13,
+    "selection": "name"
+  },
+  "Asia/Yakutsk": {
+    "canonicalZone": "Asia/Yakutsk",
+    "cityId": 37047,
+    "countryCode": "RU",
+    "name": "Yakutsk",
+    "referenceDistanceKm": 4.7,
+    "selection": "name"
+  },
+  "Asia/Yangon": {
+    "canonicalZone": "Asia/Yangon",
+    "cityId": 27220,
+    "countryCode": "MM",
+    "name": "Yangon",
+    "referenceDistanceKm": 3.05,
+    "selection": "name"
+  },
+  "Asia/Yekaterinburg": {
+    "canonicalZone": "Asia/Yekaterinburg",
+    "cityId": 36615,
+    "countryCode": "RU",
+    "name": "Yekaterinburg",
+    "referenceDistanceKm": 0.61,
+    "selection": "name"
+  },
+  "Asia/Yerevan": {
+    "canonicalZone": "Asia/Yerevan",
+    "cityId": 1816,
+    "countryCode": "AM",
+    "name": "Yerevan",
+    "referenceDistanceKm": 0.93,
+    "selection": "name"
+  },
+  "Atlantic/Azores": {
+    "canonicalZone": "Atlantic/Azores",
+    "cityId": 33681,
+    "countryCode": "PT",
+    "name": "Ponta Delgada",
+    "referenceDistanceKm": 0.47,
+    "selection": "timezone-reference"
+  },
+  "Atlantic/Bermuda": {
+    "canonicalZone": "Atlantic/Bermuda",
+    "cityId": 4352,
+    "countryCode": "BM",
+    "name": "Hamilton",
+    "referenceDistanceKm": 1.46,
+    "selection": "timezone-reference"
+  },
+  "Atlantic/Canary": {
+    "canonicalZone": "Atlantic/Canary",
+    "cityId": 13122,
+    "countryCode": "ES",
+    "name": "Las Palmas de Gran Canaria",
+    "referenceDistanceKm": 0.98,
+    "selection": "timezone-reference"
+  },
+  "Atlantic/Cape_Verde": {
+    "canonicalZone": "Atlantic/Cape_Verde",
+    "cityId": 9296,
+    "countryCode": "CV",
+    "name": "Praia",
+    "referenceDistanceKm": 1.65,
+    "selection": "timezone-reference"
+  },
+  "Atlantic/Faeroe": {
+    "canonicalZone": "Atlantic/Faroe",
+    "cityId": 14356,
+    "countryCode": "FO",
+    "name": "Torshavn",
+    "referenceDistanceKm": 0.76,
+    "selection": "timezone-reference"
+  },
+  "Atlantic/Faroe": {
+    "canonicalZone": "Atlantic/Faroe",
+    "cityId": 14356,
+    "countryCode": "FO",
+    "name": "Torshavn",
+    "referenceDistanceKm": 0.76,
+    "selection": "timezone-reference"
+  },
+  "Atlantic/Jan_Mayen": {
+    "canonicalZone": "Europe/Berlin",
+    "cityId": 12067,
+    "countryCode": "DE",
+    "name": "Berlin",
+    "referenceDistanceKm": 3.68,
+    "selection": "name"
+  },
+  "Atlantic/Madeira": {
+    "canonicalZone": "Atlantic/Madeira",
+    "cityId": 33435,
+    "countryCode": "PT",
+    "name": "Funchal",
+    "referenceDistanceKm": 0.37,
+    "selection": "timezone-reference"
+  },
+  "Atlantic/Reykjavik": {
+    "canonicalZone": "Atlantic/Reykjavik",
+    "cityId": 23175,
+    "countryCode": "IS",
+    "name": "Reykjavik",
+    "referenceDistanceKm": 2.67,
+    "selection": "name"
+  },
+  "Atlantic/South_Georgia": {
+    "canonicalZone": "Atlantic/South_Georgia",
+    "cityId": 18249,
+    "countryCode": "GS",
+    "name": "Grytviken",
+    "referenceDistanceKm": 2.12,
+    "selection": "timezone-reference"
+  },
+  "Atlantic/St_Helena": {
+    "canonicalZone": "Atlantic/St_Helena",
+    "cityId": 37663,
+    "countryCode": "SH",
+    "name": "Jamestown",
+    "referenceDistanceKm": 3.36,
+    "selection": "timezone-reference"
+  },
+  "Atlantic/Stanley": {
+    "canonicalZone": "Atlantic/Stanley",
+    "cityId": 14348,
+    "countryCode": "FK",
+    "name": "Stanley",
+    "referenceDistanceKm": 0.0,
+    "selection": "name"
+  },
+  "Australia/ACT": {
+    "canonicalZone": "Australia/Sydney",
+    "cityId": 2635,
+    "countryCode": "AU",
+    "name": "Sydney",
+    "referenceDistanceKm": 0.72,
+    "selection": "name"
+  },
+  "Australia/Adelaide": {
+    "canonicalZone": "Australia/Adelaide",
+    "cityId": 2580,
+    "countryCode": "AU",
+    "name": "Adelaide",
+    "referenceDistanceKm": 2.12,
+    "selection": "name"
+  },
+  "Australia/Brisbane": {
+    "canonicalZone": "Australia/Brisbane",
+    "cityId": 2970,
+    "countryCode": "AU",
+    "name": "Brisbane",
+    "referenceDistanceKm": 0.5,
+    "selection": "name"
+  },
+  "Australia/Broken_Hill": {
+    "canonicalZone": "Australia/Broken_Hill",
+    "cityId": 2968,
+    "countryCode": "AU",
+    "name": "Broken Hill",
+    "referenceDistanceKm": 2.22,
+    "selection": "name"
+  },
+  "Australia/Canberra": {
+    "canonicalZone": "Australia/Sydney",
+    "cityId": 2635,
+    "countryCode": "AU",
+    "name": "Sydney",
+    "referenceDistanceKm": 0.72,
+    "selection": "name"
+  },
+  "Australia/Currie": {
+    "canonicalZone": "Australia/Hobart",
+    "cityId": 2828,
+    "countryCode": "AU",
+    "name": "Hobart",
+    "referenceDistanceKm": 1.15,
+    "selection": "name"
+  },
+  "Australia/Darwin": {
+    "canonicalZone": "Australia/Darwin",
+    "cityId": 2563,
+    "countryCode": "AU",
+    "name": "Darwin",
+    "referenceDistanceKm": 1.04,
+    "selection": "name"
+  },
+  "Australia/Hobart": {
+    "canonicalZone": "Australia/Hobart",
+    "cityId": 2828,
+    "countryCode": "AU",
+    "name": "Hobart",
+    "referenceDistanceKm": 1.15,
+    "selection": "name"
+  },
+  "Australia/Melbourne": {
+    "canonicalZone": "Australia/Melbourne",
+    "cityId": 2764,
+    "countryCode": "AU",
+    "name": "Melbourne",
+    "referenceDistanceKm": 0.94,
+    "selection": "name"
+  },
+  "Australia/NSW": {
+    "canonicalZone": "Australia/Sydney",
+    "cityId": 2635,
+    "countryCode": "AU",
+    "name": "Sydney",
+    "referenceDistanceKm": 0.72,
+    "selection": "name"
+  },
+  "Australia/North": {
+    "canonicalZone": "Australia/Darwin",
+    "cityId": 2563,
+    "countryCode": "AU",
+    "name": "Darwin",
+    "referenceDistanceKm": 1.04,
+    "selection": "name"
+  },
+  "Australia/Perth": {
+    "canonicalZone": "Australia/Perth",
+    "cityId": 2530,
+    "countryCode": "AU",
+    "name": "Perth",
+    "referenceDistanceKm": 0.94,
+    "selection": "name"
+  },
+  "Australia/Queensland": {
+    "canonicalZone": "Australia/Brisbane",
+    "cityId": 2970,
+    "countryCode": "AU",
+    "name": "Brisbane",
+    "referenceDistanceKm": 0.5,
+    "selection": "name"
+  },
+  "Australia/South": {
+    "canonicalZone": "Australia/Adelaide",
+    "cityId": 2580,
+    "countryCode": "AU",
+    "name": "Adelaide",
+    "referenceDistanceKm": 2.12,
+    "selection": "name"
+  },
+  "Australia/Sydney": {
+    "canonicalZone": "Australia/Sydney",
+    "cityId": 2635,
+    "countryCode": "AU",
+    "name": "Sydney",
+    "referenceDistanceKm": 0.72,
+    "selection": "name"
+  },
+  "Australia/Tasmania": {
+    "canonicalZone": "Australia/Hobart",
+    "cityId": 2828,
+    "countryCode": "AU",
+    "name": "Hobart",
+    "referenceDistanceKm": 1.15,
+    "selection": "name"
+  },
+  "Australia/Victoria": {
+    "canonicalZone": "Australia/Melbourne",
+    "cityId": 2764,
+    "countryCode": "AU",
+    "name": "Melbourne",
+    "referenceDistanceKm": 0.94,
+    "selection": "name"
+  },
+  "Australia/West": {
+    "canonicalZone": "Australia/Perth",
+    "cityId": 2530,
+    "countryCode": "AU",
+    "name": "Perth",
+    "referenceDistanceKm": 0.94,
+    "selection": "name"
+  },
+  "Australia/Yancowinna": {
+    "canonicalZone": "Australia/Broken_Hill",
+    "cityId": 2968,
+    "countryCode": "AU",
+    "name": "Broken Hill",
+    "referenceDistanceKm": 2.22,
+    "selection": "name"
+  },
+  "Brazil/Acre": {
+    "canonicalZone": "America/Rio_Branco",
+    "cityId": 6250,
+    "countryCode": "BR",
+    "name": "Rio Branco",
+    "referenceDistanceKm": 1.16,
+    "selection": "name"
+  },
+  "Brazil/East": {
+    "canonicalZone": "America/Sao_Paulo",
+    "cityId": 5122,
+    "countryCode": "BR",
+    "name": "Sao Paulo",
+    "referenceDistanceKm": 3.02,
+    "selection": "name"
+  },
+  "Brazil/West": {
+    "canonicalZone": "America/Manaus",
+    "cityId": 6256,
+    "countryCode": "BR",
+    "name": "Manaus",
+    "referenceDistanceKm": 3.99,
+    "selection": "name"
+  },
+  "CET": {
+    "canonicalZone": "Europe/Brussels",
+    "cityId": 4036,
+    "countryCode": "BE",
+    "name": "Brussels",
+    "referenceDistanceKm": 2.19,
+    "selection": "name"
+  },
+  "Canada/Atlantic": {
+    "canonicalZone": "America/Halifax",
+    "cityId": 6908,
+    "countryCode": "CA",
+    "name": "Halifax",
+    "referenceDistanceKm": 2.37,
+    "selection": "name"
+  },
+  "Canada/Central": {
+    "canonicalZone": "America/Winnipeg",
+    "cityId": 6902,
+    "countryCode": "CA",
+    "name": "Winnipeg",
+    "referenceDistanceKm": 0.37,
+    "selection": "name"
+  },
+  "Canada/Eastern": {
+    "canonicalZone": "America/Toronto",
+    "cityId": 6870,
+    "countryCode": "CA",
+    "name": "Toronto",
+    "referenceDistanceKm": 6.29,
+    "selection": "name"
+  },
+  "Canada/Mountain": {
+    "canonicalZone": "America/Edmonton",
+    "cityId": 6621,
+    "countryCode": "CA",
+    "name": "Edmonton",
+    "referenceDistanceKm": 0.22,
+    "selection": "name"
+  },
+  "Canada/Newfoundland": {
+    "canonicalZone": "America/St_Johns",
+    "cityId": 6909,
+    "countryCode": "CA",
+    "name": "St. John's",
+    "referenceDistanceKm": 0.89,
+    "selection": "name"
+  },
+  "Canada/Pacific": {
+    "canonicalZone": "America/Vancouver",
+    "cityId": 6877,
+    "countryCode": "CA",
+    "name": "Vancouver",
+    "referenceDistanceKm": 1.87,
+    "selection": "name"
+  },
+  "Canada/Saskatchewan": {
+    "canonicalZone": "America/Regina",
+    "cityId": 6787,
+    "countryCode": "CA",
+    "name": "Regina",
+    "referenceDistanceKm": 5.95,
+    "selection": "name"
+  },
+  "Canada/Yukon": {
+    "canonicalZone": "America/Whitehorse",
+    "cityId": 6896,
+    "countryCode": "CA",
+    "name": "Whitehorse",
+    "referenceDistanceKm": 0.37,
+    "selection": "name"
+  },
+  "Chile/Continental": {
+    "canonicalZone": "America/Santiago",
+    "cityId": 7506,
+    "countryCode": "CL",
+    "name": "Santiago",
+    "referenceDistanceKm": 1.9,
+    "selection": "name"
+  },
+  "Cuba": {
+    "canonicalZone": "America/Havana",
+    "cityId": 9205,
+    "countryCode": "CU",
+    "name": "Havana",
+    "referenceDistanceKm": 1.41,
+    "selection": "name"
+  },
+  "EET": {
+    "canonicalZone": "Europe/Athens",
+    "cityId": 18149,
+    "countryCode": "GR",
+    "name": "Athens",
+    "referenceDistanceKm": 1.51,
+    "selection": "name"
+  },
+  "EST": {
+    "canonicalZone": "America/Panama",
+    "cityId": 30479,
+    "countryCode": "PA",
+    "name": "Panama",
+    "referenceDistanceKm": 2.98,
+    "selection": "name"
+  },
+  "Egypt": {
+    "canonicalZone": "Africa/Cairo",
+    "cityId": 699,
+    "countryCode": "EG",
+    "name": "Cairo",
+    "referenceDistanceKm": 1.11,
+    "selection": "name"
+  },
+  "Eire": {
+    "canonicalZone": "Europe/Dublin",
+    "cityId": 19451,
+    "countryCode": "IE",
+    "name": "Dublin",
+    "referenceDistanceKm": 0.37,
+    "selection": "name"
+  },
+  "Europe/Amsterdam": {
+    "canonicalZone": "Europe/Amsterdam",
+    "cityId": 30241,
+    "countryCode": "NL",
+    "name": "Amsterdam",
+    "referenceDistanceKm": 0.77,
+    "selection": "name"
+  },
+  "Europe/Andorra": {
+    "canonicalZone": "Europe/Andorra",
+    "cityId": 1654,
+    "countryCode": "AD",
+    "name": "Andorra la Vella",
+    "referenceDistanceKm": 1.15,
+    "selection": "timezone-reference"
+  },
+  "Europe/Astrakhan": {
+    "canonicalZone": "Europe/Astrakhan",
+    "cityId": 36457,
+    "countryCode": "RU",
+    "name": "Astrakhan",
+    "referenceDistanceKm": 0.77,
+    "selection": "name"
+  },
+  "Europe/Athens": {
+    "canonicalZone": "Europe/Athens",
+    "cityId": 18149,
+    "countryCode": "GR",
+    "name": "Athens",
+    "referenceDistanceKm": 1.51,
+    "selection": "name"
+  },
+  "Europe/Belfast": {
+    "canonicalZone": "Europe/London",
+    "cityId": 16863,
+    "countryCode": "GB",
+    "name": "London",
+    "referenceDistanceKm": 0.38,
+    "selection": "name"
+  },
+  "Europe/Belgrade": {
+    "canonicalZone": "Europe/Belgrade",
+    "cityId": 34636,
+    "countryCode": "RS",
+    "name": "Belgrade",
+    "referenceDistanceKm": 4.4,
+    "selection": "name"
+  },
+  "Europe/Berlin": {
+    "canonicalZone": "Europe/Berlin",
+    "cityId": 12067,
+    "countryCode": "DE",
+    "name": "Berlin",
+    "referenceDistanceKm": 3.68,
+    "selection": "name"
+  },
+  "Europe/Bratislava": {
+    "canonicalZone": "Europe/Bratislava",
+    "cityId": 37983,
+    "countryCode": "SK",
+    "name": "Bratislava",
+    "referenceDistanceKm": 0.49,
+    "selection": "name"
+  },
+  "Europe/Brussels": {
+    "canonicalZone": "Europe/Brussels",
+    "cityId": 4036,
+    "countryCode": "BE",
+    "name": "Brussels",
+    "referenceDistanceKm": 2.19,
+    "selection": "name"
+  },
+  "Europe/Bucharest": {
+    "canonicalZone": "Europe/Bucharest",
+    "cityId": 34447,
+    "countryCode": "RO",
+    "name": "Bucharest",
+    "referenceDistanceKm": 0.88,
+    "selection": "name"
+  },
+  "Europe/Budapest": {
+    "canonicalZone": "Europe/Budapest",
+    "cityId": 18958,
+    "countryCode": "HU",
+    "name": "Budapest",
+    "referenceDistanceKm": 3.26,
+    "selection": "name"
+  },
+  "Europe/Busingen": {
+    "canonicalZone": "Europe/Busingen",
+    "cityId": 11477,
+    "countryCode": "DE",
+    "name": "Gottmadingen",
+    "referenceDistanceKm": 8.49,
+    "selection": "timezone-reference"
+  },
+  "Europe/Chisinau": {
+    "canonicalZone": "Europe/Chisinau",
+    "cityId": 26903,
+    "countryCode": "MD",
+    "name": "Chisinau",
+    "referenceDistanceKm": 2.31,
+    "selection": "name"
+  },
+  "Europe/Copenhagen": {
+    "canonicalZone": "Europe/Copenhagen",
+    "cityId": 12498,
+    "countryCode": "DK",
+    "name": "Copenhagen",
+    "referenceDistanceKm": 1.7,
+    "selection": "name"
+  },
+  "Europe/Dublin": {
+    "canonicalZone": "Europe/Dublin",
+    "cityId": 19451,
+    "countryCode": "IE",
+    "name": "Dublin",
+    "referenceDistanceKm": 0.37,
+    "selection": "name"
+  },
+  "Europe/Gibraltar": {
+    "canonicalZone": "Europe/Gibraltar",
+    "cityId": 17919,
+    "countryCode": "GI",
+    "name": "Gibraltar",
+    "referenceDistanceKm": 0.74,
+    "selection": "name"
+  },
+  "Europe/Guernsey": {
+    "canonicalZone": "Europe/Guernsey",
+    "cityId": 17850,
+    "countryCode": "GG",
+    "name": "Saint Peter Port",
+    "referenceDistanceKm": 0.65,
+    "selection": "timezone-reference"
+  },
+  "Europe/Helsinki": {
+    "canonicalZone": "Europe/Helsinki",
+    "cityId": 14312,
+    "countryCode": "FI",
+    "name": "Helsinki",
+    "referenceDistanceKm": 1.52,
+    "selection": "name"
+  },
+  "Europe/Isle_of_Man": {
+    "canonicalZone": "Europe/Isle_of_Man",
+    "cityId": 19637,
+    "countryCode": "IM",
+    "name": "Douglas",
+    "referenceDistanceKm": 0.87,
+    "selection": "timezone-reference"
+  },
+  "Europe/Istanbul": {
+    "canonicalZone": "Europe/Istanbul",
+    "cityId": 39391,
+    "countryCode": "TR",
+    "name": "Istanbul",
+    "referenceDistanceKm": 1.58,
+    "selection": "name"
+  },
+  "Europe/Jersey": {
+    "canonicalZone": "Europe/Jersey",
+    "cityId": 25105,
+    "countryCode": "JE",
+    "name": "Saint Helier",
+    "referenceDistanceKm": 0.86,
+    "selection": "timezone-reference"
+  },
+  "Europe/Kaliningrad": {
+    "canonicalZone": "Europe/Kaliningrad",
+    "cityId": 36081,
+    "countryCode": "RU",
+    "name": "Kaliningrad",
+    "referenceDistanceKm": 0.98,
+    "selection": "name"
+  },
+  "Europe/Kiev": {
+    "canonicalZone": "Europe/Kyiv",
+    "cityId": 40226,
+    "countryCode": "UA",
+    "name": "Kiev",
+    "referenceDistanceKm": 1.87,
+    "selection": "timezone-reference"
+  },
+  "Europe/Kirov": {
+    "canonicalZone": "Europe/Kirov",
+    "cityId": 35986,
+    "countryCode": "RU",
+    "name": "Kirov",
+    "referenceDistanceKm": 0.58,
+    "selection": "name"
+  },
+  "Europe/Kyiv": {
+    "canonicalZone": "Europe/Kyiv",
+    "cityId": 40226,
+    "countryCode": "UA",
+    "name": "Kiev",
+    "referenceDistanceKm": 1.87,
+    "selection": "timezone-reference"
+  },
+  "Europe/Lisbon": {
+    "canonicalZone": "Europe/Lisbon",
+    "cityId": 33428,
+    "countryCode": "PT",
+    "name": "Lisbon",
+    "referenceDistanceKm": 0.47,
+    "selection": "name"
+  },
+  "Europe/Ljubljana": {
+    "canonicalZone": "Europe/Ljubljana",
+    "cityId": 37788,
+    "countryCode": "SI",
+    "name": "Ljubljana",
+    "referenceDistanceKm": 0.51,
+    "selection": "name"
+  },
+  "Europe/London": {
+    "canonicalZone": "Europe/London",
+    "cityId": 16863,
+    "countryCode": "GB",
+    "name": "London",
+    "referenceDistanceKm": 0.38,
+    "selection": "name"
+  },
+  "Europe/Luxembourg": {
+    "canonicalZone": "Europe/Luxembourg",
+    "cityId": 26678,
+    "countryCode": "LU",
+    "name": "Luxembourg",
+    "referenceDistanceKm": 1.82,
+    "selection": "name"
+  },
+  "Europe/Madrid": {
+    "canonicalZone": "Europe/Madrid",
+    "cityId": 13716,
+    "countryCode": "ES",
+    "name": "Madrid",
+    "referenceDistanceKm": 2.63,
+    "selection": "name"
+  },
+  "Europe/Malta": {
+    "canonicalZone": "Europe/Malta",
+    "cityId": 27342,
+    "countryCode": "MT",
+    "name": "Valletta",
+    "referenceDistanceKm": 0.6,
+    "selection": "timezone-reference"
+  },
+  "Europe/Mariehamn": {
+    "canonicalZone": "Europe/Mariehamn",
+    "cityId": 3316,
+    "countryCode": "AX",
+    "name": "Mariehamn",
+    "referenceDistanceKm": 1.11,
+    "selection": "name"
+  },
+  "Europe/Minsk": {
+    "canonicalZone": "Europe/Minsk",
+    "cityId": 6441,
+    "countryCode": "BY",
+    "name": "Minsk",
+    "referenceDistanceKm": 0.22,
+    "selection": "name"
+  },
+  "Europe/Monaco": {
+    "canonicalZone": "Europe/Monaco",
+    "cityId": 26856,
+    "countryCode": "MC",
+    "name": "Monaco",
+    "referenceDistanceKm": 4.45,
+    "selection": "name"
+  },
+  "Europe/Moscow": {
+    "canonicalZone": "Europe/Moscow",
+    "cityId": 35660,
+    "countryCode": "RU",
+    "name": "Moscow",
+    "referenceDistanceKm": 0.66,
+    "selection": "name"
+  },
+  "Europe/Nicosia": {
+    "canonicalZone": "Asia/Nicosia",
+    "cityId": 9320,
+    "countryCode": "CY",
+    "name": "Nicosia",
+    "referenceDistanceKm": 1.6,
+    "selection": "name"
+  },
+  "Europe/Oslo": {
+    "canonicalZone": "Europe/Oslo",
+    "cityId": 30292,
+    "countryCode": "NO",
+    "name": "Oslo",
+    "referenceDistanceKm": 0.74,
+    "selection": "name"
+  },
+  "Europe/Paris": {
+    "canonicalZone": "Europe/Paris",
+    "cityId": 14968,
+    "countryCode": "FR",
+    "name": "Paris",
+    "referenceDistanceKm": 2.22,
+    "selection": "name"
+  },
+  "Europe/Podgorica": {
+    "canonicalZone": "Europe/Podgorica",
+    "cityId": 26921,
+    "countryCode": "ME",
+    "name": "Podgorica",
+    "referenceDistanceKm": 0.92,
+    "selection": "name"
+  },
+  "Europe/Prague": {
+    "canonicalZone": "Europe/Prague",
+    "cityId": 9429,
+    "countryCode": "CZ",
+    "name": "Prague",
+    "referenceDistanceKm": 1.21,
+    "selection": "name"
+  },
+  "Europe/Riga": {
+    "canonicalZone": "Europe/Riga",
+    "cityId": 26723,
+    "countryCode": "LV",
+    "name": "Riga",
+    "referenceDistanceKm": 0.61,
+    "selection": "name"
+  },
+  "Europe/Rome": {
+    "canonicalZone": "Europe/Rome",
+    "cityId": 23840,
+    "countryCode": "IT",
+    "name": "Rome",
+    "referenceDistanceKm": 2.47,
+    "selection": "name"
+  },
+  "Europe/Samara": {
+    "canonicalZone": "Europe/Samara",
+    "cityId": 35257,
+    "countryCode": "RU",
+    "name": "Samara",
+    "referenceDistanceKm": 0.0,
+    "selection": "name"
+  },
+  "Europe/San_Marino": {
+    "canonicalZone": "Europe/San_Marino",
+    "cityId": 38035,
+    "countryCode": "SM",
+    "name": "San Marino",
+    "referenceDistanceKm": 2.92,
+    "selection": "name"
+  },
+  "Europe/Sarajevo": {
+    "canonicalZone": "Europe/Sarajevo",
+    "cityId": 3465,
+    "countryCode": "BA",
+    "name": "Sarajevo",
+    "referenceDistanceKm": 4.91,
+    "selection": "name"
+  },
+  "Europe/Saratov": {
+    "canonicalZone": "Europe/Saratov",
+    "cityId": 35246,
+    "countryCode": "RU",
+    "name": "Saratov",
+    "referenceDistanceKm": 3.38,
+    "selection": "name"
+  },
+  "Europe/Simferopol": {
+    "canonicalZone": "Europe/Simferopol",
+    "cityId": 40018,
+    "countryCode": "UA",
+    "name": "Simferopol",
+    "referenceDistanceKm": 1.36,
+    "selection": "name"
+  },
+  "Europe/Skopje": {
+    "canonicalZone": "Europe/Skopje",
+    "cityId": 27097,
+    "countryCode": "MK",
+    "name": "Skopje",
+    "referenceDistanceKm": 1.87,
+    "selection": "name"
+  },
+  "Europe/Sofia": {
+    "canonicalZone": "Europe/Sofia",
+    "cityId": 4187,
+    "countryCode": "BG",
+    "name": "Sofia",
+    "referenceDistanceKm": 1.87,
+    "selection": "name"
+  },
+  "Europe/Stockholm": {
+    "canonicalZone": "Europe/Stockholm",
+    "cityId": 37466,
+    "countryCode": "SE",
+    "name": "Stockholm",
+    "referenceDistanceKm": 0.68,
+    "selection": "name"
+  },
+  "Europe/Tallinn": {
+    "canonicalZone": "Europe/Tallinn",
+    "cityId": 12799,
+    "countryCode": "EE",
+    "name": "Tallinn",
+    "referenceDistanceKm": 2.59,
+    "selection": "name"
+  },
+  "Europe/Tirane": {
+    "canonicalZone": "Europe/Tirane",
+    "cityId": 1783,
+    "countryCode": "AL",
+    "name": "Tirana",
+    "referenceDistanceKm": 1.17,
+    "selection": "timezone-reference"
+  },
+  "Europe/Tiraspol": {
+    "canonicalZone": "Europe/Chisinau",
+    "cityId": 26903,
+    "countryCode": "MD",
+    "name": "Chisinau",
+    "referenceDistanceKm": 2.31,
+    "selection": "name"
+  },
+  "Europe/Ulyanovsk": {
+    "canonicalZone": "Europe/Ulyanovsk",
+    "cityId": 34922,
+    "countryCode": "RU",
+    "name": "Ulyanovsk",
+    "referenceDistanceKm": 0.75,
+    "selection": "name"
+  },
+  "Europe/Uzhgorod": {
+    "canonicalZone": "Europe/Kyiv",
+    "cityId": 40226,
+    "countryCode": "UA",
+    "name": "Kiev",
+    "referenceDistanceKm": 1.87,
+    "selection": "timezone-reference"
+  },
+  "Europe/Vaduz": {
+    "canonicalZone": "Europe/Vaduz",
+    "cityId": 26500,
+    "countryCode": "LI",
+    "name": "Vaduz",
+    "referenceDistanceKm": 1.14,
+    "selection": "name"
+  },
+  "Europe/Vatican": {
+    "canonicalZone": "Europe/Vatican",
+    "cityId": 47574,
+    "countryCode": "VA",
+    "name": "Vatican City",
+    "referenceDistanceKm": 0.35,
+    "selection": "name"
+  },
+  "Europe/Vienna": {
+    "canonicalZone": "Europe/Vienna",
+    "cityId": 2325,
+    "countryCode": "AT",
+    "name": "Vienna",
+    "referenceDistanceKm": 2.82,
+    "selection": "name"
+  },
+  "Europe/Vilnius": {
+    "canonicalZone": "Europe/Vilnius",
+    "cityId": 26605,
+    "countryCode": "LT",
+    "name": "Vilnius",
+    "referenceDistanceKm": 2.47,
+    "selection": "name"
+  },
+  "Europe/Volgograd": {
+    "canonicalZone": "Europe/Volgograd",
+    "cityId": 34831,
+    "countryCode": "RU",
+    "name": "Volgograd",
+    "referenceDistanceKm": 6.29,
+    "selection": "name"
+  },
+  "Europe/Warsaw": {
+    "canonicalZone": "Europe/Warsaw",
+    "cityId": 32486,
+    "countryCode": "PL",
+    "name": "Warsaw",
+    "referenceDistanceKm": 2.33,
+    "selection": "name"
+  },
+  "Europe/Zagreb": {
+    "canonicalZone": "Europe/Zagreb",
+    "cityId": 18581,
+    "countryCode": "HR",
+    "name": "Zagreb",
+    "referenceDistanceKm": 1.52,
+    "selection": "name"
+  },
+  "Europe/Zaporozhye": {
+    "canonicalZone": "Europe/Kyiv",
+    "cityId": 40226,
+    "countryCode": "UA",
+    "name": "Kiev",
+    "referenceDistanceKm": 1.87,
+    "selection": "timezone-reference"
+  },
+  "Europe/Zurich": {
+    "canonicalZone": "Europe/Zurich",
+    "cityId": 7076,
+    "countryCode": "CH",
+    "name": "Zurich",
+    "referenceDistanceKm": 1.94,
+    "selection": "name"
+  },
+  "GB": {
+    "canonicalZone": "Europe/London",
+    "cityId": 16863,
+    "countryCode": "GB",
+    "name": "London",
+    "referenceDistanceKm": 0.38,
+    "selection": "name"
+  },
+  "GB-Eire": {
+    "canonicalZone": "Europe/London",
+    "cityId": 16863,
+    "countryCode": "GB",
+    "name": "London",
+    "referenceDistanceKm": 0.38,
+    "selection": "name"
+  },
+  "HST": {
+    "canonicalZone": "Pacific/Honolulu",
+    "cityId": 47228,
+    "countryCode": "US",
+    "name": "Honolulu",
+    "referenceDistanceKm": 0.38,
+    "selection": "name"
+  },
+  "Hongkong": {
+    "canonicalZone": "Asia/Hong_Kong",
+    "cityId": 18510,
+    "countryCode": "HK",
+    "name": "Hong Kong",
+    "referenceDistanceKm": 1.27,
+    "selection": "name"
+  },
+  "Iceland": {
+    "canonicalZone": "Africa/Abidjan",
+    "cityId": 7480,
+    "countryCode": "CI",
+    "name": "Abidjan",
+    "referenceDistanceKm": 2.69,
+    "selection": "name"
+  },
+  "Indian/Antananarivo": {
+    "canonicalZone": "Indian/Antananarivo",
+    "cityId": 27016,
+    "countryCode": "MG",
+    "name": "Antananarivo",
+    "referenceDistanceKm": 2.56,
+    "selection": "name"
+  },
+  "Indian/Christmas": {
+    "canonicalZone": "Indian/Christmas",
+    "cityId": 9311,
+    "countryCode": "CX",
+    "name": "Flying Fish Cove",
+    "referenceDistanceKm": 4.03,
+    "selection": "timezone-reference"
+  },
+  "Indian/Cocos": {
+    "canonicalZone": "Indian/Cocos",
+    "cityId": 6955,
+    "countryCode": "CC",
+    "name": "West Island",
+    "referenceDistanceKm": 10.53,
+    "selection": "timezone-reference"
+  },
+  "Indian/Comoro": {
+    "canonicalZone": "Indian/Comoro",
+    "cityId": 26047,
+    "countryCode": "KM",
+    "name": "Moroni",
+    "referenceDistanceKm": 1.99,
+    "selection": "timezone-reference"
+  },
+  "Indian/Kerguelen": {
+    "canonicalZone": "Indian/Kerguelen",
+    "cityId": 38384,
+    "countryCode": "TF",
+    "name": "Port-aux-Francais",
+    "referenceDistanceKm": 0.36,
+    "selection": "timezone-reference"
+  },
+  "Indian/Mahe": {
+    "canonicalZone": "Indian/Mahe",
+    "cityId": 37339,
+    "countryCode": "SC",
+    "name": "Cascade",
+    "referenceDistanceKm": 3.71,
+    "selection": "timezone-reference"
+  },
+  "Indian/Maldives": {
+    "canonicalZone": "Indian/Maldives",
+    "cityId": 27452,
+    "countryCode": "MV",
+    "name": "Male",
+    "referenceDistanceKm": 1.17,
+    "selection": "timezone-reference"
+  },
+  "Indian/Mauritius": {
+    "canonicalZone": "Indian/Mauritius",
+    "cityId": 27415,
+    "countryCode": "MU",
+    "name": "Port Louis",
+    "referenceDistanceKm": 0.74,
+    "selection": "timezone-reference"
+  },
+  "Indian/Mayotte": {
+    "canonicalZone": "Indian/Mayotte",
+    "cityId": 47836,
+    "countryCode": "YT",
+    "name": "Mamoudzou",
+    "referenceDistanceKm": 0.52,
+    "selection": "timezone-reference"
+  },
+  "Indian/Reunion": {
+    "canonicalZone": "Indian/Reunion",
+    "cityId": 33779,
+    "countryCode": "RE",
+    "name": "Saint-Denis",
+    "referenceDistanceKm": 2.28,
+    "selection": "timezone-reference"
+  },
+  "Iran": {
+    "canonicalZone": "Asia/Tehran",
+    "cityId": 22984,
+    "countryCode": "IR",
+    "name": "Tehran",
+    "referenceDistanceKm": 2.86,
+    "selection": "name"
+  },
+  "Jamaica": {
+    "canonicalZone": "America/Jamaica",
+    "cityId": 25130,
+    "countryCode": "JM",
+    "name": "Kingston",
+    "referenceDistanceKm": 3.57,
+    "selection": "timezone-reference"
+  },
+  "Japan": {
+    "canonicalZone": "Asia/Tokyo",
+    "cityId": 25218,
+    "countryCode": "JP",
+    "name": "Tokyo",
+    "referenceDistanceKm": 6.33,
+    "selection": "name"
+  },
+  "Libya": {
+    "canonicalZone": "Africa/Tripoli",
+    "cityId": 26828,
+    "countryCode": "LY",
+    "name": "Tripoli",
+    "referenceDistanceKm": 2.31,
+    "selection": "name"
+  },
+  "MET": {
+    "canonicalZone": "Europe/Brussels",
+    "cityId": 4036,
+    "countryCode": "BE",
+    "name": "Brussels",
+    "referenceDistanceKm": 2.19,
+    "selection": "name"
+  },
+  "MST": {
+    "canonicalZone": "America/Phoenix",
+    "cityId": 45819,
+    "countryCode": "US",
+    "name": "Phoenix",
+    "referenceDistanceKm": 0.36,
+    "selection": "name"
+  },
+  "Mexico/BajaNorte": {
+    "canonicalZone": "America/Tijuana",
+    "cityId": 28424,
+    "countryCode": "MX",
+    "name": "Tijuana",
+    "referenceDistanceKm": 4.02,
+    "selection": "name"
+  },
+  "Mexico/BajaSur": {
+    "canonicalZone": "America/Mazatlan",
+    "cityId": 28600,
+    "countryCode": "MX",
+    "name": "Mazatlan",
+    "referenceDistanceKm": 1.63,
+    "selection": "name"
+  },
+  "Mexico/General": {
+    "canonicalZone": "America/Mexico_City",
+    "cityId": 28095,
+    "countryCode": "MX",
+    "name": "Mexico City",
+    "referenceDistanceKm": 3.94,
+    "selection": "name"
+  },
+  "NZ": {
+    "canonicalZone": "Pacific/Auckland",
+    "cityId": 30435,
+    "countryCode": "NZ",
+    "name": "Auckland",
+    "referenceDistanceKm": 0.47,
+    "selection": "name"
+  },
+  "NZ-CHAT": {
+    "canonicalZone": "Pacific/Chatham",
+    "cityId": 30447,
+    "countryCode": "NZ",
+    "name": "Waitangi",
+    "referenceDistanceKm": 0.8,
+    "selection": "timezone-reference"
+  },
+  "Navajo": {
+    "canonicalZone": "America/Denver",
+    "cityId": 46502,
+    "countryCode": "US",
+    "name": "Denver",
+    "referenceDistanceKm": 0.37,
+    "selection": "name"
+  },
+  "PRC": {
+    "canonicalZone": "Asia/Shanghai",
+    "cityId": 7970,
+    "countryCode": "CN",
+    "name": "Shanghai",
+    "referenceDistanceKm": 1.61,
+    "selection": "name"
+  },
+  "Pacific/Apia": {
+    "canonicalZone": "Pacific/Apia",
+    "cityId": 47798,
+    "countryCode": "WS",
+    "name": "Apia",
+    "referenceDistanceKm": 3.98,
+    "selection": "name"
+  },
+  "Pacific/Auckland": {
+    "canonicalZone": "Pacific/Auckland",
+    "cityId": 30435,
+    "countryCode": "NZ",
+    "name": "Auckland",
+    "referenceDistanceKm": 0.47,
+    "selection": "name"
+  },
+  "Pacific/Bougainville": {
+    "canonicalZone": "Pacific/Bougainville",
+    "cityId": 30786,
+    "countryCode": "PG",
+    "name": "Arawa",
+    "referenceDistanceKm": 1.53,
+    "selection": "timezone-reference"
+  },
+  "Pacific/Chatham": {
+    "canonicalZone": "Pacific/Chatham",
+    "cityId": 30447,
+    "countryCode": "NZ",
+    "name": "Waitangi",
+    "referenceDistanceKm": 0.8,
+    "selection": "timezone-reference"
+  },
+  "Pacific/Chuuk": {
+    "canonicalZone": "Pacific/Chuuk",
+    "cityId": 14349,
+    "countryCode": "FM",
+    "name": "Weno",
+    "referenceDistanceKm": 7.26,
+    "selection": "timezone-reference"
+  },
+  "Pacific/Efate": {
+    "canonicalZone": "Pacific/Efate",
+    "cityId": 47784,
+    "countryCode": "VU",
+    "name": "Port-Vila",
+    "referenceDistanceKm": 12.43,
+    "selection": "timezone-reference"
+  },
+  "Pacific/Fakaofo": {
+    "canonicalZone": "Pacific/Fakaofo",
+    "cityId": 38764,
+    "countryCode": "TK",
+    "name": "Fale old settlement",
+    "referenceDistanceKm": 3.17,
+    "selection": "timezone-reference"
+  },
+  "Pacific/Fiji": {
+    "canonicalZone": "Pacific/Fiji",
+    "cityId": 14341,
+    "countryCode": "FJ",
+    "name": "Suva",
+    "referenceDistanceKm": 2.57,
+    "selection": "timezone-reference"
+  },
+  "Pacific/Funafuti": {
+    "canonicalZone": "Pacific/Funafuti",
+    "cityId": 39562,
+    "countryCode": "TV",
+    "name": "Funafuti",
+    "referenceDistanceKm": 2.96,
+    "selection": "name"
+  },
+  "Pacific/Galapagos": {
+    "canonicalZone": "Pacific/Galapagos",
+    "cityId": 12721,
+    "countryCode": "EC",
+    "name": "Puerto Baquerizo Moreno",
+    "referenceDistanceKm": 2.22,
+    "selection": "timezone-reference"
+  },
+  "Pacific/Guadalcanal": {
+    "canonicalZone": "Pacific/Guadalcanal",
+    "cityId": 37330,
+    "countryCode": "SB",
+    "name": "Honiara",
+    "referenceDistanceKm": 29.73,
+    "selection": "timezone-reference"
+  },
+  "Pacific/Guam": {
+    "canonicalZone": "Pacific/Guam",
+    "cityId": 18463,
+    "countryCode": "GU",
+    "name": "Agana Heights Village",
+    "referenceDistanceKm": 0.37,
+    "selection": "timezone-reference"
+  },
+  "Pacific/Honolulu": {
+    "canonicalZone": "Pacific/Honolulu",
+    "cityId": 47228,
+    "countryCode": "US",
+    "name": "Honolulu",
+    "referenceDistanceKm": 0.38,
+    "selection": "name"
+  },
+  "Pacific/Johnston": {
+    "canonicalZone": "Pacific/Honolulu",
+    "cityId": 47228,
+    "countryCode": "US",
+    "name": "Honolulu",
+    "referenceDistanceKm": 0.38,
+    "selection": "name"
+  },
+  "Pacific/Kosrae": {
+    "canonicalZone": "Pacific/Kosrae",
+    "cityId": 14350,
+    "countryCode": "FM",
+    "name": "Tofol",
+    "referenceDistanceKm": 2.98,
+    "selection": "timezone-reference"
+  },
+  "Pacific/Majuro": {
+    "canonicalZone": "Pacific/Majuro",
+    "cityId": 27053,
+    "countryCode": "MH",
+    "name": "Majuro",
+    "referenceDistanceKm": 20.95,
+    "selection": "name"
+  },
+  "Pacific/Midway": {
+    "canonicalZone": "Pacific/Pago_Pago",
+    "cityId": 2309,
+    "countryCode": "AS",
+    "name": "Pago Pago",
+    "referenceDistanceKm": 1.48,
+    "selection": "name"
+  },
+  "Pacific/Nauru": {
+    "canonicalZone": "Pacific/Nauru",
+    "cityId": 30401,
+    "countryCode": "NR",
+    "name": "Uaboe",
+    "referenceDistanceKm": 0.83,
+    "selection": "timezone-reference"
+  },
+  "Pacific/Niue": {
+    "canonicalZone": "Pacific/Niue",
+    "cityId": 30407,
+    "countryCode": "NU",
+    "name": "Alofi",
+    "referenceDistanceKm": 3.72,
+    "selection": "timezone-reference"
+  },
+  "Pacific/Norfolk": {
+    "canonicalZone": "Pacific/Norfolk",
+    "cityId": 29319,
+    "countryCode": "NF",
+    "name": "Kingston",
+    "referenceDistanceKm": 0.32,
+    "selection": "timezone-reference"
+  },
+  "Pacific/Noumea": {
+    "canonicalZone": "Pacific/Noumea",
+    "cityId": 29277,
+    "countryCode": "NC",
+    "name": "Noumea",
+    "referenceDistanceKm": 1.8,
+    "selection": "name"
+  },
+  "Pacific/Pago_Pago": {
+    "canonicalZone": "Pacific/Pago_Pago",
+    "cityId": 2309,
+    "countryCode": "AS",
+    "name": "Pago Pago",
+    "referenceDistanceKm": 1.48,
+    "selection": "name"
+  },
+  "Pacific/Palau": {
+    "canonicalZone": "Pacific/Palau",
+    "cityId": 33705,
+    "countryCode": "PW",
+    "name": "Koror Town",
+    "referenceDistanceKm": 0.83,
+    "selection": "timezone-reference"
+  },
+  "Pacific/Pitcairn": {
+    "canonicalZone": "Pacific/Pitcairn",
+    "cityId": 33128,
+    "countryCode": "PN",
+    "name": "Adamstown",
+    "referenceDistanceKm": 1.72,
+    "selection": "timezone-reference"
+  },
+  "Pacific/Pohnpei": {
+    "canonicalZone": "Pacific/Pohnpei",
+    "cityId": 14352,
+    "countryCode": "FM",
+    "name": "Kolonia Town",
+    "referenceDistanceKm": 1.04,
+    "selection": "timezone-reference"
+  },
+  "Pacific/Ponape": {
+    "canonicalZone": "Pacific/Guadalcanal",
+    "cityId": 37330,
+    "countryCode": "SB",
+    "name": "Honiara",
+    "referenceDistanceKm": 29.73,
+    "selection": "timezone-reference"
+  },
+  "Pacific/Port_Moresby": {
+    "canonicalZone": "Pacific/Port_Moresby",
+    "cityId": 30766,
+    "countryCode": "PG",
+    "name": "Port Moresby",
+    "referenceDistanceKm": 6.83,
+    "selection": "name"
+  },
+  "Pacific/Rarotonga": {
+    "canonicalZone": "Pacific/Rarotonga",
+    "cityId": 7484,
+    "countryCode": "CK",
+    "name": "Avarua",
+    "referenceDistanceKm": 2.94,
+    "selection": "timezone-reference"
+  },
+  "Pacific/Saipan": {
+    "canonicalZone": "Pacific/Saipan",
+    "cityId": 27297,
+    "countryCode": "MP",
+    "name": "Saipan",
+    "referenceDistanceKm": 1.11,
+    "selection": "name"
+  },
+  "Pacific/Samoa": {
+    "canonicalZone": "Pacific/Pago_Pago",
+    "cityId": 2309,
+    "countryCode": "AS",
+    "name": "Pago Pago",
+    "referenceDistanceKm": 1.48,
+    "selection": "name"
+  },
+  "Pacific/Tahiti": {
+    "canonicalZone": "Pacific/Tahiti",
+    "cityId": 30751,
+    "countryCode": "PF",
+    "name": "Papeete",
+    "referenceDistanceKm": 0.82,
+    "selection": "timezone-reference"
+  },
+  "Pacific/Tarawa": {
+    "canonicalZone": "Pacific/Tarawa",
+    "cityId": 26040,
+    "countryCode": "KI",
+    "name": "Tarawa",
+    "referenceDistanceKm": 9.89,
+    "selection": "name"
+  },
+  "Pacific/Tongatapu": {
+    "canonicalZone": "Pacific/Tongatapu",
+    "cityId": 38813,
+    "countryCode": "TO",
+    "name": "Nuku'alofa",
+    "referenceDistanceKm": 0.74,
+    "selection": "timezone-reference"
+  },
+  "Pacific/Truk": {
+    "canonicalZone": "Pacific/Port_Moresby",
+    "cityId": 30766,
+    "countryCode": "PG",
+    "name": "Port Moresby",
+    "referenceDistanceKm": 6.83,
+    "selection": "name"
+  },
+  "Pacific/Wake": {
+    "canonicalZone": "Pacific/Tarawa",
+    "cityId": 26040,
+    "countryCode": "KI",
+    "name": "Tarawa",
+    "referenceDistanceKm": 9.89,
+    "selection": "name"
+  },
+  "Pacific/Wallis": {
+    "canonicalZone": "Pacific/Wallis",
+    "cityId": 47790,
+    "countryCode": "WF",
+    "name": "Mata-Utu",
+    "referenceDistanceKm": 2.25,
+    "selection": "timezone-reference"
+  },
+  "Pacific/Yap": {
+    "canonicalZone": "Pacific/Port_Moresby",
+    "cityId": 30766,
+    "countryCode": "PG",
+    "name": "Port Moresby",
+    "referenceDistanceKm": 6.83,
+    "selection": "name"
+  },
+  "Poland": {
+    "canonicalZone": "Europe/Warsaw",
+    "cityId": 32486,
+    "countryCode": "PL",
+    "name": "Warsaw",
+    "referenceDistanceKm": 2.33,
+    "selection": "name"
+  },
+  "Portugal": {
+    "canonicalZone": "Europe/Lisbon",
+    "cityId": 33428,
+    "countryCode": "PT",
+    "name": "Lisbon",
+    "referenceDistanceKm": 0.47,
+    "selection": "name"
+  },
+  "ROC": {
+    "canonicalZone": "Asia/Taipei",
+    "cityId": 39567,
+    "countryCode": "TW",
+    "name": "Taipei",
+    "referenceDistanceKm": 3.02,
+    "selection": "name"
+  },
+  "ROK": {
+    "canonicalZone": "Asia/Seoul",
+    "cityId": 26175,
+    "countryCode": "KR",
+    "name": "Seoul",
+    "referenceDistanceKm": 2.52,
+    "selection": "name"
+  },
+  "Singapore": {
+    "canonicalZone": "Asia/Singapore",
+    "cityId": 37660,
+    "countryCode": "SG",
+    "name": "Singapore",
+    "referenceDistanceKm": 0.74,
+    "selection": "name"
+  },
+  "Turkey": {
+    "canonicalZone": "Europe/Istanbul",
+    "cityId": 39391,
+    "countryCode": "TR",
+    "name": "Istanbul",
+    "referenceDistanceKm": 1.58,
+    "selection": "name"
+  },
+  "US/Alaska": {
+    "canonicalZone": "America/Anchorage",
+    "cityId": 47244,
+    "countryCode": "US",
+    "name": "Anchorage",
+    "referenceDistanceKm": 0.22,
+    "selection": "name"
+  },
+  "US/Arizona": {
+    "canonicalZone": "America/Phoenix",
+    "cityId": 45819,
+    "countryCode": "US",
+    "name": "Phoenix",
+    "referenceDistanceKm": 0.36,
+    "selection": "name"
+  },
+  "US/Central": {
+    "canonicalZone": "America/Chicago",
+    "cityId": 43572,
+    "countryCode": "US",
+    "name": "Chicago",
+    "referenceDistanceKm": 0.0,
+    "selection": "name"
+  },
+  "US/East-Indiana": {
+    "canonicalZone": "America/Indiana/Indianapolis",
+    "cityId": 41476,
+    "countryCode": "US",
+    "name": "Indianapolis",
+    "referenceDistanceKm": 0.25,
+    "selection": "name"
+  },
+  "US/Eastern": {
+    "canonicalZone": "America/New_York",
+    "cityId": 45004,
+    "countryCode": "US",
+    "name": "New York City",
+    "referenceDistanceKm": 0.55,
+    "selection": "name"
+  },
+  "US/Hawaii": {
+    "canonicalZone": "Pacific/Honolulu",
+    "cityId": 47228,
+    "countryCode": "US",
+    "name": "Honolulu",
+    "referenceDistanceKm": 0.38,
+    "selection": "name"
+  },
+  "US/Indiana-Starke": {
+    "canonicalZone": "America/Indiana/Knox",
+    "cityId": 43864,
+    "countryCode": "US",
+    "name": "Plymouth",
+    "referenceDistanceKm": 26.76,
+    "selection": "timezone-reference"
+  },
+  "US/Michigan": {
+    "canonicalZone": "America/Detroit",
+    "cityId": 44170,
+    "countryCode": "US",
+    "name": "Detroit",
+    "referenceDistanceKm": 0.38,
+    "selection": "name"
+  },
+  "US/Mountain": {
+    "canonicalZone": "America/Denver",
+    "cityId": 46502,
+    "countryCode": "US",
+    "name": "Denver",
+    "referenceDistanceKm": 0.37,
+    "selection": "name"
+  },
+  "US/Pacific": {
+    "canonicalZone": "America/Los_Angeles",
+    "cityId": 46162,
+    "countryCode": "US",
+    "name": "Los Angeles",
+    "referenceDistanceKm": 0.36,
+    "selection": "name"
+  },
+  "US/Samoa": {
+    "canonicalZone": "Pacific/Pago_Pago",
+    "cityId": 2309,
+    "countryCode": "AS",
+    "name": "Pago Pago",
+    "referenceDistanceKm": 1.48,
+    "selection": "name"
+  },
+  "W-SU": {
+    "canonicalZone": "Europe/Moscow",
+    "cityId": 35660,
+    "countryCode": "RU",
+    "name": "Moscow",
+    "referenceDistanceKm": 0.66,
+    "selection": "name"
+  },
+  "WET": {
+    "canonicalZone": "Europe/Lisbon",
+    "cityId": 33428,
+    "countryCode": "PT",
+    "name": "Lisbon",
+    "referenceDistanceKm": 0.47,
+    "selection": "name"
+  }
+}

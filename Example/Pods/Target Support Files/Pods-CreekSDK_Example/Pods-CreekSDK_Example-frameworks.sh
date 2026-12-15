@@ -177,10 +177,9 @@ code_sign_if_enabled() {
 
 if [[ "$CONFIGURATION" == "Debug" ]]; then
   install_framework "${PODS_ROOT}/../../Creek/sbc.framework"
-  install_framework "${PODS_ROOT}/../../Creek/App.framework"
+  install_framework "${PODS_ROOT}/../../Creek/CreekApp.framework"
   install_framework "${PODS_ROOT}/../../Creek/creek_blue_manage.framework"
   install_framework "${PODS_ROOT}/../../Creek/flutter_creek_contacts.framework"
-  install_framework "${PODS_ROOT}/../../Creek/Flutter.framework"
   install_framework "${PODS_ROOT}/../../Creek/sqflite_darwin.framework"
   install_framework "${PODS_ROOT}/../../Creek/Protobuf.framework"
   install_framework "${PODS_ROOT}/../../Creek/shared_preferences_foundation.framework"
@@ -224,14 +223,18 @@ if [[ "$CONFIGURATION" == "Debug" ]]; then
   install_framework "${BUILT_PRODUCTS_DIR}/TZImagePickerController/TZImagePickerController.framework"
   install_framework "${BUILT_PRODUCTS_DIR}/Toast-Swift/Toast_Swift.framework"
   install_framework "${BUILT_PRODUCTS_DIR}/ZIPFoundation/ZIPFoundation.framework"
+  install_framework "${PODS_XCFRAMEWORKS_BUILD_DIR}/IDOSDK-full/App.framework"
+  install_framework "${PODS_XCFRAMEWORKS_BUILD_DIR}/IDOSDK-full/flutter_bluetooth.framework"
+  install_framework "${PODS_XCFRAMEWORKS_BUILD_DIR}/IDOSDK-full/Flutter.framework"
+  install_framework "${PODS_XCFRAMEWORKS_BUILD_DIR}/IDOSDK-full/protocol_channel.framework"
+  install_framework "${PODS_XCFRAMEWORKS_BUILD_DIR}/IDOSDK-full/protocol_c.framework"
   install_framework "${PODS_XCFRAMEWORKS_BUILD_DIR}/MicrosoftCognitiveServicesSpeech-iOS/MicrosoftCognitiveServicesSpeech.framework"
 fi
 if [[ "$CONFIGURATION" == "Release" ]]; then
   install_framework "${PODS_ROOT}/../../Creek/sbc.framework"
-  install_framework "${PODS_ROOT}/../../Creek/App.framework"
+  install_framework "${PODS_ROOT}/../../Creek/CreekApp.framework"
   install_framework "${PODS_ROOT}/../../Creek/creek_blue_manage.framework"
   install_framework "${PODS_ROOT}/../../Creek/flutter_creek_contacts.framework"
-  install_framework "${PODS_ROOT}/../../Creek/Flutter.framework"
   install_framework "${PODS_ROOT}/../../Creek/sqflite_darwin.framework"
   install_framework "${PODS_ROOT}/../../Creek/Protobuf.framework"
   install_framework "${PODS_ROOT}/../../Creek/shared_preferences_foundation.framework"
@@ -275,6 +278,11 @@ if [[ "$CONFIGURATION" == "Release" ]]; then
   install_framework "${BUILT_PRODUCTS_DIR}/TZImagePickerController/TZImagePickerController.framework"
   install_framework "${BUILT_PRODUCTS_DIR}/Toast-Swift/Toast_Swift.framework"
   install_framework "${BUILT_PRODUCTS_DIR}/ZIPFoundation/ZIPFoundation.framework"
+  install_framework "${PODS_XCFRAMEWORKS_BUILD_DIR}/IDOSDK-full/App.framework"
+  install_framework "${PODS_XCFRAMEWORKS_BUILD_DIR}/IDOSDK-full/flutter_bluetooth.framework"
+  install_framework "${PODS_XCFRAMEWORKS_BUILD_DIR}/IDOSDK-full/Flutter.framework"
+  install_framework "${PODS_XCFRAMEWORKS_BUILD_DIR}/IDOSDK-full/protocol_channel.framework"
+  install_framework "${PODS_XCFRAMEWORKS_BUILD_DIR}/IDOSDK-full/protocol_c.framework"
   install_framework "${PODS_XCFRAMEWORKS_BUILD_DIR}/MicrosoftCognitiveServicesSpeech-iOS/MicrosoftCognitiveServicesSpeech.framework"
 fi
 if [ "${COCOAPODS_PARALLEL_CODE_SIGN}" == "true" ]; then

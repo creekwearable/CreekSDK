@@ -7,7 +7,6 @@
 
 import Foundation
 import Flutter
-import FlutterPluginRegistrant
 import SwiftProtobuf
 
 public typealias activitysClosure = (_ model:BaseModel<[ActivityModel]>) -> ()
@@ -269,9 +268,19 @@ public typealias temperatureClosure = (_ model:BaseModel<[TemperatureModel]>) ->
    public func setupInit(completed:(()->())? = nil){
       if flutterEngine == nil{
          channelCompletedClosure = completed
-         flutterEngine = FlutterEngine(name: "io.flutter", project: nil)
-         flutterEngine?.run(withEntrypoint: nil)
-         GeneratedPluginRegistrant.register(with: flutterEngine!)
+         guard let url = Bundle.main.privateFrameworksURL?.appendingPathComponent("CreekApp.framework"),
+               let bundle = Bundle(url: url), let binary = bundle.executableURL,
+               FileManager.default.fileExists(atPath: binary.path) else {
+            NSLog("Missing CreekApp.framework")
+            return
+         }
+         flutterEngine = FlutterEngine(name: "creek", project: FlutterDartProject(precompiledDartBundle: bundle))
+         guard flutterEngine?.run(withEntrypoint: nil) == true else {
+            flutterEngine = nil
+            NSLog("Creek Dart entry point failed to start")
+            return
+         }
+         CreekPluginRegistrant.register(with: flutterEngine!)
          methodChannel = FlutterMethodChannel(name: "com.watchic.app/sdk",
                                               binaryMessenger: flutterEngine!.binaryMessenger)
          methodChannel?.setMethodCallHandler(handle(_:result:))

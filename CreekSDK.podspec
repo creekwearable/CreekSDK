@@ -33,16 +33,16 @@ Pod::Spec.new do |s|
     
     s.vendored_frameworks = [
     'Creek/sbc.framework',
-    'Creek/App.framework',
+    'Creek/CreekApp.framework',
     'Creek/creek_blue_manage.framework',
     'Creek/flutter_creek_contacts.framework',
-    'Creek/Flutter.framework',
+#    'Creek/Flutter.framework',
     'Creek/sqflite_darwin.framework',
     'Creek/permission_handler_apple.framework',
     'Creek/Protobuf.framework',
     'Creek/shared_preferences_foundation.framework',
     'Creek/FMDB.framework',
-    'Creek/FlutterPluginRegistrant.framework',
+#    'Creek/FlutterPluginRegistrant.framework',
     'Creek/actres.framework',
     'Creek/image_clipper.framework',
     'Creek/lz4.framework',
@@ -77,7 +77,8 @@ Pod::Spec.new do |s|
     'Creek/creek_gnss_algorithm.framework',
     'Creek/record_ios.framework',
     'Creek/creek_index_convert.framework']
-    s.pod_target_xcconfig = {'VALID_ARCHS' => 'x86_64 armv7 arm64'}
+    s.pod_target_xcconfig = {'VALID_ARCHS' => 'x86_64 armv7 arm64',
+                            'GCC_PREPROCESSOR_DEFINITIONS' => '$(inherited) GPB_USE_PROTOBUF_FRAMEWORK_IMPORTS=1'}
 #    s.resource_bundles = {'permission_handler_apple_privacy' => ['Resources/PrivacyInfo.xcprivacy']}
     
     # s.resource_bundles = {
@@ -85,6 +86,7 @@ Pod::Spec.new do |s|
     # }
     
     # s.public_header_files = 'Pod/Classes/**/*.h'
+    s.dependency 'IDOSDK-full', '>= 4.5.12'
     s.dependency 'SwiftProtobuf', '~> 1.25.2'
 #    s.dependency 'onnxruntime-objc', '1.15.0'
     s.dependency 'MicrosoftCognitiveServicesSpeech-iOS'

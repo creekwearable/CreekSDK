@@ -5,6 +5,7 @@ target 'CreekSDK_Example' do
   
   use_frameworks!
   pod 'CreekSDK', :path => '../'
+  pod 'IDOSDK-full', :git => 'https://github.com/idoosmart/ios_sdk_full.git', :tag => '4.5.12'
   pod 'SnapKit'
   pod 'MBProgressHUD'
   pod 'Toast-Swift'

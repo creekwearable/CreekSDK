@@ -24,16 +24,14 @@
   "source_files": "CreekSDK/Classes/**/*",
   "vendored_frameworks": [
     "Creek/sbc.framework",
-    "Creek/App.framework",
+    "Creek/CreekApp.framework",
     "Creek/creek_blue_manage.framework",
     "Creek/flutter_creek_contacts.framework",
-    "Creek/Flutter.framework",
     "Creek/sqflite_darwin.framework",
     "Creek/permission_handler_apple.framework",
     "Creek/Protobuf.framework",
     "Creek/shared_preferences_foundation.framework",
     "Creek/FMDB.framework",
-    "Creek/FlutterPluginRegistrant.framework",
     "Creek/actres.framework",
     "Creek/image_clipper.framework",
     "Creek/lz4.framework",
@@ -69,9 +67,13 @@
     "Creek/creek_index_convert.framework"
   ],
   "pod_target_xcconfig": {
-    "VALID_ARCHS": "x86_64 armv7 arm64"
+    "VALID_ARCHS": "x86_64 armv7 arm64",
+    "GCC_PREPROCESSOR_DEFINITIONS": "$(inherited) GPB_USE_PROTOBUF_FRAMEWORK_IMPORTS=1"
   },
   "dependencies": {
+    "IDOSDK-full": [
+      ">= 4.5.12"
+    ],
     "SwiftProtobuf": [
       "~> 1.25.2"
     ],
