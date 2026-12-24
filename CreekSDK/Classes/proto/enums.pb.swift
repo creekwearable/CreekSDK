@@ -1238,6 +1238,9 @@ public enum sync_type: SwiftProtobuf.Enum, Swift.CaseIterable {
 
   ///原始recover数据
   case syncRecoverRawdata // = 21
+
+  ///自定义训练
+  case syncCustomerTraining // = 22
   case UNRECOGNIZED(Int)
 
   public init() {
@@ -1268,6 +1271,7 @@ public enum sync_type: SwiftProtobuf.Enum, Swift.CaseIterable {
     case 19: self = .syncThermalStress
     case 20: self = .syncEffort
     case 21: self = .syncRecoverRawdata
+    case 22: self = .syncCustomerTraining
     default: self = .UNRECOGNIZED(rawValue)
     }
   }
@@ -1296,6 +1300,7 @@ public enum sync_type: SwiftProtobuf.Enum, Swift.CaseIterable {
     case .syncThermalStress: return 19
     case .syncEffort: return 20
     case .syncRecoverRawdata: return 21
+    case .syncCustomerTraining: return 22
     case .UNRECOGNIZED(let i): return i
     }
   }
@@ -1324,6 +1329,7 @@ public enum sync_type: SwiftProtobuf.Enum, Swift.CaseIterable {
     .syncThermalStress,
     .syncEffort,
     .syncRecoverRawdata,
+    .syncCustomerTraining,
   ]
 
 }
@@ -4749,6 +4755,9 @@ public enum voice_assistant_dialog_type: SwiftProtobuf.Enum, Swift.CaseIterable 
 
   ///对内AI日程回显
   case aiDialogInternalEcho // = 4
+
+  ///纬图AI语音
+  case aiDialogHermesEcho // = 5
   case UNRECOGNIZED(Int)
 
   public init() {
@@ -4762,6 +4771,7 @@ public enum voice_assistant_dialog_type: SwiftProtobuf.Enum, Swift.CaseIterable 
     case 2: self = .aiDialogAiEcho
     case 3: self = .aiDialogTranslationEcho
     case 4: self = .aiDialogInternalEcho
+    case 5: self = .aiDialogHermesEcho
     default: self = .UNRECOGNIZED(rawValue)
     }
   }
@@ -4773,6 +4783,7 @@ public enum voice_assistant_dialog_type: SwiftProtobuf.Enum, Swift.CaseIterable 
     case .aiDialogAiEcho: return 2
     case .aiDialogTranslationEcho: return 3
     case .aiDialogInternalEcho: return 4
+    case .aiDialogHermesEcho: return 5
     case .UNRECOGNIZED(let i): return i
     }
   }
@@ -4784,6 +4795,7 @@ public enum voice_assistant_dialog_type: SwiftProtobuf.Enum, Swift.CaseIterable 
     .aiDialogAiEcho,
     .aiDialogTranslationEcho,
     .aiDialogInternalEcho,
+    .aiDialogHermesEcho,
   ]
 
 }
@@ -7742,8 +7754,8 @@ public enum ring_remind_event_type: SwiftProtobuf.Enum, Swift.CaseIterable {
   ///佩戴提醒
   case wearRemind // = 24
 
-  ///第二次未佩戴提醒
-  case wearReindSec // = 25
+  ///智能闹钟提醒
+  case smartAlarm // = 25
   case UNRECOGNIZED(Int)
 
   public init() {
@@ -7777,7 +7789,7 @@ public enum ring_remind_event_type: SwiftProtobuf.Enum, Swift.CaseIterable {
     case 22: self = .coreLowTemperature
     case 23: self = .edaHighStress
     case 24: self = .wearRemind
-    case 25: self = .wearReindSec
+    case 25: self = .smartAlarm
     default: self = .UNRECOGNIZED(rawValue)
     }
   }
@@ -7809,7 +7821,7 @@ public enum ring_remind_event_type: SwiftProtobuf.Enum, Swift.CaseIterable {
     case .coreLowTemperature: return 22
     case .edaHighStress: return 23
     case .wearRemind: return 24
-    case .wearReindSec: return 25
+    case .smartAlarm: return 25
     case .UNRECOGNIZED(let i): return i
     }
   }
@@ -7841,7 +7853,7 @@ public enum ring_remind_event_type: SwiftProtobuf.Enum, Swift.CaseIterable {
     .coreLowTemperature,
     .edaHighStress,
     .wearRemind,
-    .wearReindSec,
+    .smartAlarm,
   ]
 
 }
@@ -11777,6 +11789,56 @@ public enum wa_voice_error: SwiftProtobuf.Enum, Swift.CaseIterable {
 
 }
 
+public enum health_sync_trigger_type: SwiftProtobuf.Enum, Swift.CaseIterable {
+  public typealias RawValue = Int
+
+  /// 未知/未指定（兼容旧版 APP）
+  case healthSyncTriggerUnknown // = 0
+
+  /// APP 自动同步
+  case healthSyncTriggerAppAuto // = 1
+
+  /// APP 手动同步
+  case healthSyncTriggerAppManual // = 2
+
+  /// 设备请求同步
+  case healthSyncTriggerDevRequest // = 3
+  case UNRECOGNIZED(Int)
+
+  public init() {
+    self = .healthSyncTriggerUnknown
+  }
+
+  public init?(rawValue: Int) {
+    switch rawValue {
+    case 0: self = .healthSyncTriggerUnknown
+    case 1: self = .healthSyncTriggerAppAuto
+    case 2: self = .healthSyncTriggerAppManual
+    case 3: self = .healthSyncTriggerDevRequest
+    default: self = .UNRECOGNIZED(rawValue)
+    }
+  }
+
+  public var rawValue: Int {
+    switch self {
+    case .healthSyncTriggerUnknown: return 0
+    case .healthSyncTriggerAppAuto: return 1
+    case .healthSyncTriggerAppManual: return 2
+    case .healthSyncTriggerDevRequest: return 3
+    case .UNRECOGNIZED(let i): return i
+    }
+  }
+
+  // The compiler won't synthesize support with the UNRECOGNIZED case.
+  public static let allCases: [health_sync_trigger_type] = [
+    .healthSyncTriggerUnknown,
+    .healthSyncTriggerAppAuto,
+    .healthSyncTriggerAppManual,
+    .healthSyncTriggerDevRequest,
+  ]
+
+}
+
 // MARK: - Code below here is support for the SwiftProtobuf runtime.
 
 extension operate_type: SwiftProtobuf._ProtoNameProviding {
@@ -12009,6 +12071,7 @@ extension sync_type: SwiftProtobuf._ProtoNameProviding {
     19: .same(proto: "SYNC_THERMAL_STRESS"),
     20: .same(proto: "SYNC_EFFORT"),
     21: .same(proto: "SYNC_RECOVER_RAWDATA"),
+    22: .same(proto: "SYNC_CUSTOMER_TRAINING"),
   ]
 }
 
@@ -12651,6 +12714,7 @@ extension voice_assistant_dialog_type: SwiftProtobuf._ProtoNameProviding {
     2: .same(proto: "AI_DIALOG_AI_ECHO"),
     3: .same(proto: "AI_DIALOG_TRANSLATION_ECHO"),
     4: .same(proto: "AI_DIALOG_INTERNAL_ECHO"),
+    5: .same(proto: "AI_DIALOG_HERMES_ECHO"),
   ]
 }
 
@@ -13183,7 +13247,7 @@ extension ring_remind_event_type: SwiftProtobuf._ProtoNameProviding {
     22: .same(proto: "CORE_LOW_TEMPERATURE"),
     23: .same(proto: "EDA_HIGH_STRESS"),
     24: .same(proto: "WEAR_REMIND"),
-    25: .same(proto: "WEAR_REIND_SEC"),
+    25: .same(proto: "SMART_ALARM"),
   ]
 }
 
@@ -13901,5 +13965,14 @@ extension wa_voice_error: SwiftProtobuf._ProtoNameProviding {
     7: .same(proto: "WA_VOICE_ERROR_RESULT_UNKNOWN"),
     8: .same(proto: "WA_VOICE_ERROR_CONFLICT"),
     9: .same(proto: "WA_VOICE_ERROR_TOO_LATE"),
+  ]
+}
+
+extension health_sync_trigger_type: SwiftProtobuf._ProtoNameProviding {
+  public static let _protobuf_nameMap: SwiftProtobuf._NameMap = [
+    0: .same(proto: "HEALTH_SYNC_TRIGGER_UNKNOWN"),
+    1: .same(proto: "HEALTH_SYNC_TRIGGER_APP_AUTO"),
+    2: .same(proto: "HEALTH_SYNC_TRIGGER_APP_MANUAL"),
+    3: .same(proto: "HEALTH_SYNC_TRIGGER_DEV_REQUEST"),
   ]
 }
