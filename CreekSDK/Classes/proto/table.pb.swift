@@ -1020,6 +1020,56 @@ public struct protocol_function_table: @unchecked Sendable {
   /// Clears the value of `prayerOnline`. Subsequent reads from it will return its default value.
   public mutating func clearPrayerOnline() {_uniqueStorage()._prayerOnline = nil}
 
+  ///是否支持effort数据
+  public var effort: function_table {
+    get {return _storage._effort ?? function_table()}
+    set {_uniqueStorage()._effort = newValue}
+  }
+  /// Returns true if `effort` has been explicitly set.
+  public var hasEffort: Bool {return _storage._effort != nil}
+  /// Clears the value of `effort`. Subsequent reads from it will return its default value.
+  public mutating func clearEffort() {_uniqueStorage()._effort = nil}
+
+  ///是否支持recovery数据
+  public var recovery: function_table {
+    get {return _storage._recovery ?? function_table()}
+    set {_uniqueStorage()._recovery = newValue}
+  }
+  /// Returns true if `recovery` has been explicitly set.
+  public var hasRecovery: Bool {return _storage._recovery != nil}
+  /// Clears the value of `recovery`. Subsequent reads from it will return its default value.
+  public mutating func clearRecovery() {_uniqueStorage()._recovery = nil}
+
+  ///是否不支持bt配对
+  public var unsupportedBtPair: function_table {
+    get {return _storage._unsupportedBtPair ?? function_table()}
+    set {_uniqueStorage()._unsupportedBtPair = newValue}
+  }
+  /// Returns true if `unsupportedBtPair` has been explicitly set.
+  public var hasUnsupportedBtPair: Bool {return _storage._unsupportedBtPair != nil}
+  /// Clears the value of `unsupportedBtPair`. Subsequent reads from it will return its default value.
+  public mutating func clearUnsupportedBtPair() {_uniqueStorage()._unsupportedBtPair = nil}
+
+  ///是否支持朝拜在线提醒开关
+  public var prayerRemindSwitch: function_table {
+    get {return _storage._prayerRemindSwitch ?? function_table()}
+    set {_uniqueStorage()._prayerRemindSwitch = newValue}
+  }
+  /// Returns true if `prayerRemindSwitch` has been explicitly set.
+  public var hasPrayerRemindSwitch: Bool {return _storage._prayerRemindSwitch != nil}
+  /// Clears the value of `prayerRemindSwitch`. Subsequent reads from it will return its default value.
+  public mutating func clearPrayerRemindSwitch() {_uniqueStorage()._prayerRemindSwitch = nil}
+
+  ///是否支持海思手势算法
+  public var hisiGesture: function_table {
+    get {return _storage._hisiGesture ?? function_table()}
+    set {_uniqueStorage()._hisiGesture = newValue}
+  }
+  /// Returns true if `hisiGesture` has been explicitly set.
+  public var hasHisiGesture: Bool {return _storage._hisiGesture != nil}
+  /// Clears the value of `hisiGesture`. Subsequent reads from it will return its default value.
+  public mutating func clearHisiGesture() {_uniqueStorage()._hisiGesture = nil}
+
   public var unknownFields = SwiftProtobuf.UnknownStorage()
 
   public init() {}
@@ -1168,6 +1218,11 @@ extension protocol_function_table: SwiftProtobuf.Message, SwiftProtobuf._Message
     96: .standard(proto: "exercise_gps_presearch"),
     97: .standard(proto: "custom_focus_mode"),
     98: .standard(proto: "prayer_online"),
+    99: .same(proto: "effort"),
+    100: .same(proto: "recovery"),
+    101: .standard(proto: "unsupported_bt_pair"),
+    102: .standard(proto: "prayer_remind_switch"),
+    103: .standard(proto: "hisi_gesture"),
   ]
 
   fileprivate class _StorageClass {
@@ -1269,6 +1324,11 @@ extension protocol_function_table: SwiftProtobuf.Message, SwiftProtobuf._Message
     var _exerciseGpsPresearch: function_table? = nil
     var _customFocusMode: function_table? = nil
     var _prayerOnline: function_table? = nil
+    var _effort: function_table? = nil
+    var _recovery: function_table? = nil
+    var _unsupportedBtPair: function_table? = nil
+    var _prayerRemindSwitch: function_table? = nil
+    var _hisiGesture: function_table? = nil
 
     #if swift(>=5.10)
       // This property is used as the initial default value for new instances of the type.
@@ -1381,6 +1441,11 @@ extension protocol_function_table: SwiftProtobuf.Message, SwiftProtobuf._Message
       _exerciseGpsPresearch = source._exerciseGpsPresearch
       _customFocusMode = source._customFocusMode
       _prayerOnline = source._prayerOnline
+      _effort = source._effort
+      _recovery = source._recovery
+      _unsupportedBtPair = source._unsupportedBtPair
+      _prayerRemindSwitch = source._prayerRemindSwitch
+      _hisiGesture = source._hisiGesture
     }
   }
 
@@ -1497,6 +1562,11 @@ extension protocol_function_table: SwiftProtobuf.Message, SwiftProtobuf._Message
         case 96: try { try decoder.decodeSingularMessageField(value: &_storage._exerciseGpsPresearch) }()
         case 97: try { try decoder.decodeSingularMessageField(value: &_storage._customFocusMode) }()
         case 98: try { try decoder.decodeSingularMessageField(value: &_storage._prayerOnline) }()
+        case 99: try { try decoder.decodeSingularMessageField(value: &_storage._effort) }()
+        case 100: try { try decoder.decodeSingularMessageField(value: &_storage._recovery) }()
+        case 101: try { try decoder.decodeSingularMessageField(value: &_storage._unsupportedBtPair) }()
+        case 102: try { try decoder.decodeSingularMessageField(value: &_storage._prayerRemindSwitch) }()
+        case 103: try { try decoder.decodeSingularMessageField(value: &_storage._hisiGesture) }()
         default: break
         }
       }
@@ -1803,6 +1873,21 @@ extension protocol_function_table: SwiftProtobuf.Message, SwiftProtobuf._Message
       try { if let v = _storage._prayerOnline {
         try visitor.visitSingularMessageField(value: v, fieldNumber: 98)
       } }()
+      try { if let v = _storage._effort {
+        try visitor.visitSingularMessageField(value: v, fieldNumber: 99)
+      } }()
+      try { if let v = _storage._recovery {
+        try visitor.visitSingularMessageField(value: v, fieldNumber: 100)
+      } }()
+      try { if let v = _storage._unsupportedBtPair {
+        try visitor.visitSingularMessageField(value: v, fieldNumber: 101)
+      } }()
+      try { if let v = _storage._prayerRemindSwitch {
+        try visitor.visitSingularMessageField(value: v, fieldNumber: 102)
+      } }()
+      try { if let v = _storage._hisiGesture {
+        try visitor.visitSingularMessageField(value: v, fieldNumber: 103)
+      } }()
     }
     try unknownFields.traverse(visitor: &visitor)
   }
@@ -1910,6 +1995,11 @@ extension protocol_function_table: SwiftProtobuf.Message, SwiftProtobuf._Message
         if _storage._exerciseGpsPresearch != rhs_storage._exerciseGpsPresearch {return false}
         if _storage._customFocusMode != rhs_storage._customFocusMode {return false}
         if _storage._prayerOnline != rhs_storage._prayerOnline {return false}
+        if _storage._effort != rhs_storage._effort {return false}
+        if _storage._recovery != rhs_storage._recovery {return false}
+        if _storage._unsupportedBtPair != rhs_storage._unsupportedBtPair {return false}
+        if _storage._prayerRemindSwitch != rhs_storage._prayerRemindSwitch {return false}
+        if _storage._hisiGesture != rhs_storage._hisiGesture {return false}
         return true
       }
       if !storagesAreEqual {return false}

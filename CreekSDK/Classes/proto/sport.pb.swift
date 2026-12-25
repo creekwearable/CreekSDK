@@ -32,6 +32,9 @@ public struct protocol_exercise_func_support_reply: Sendable {
 
   public var supportType: [sport_type] = []
 
+  ///是否是gps运动
+  public var supportGps: [sport_type] = []
+
   public var unknownFields = SwiftProtobuf.UnknownStorage()
 
   public init() {}
@@ -213,6 +216,9 @@ public struct protocol_exercise_heart_rate_zone: Sendable {
 
   ///心率区间模式
   public var hrMode: heart_rate_zone_mode = .hrMaxMode
+
+  ///储备心率值
+  public var reserveHr: UInt32 = 0
 
   public var unknownFields = SwiftProtobuf.UnknownStorage()
 
@@ -1183,6 +1189,7 @@ extension protocol_exercise_func_support_reply: SwiftProtobuf.Message, SwiftProt
   public static let _protobuf_nameMap: SwiftProtobuf._NameMap = [
     1: .standard(proto: "func_table"),
     2: .standard(proto: "support_type"),
+    3: .standard(proto: "support_gps"),
   ]
 
   public mutating func decodeMessage<D: SwiftProtobuf.Decoder>(decoder: inout D) throws {
@@ -1193,6 +1200,7 @@ extension protocol_exercise_func_support_reply: SwiftProtobuf.Message, SwiftProt
       switch fieldNumber {
       case 1: try { try decoder.decodeSingularUInt32Field(value: &self.funcTable) }()
       case 2: try { try decoder.decodeRepeatedEnumField(value: &self.supportType) }()
+      case 3: try { try decoder.decodeRepeatedEnumField(value: &self.supportGps) }()
       default: break
       }
     }
@@ -1205,12 +1213,16 @@ extension protocol_exercise_func_support_reply: SwiftProtobuf.Message, SwiftProt
     if !self.supportType.isEmpty {
       try visitor.visitPackedEnumField(value: self.supportType, fieldNumber: 2)
     }
+    if !self.supportGps.isEmpty {
+      try visitor.visitPackedEnumField(value: self.supportGps, fieldNumber: 3)
+    }
     try unknownFields.traverse(visitor: &visitor)
   }
 
   public static func ==(lhs: protocol_exercise_func_support_reply, rhs: protocol_exercise_func_support_reply) -> Bool {
     if lhs.funcTable != rhs.funcTable {return false}
     if lhs.supportType != rhs.supportType {return false}
+    if lhs.supportGps != rhs.supportGps {return false}
     if lhs.unknownFields != rhs.unknownFields {return false}
     return true
   }
@@ -1551,6 +1563,7 @@ extension protocol_exercise_heart_rate_zone: SwiftProtobuf.Message, SwiftProtobu
     6: .same(proto: "zone5"),
     7: .same(proto: "zone6"),
     8: .standard(proto: "hr_mode"),
+    9: .standard(proto: "reserve_hr"),
   ]
 
   public mutating func decodeMessage<D: SwiftProtobuf.Decoder>(decoder: inout D) throws {
@@ -1567,6 +1580,7 @@ extension protocol_exercise_heart_rate_zone: SwiftProtobuf.Message, SwiftProtobu
       case 6: try { try decoder.decodeSingularUInt32Field(value: &self.zone5) }()
       case 7: try { try decoder.decodeSingularUInt32Field(value: &self.zone6) }()
       case 8: try { try decoder.decodeSingularEnumField(value: &self.hrMode) }()
+      case 9: try { try decoder.decodeSingularUInt32Field(value: &self.reserveHr) }()
       default: break
       }
     }
@@ -1597,6 +1611,9 @@ extension protocol_exercise_heart_rate_zone: SwiftProtobuf.Message, SwiftProtobu
     if self.hrMode != .hrMaxMode {
       try visitor.visitSingularEnumField(value: self.hrMode, fieldNumber: 8)
     }
+    if self.reserveHr != 0 {
+      try visitor.visitSingularUInt32Field(value: self.reserveHr, fieldNumber: 9)
+    }
     try unknownFields.traverse(visitor: &visitor)
   }
 
@@ -1609,6 +1626,7 @@ extension protocol_exercise_heart_rate_zone: SwiftProtobuf.Message, SwiftProtobu
     if lhs.zone5 != rhs.zone5 {return false}
     if lhs.zone6 != rhs.zone6 {return false}
     if lhs.hrMode != rhs.hrMode {return false}
+    if lhs.reserveHr != rhs.reserveHr {return false}
     if lhs.unknownFields != rhs.unknownFields {return false}
     return true
   }

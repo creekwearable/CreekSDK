@@ -119,6 +119,9 @@ public typealias hydrateAssistantConfigBase = (_ model:protocol_hydrate_assistan
 public typealias deviceStatusBase = (_ model: protocol_device_status_inquire_reply) -> ()
 public typealias hydrateAssistantSupportTypeBase = (_ model:protocol_hydrate_assistant_support_reply) -> ()
 public typealias prayerBase = (_ model: protocol_prayer_inquire_reply) -> ()
+public typealias effortClosure = (BaseModel<[CreekEffortModel]>) -> Void
+public typealias prayerSwitchBase = (protocol_prayer_switch_inquire_reply) -> Void
+public typealias onekeyMeasureBase = (protocol_onekey_measure_inquire_reply) -> Void
 public typealias temperatureClosure = (_ model:BaseModel<[TemperatureModel]>) -> ()
 
 @objc open class CreekSDK: NSObject{
@@ -137,6 +140,11 @@ public typealias temperatureClosure = (_ model:BaseModel<[TemperatureModel]>) ->
    var _inTransitionDevice:((_ connectState:Bool)->())?
    var _queryConnectedDevice:((_ deviceId:String) ->())?
    var _connect:((_ connectState:Bool)->())?
+   var _recoveryRawdataListen: (([Data]) -> Void)?
+   var activeOnekeyRequest: String?
+   var onekeyMeasureDic: [String: onekeyMeasureBase] = [:]
+   var prayerSwitchDic: [String: prayerSwitchBase] = [:]
+   var effortClosureDic: [String: effortClosure] = [:]
    var _watchResetListen:(()->())?
    var SNFirmwareDic:[String:SNFirmwareBase] = [:]
    var endScanDic:[String:endScanBase] = [:]
@@ -289,7 +297,89 @@ public typealias temperatureClosure = (_ model:BaseModel<[TemperatureModel]>) ->
       
    }
    
+   func clearOnekeyRequest(_ key: String) {
+      guard activeOnekeyRequest == key else { return }
+      activeOnekeyRequest = nil
+      onekeyMeasureDic.removeValue(forKey: "success" + key)
+      onekeyMeasureDic.removeValue(forKey: "processResult" + key)
+      commonErrorBaseDic.removeValue(forKey: "failure" + key)
+      abnormalClosureDic.removeValue(forKey: "abnormal" + key)
+      abnormalClosureDic.removeValue(forKey: "wearingNoStandard" + key)
+      progressDic.removeValue(forKey: "remaining" + key)
+   }
+
+   func failChannelRequest(_ key: String, message: String, code: CommonErrorCode = .commonInternalError) {
+      if key == activeOnekeyRequest {
+         let failure = commonErrorBaseDic["failure" + key]
+         clearOnekeyRequest(key)
+         var error = CommonError()
+         error.code = code
+         error.message = message
+         failure?(error)
+      } else if let callback = effortClosureDic.removeValue(forKey: key) {
+         let response = BaseModel<[CreekEffortModel]>()
+         response.code = -1
+         response.msg = message
+         callback(response)
+      } else if let failure = failureArgumentDic.removeValue(forKey: key) {
+         prayerSwitchDic.removeValue(forKey: key)
+         successDic.removeValue(forKey: key)
+         failure(-1, message)
+      }
+   }
+
+   private func handleOnekeyMeasure(_ call: FlutterMethodCall) {
+      guard let key = activeOnekeyRequest else { return }
+      let name = call.method
+      if let callback = progressDic[name], let seconds = call.arguments as? Int {
+         callback(seconds)
+      } else if let callback = abnormalClosureDic[name] {
+         callback()
+      } else if let callback = onekeyMeasureDic[name] {
+         guard let bytes = call.arguments as? FlutterStandardTypedData,
+               let reply = try? protocol_onekey_measure_inquire_reply(serializedData: bytes.data)
+         else { failChannelRequest(key, message: "Invalid measurement reply"); return }
+         if name == "success" + key { clearOnekeyRequest(key) }
+         callback(reply)
+      } else if let callback = commonErrorBaseDic[name] {
+         guard let bytes = call.arguments as? FlutterStandardTypedData,
+               let error = try? CommonError(serializedData: bytes.data)
+         else { failChannelRequest(key, message: "Invalid measurement error"); return }
+         clearOnekeyRequest(key)
+         callback(error)
+      }
+   }
+
    public func handle(_ call: FlutterMethodCall, result: @escaping FlutterResult)  {
+      if call.method == "recoverRawdataListen" {
+         if let frames = call.arguments as? [FlutterStandardTypedData] {
+            _recoveryRawdataListen?(frames.map { $0.data })
+         }
+         result(nil)
+         return
+      }
+      if call.method.contains("startOnekeyMeasure") {
+         handleOnekeyMeasure(call)
+         result(nil)
+         return
+      }
+      if call.method.hasPrefix("getPrayerSwitch") {
+         if let bytes = call.arguments as? FlutterStandardTypedData,
+            let reply = try? protocol_prayer_switch_inquire_reply(serializedData: bytes.data) {
+            failureArgumentDic.removeValue(forKey: call.method)
+            prayerSwitchDic.removeValue(forKey: call.method)?(reply)
+         } else { failChannelRequest(call.method, message: "Invalid prayer switch reply") }
+         result(nil)
+         return
+      }
+      if call.method.hasPrefix("getEffortTimeData") || call.method.hasPrefix("getEffortUploadStatus") {
+         if let json = call.arguments as? String,
+            let response = try? JSONDecoder().decode(BaseModel<[CreekEffortModel]>.self, from: Data(json.utf8)) {
+            effortClosureDic.removeValue(forKey: call.method)?(response)
+         } else { failChannelRequest(call.method, message: "Invalid effort response") }
+         result(nil)
+         return
+      }
       print("ios\(call.method)")
       writeLog(content: "ios\(call.method)")
       if(call.method.contains("scanBase")){
@@ -394,7 +484,7 @@ public typealias temperatureClosure = (_ model:BaseModel<[TemperatureModel]>) ->
                if !response.contains("aiDialConfig"){
                   successDic.removeValue(forKey: response)
                }
-               if response.contains("upsertCustomFocusMode") || response.contains("deleteCustomFocusMode") {
+               if response.contains("upsertCustomFocusMode") || response.contains("deleteCustomFocusMode") || response.hasPrefix("setPrayerSwitch") || response.hasPrefix("stopOnekeyMeasure") {
                   failureArgumentDic.removeValue(forKey: response)
                }
               
@@ -433,7 +523,8 @@ public typealias temperatureClosure = (_ model:BaseModel<[TemperatureModel]>) ->
                         back(code ?? 0,message ?? "")
                         failureArgumentDic.removeValue(forKey: response)
                         customFocusModeDic.removeValue(forKey: response)
-                        if response.contains("upsertCustomFocusMode") || response.contains("deleteCustomFocusMode") {
+                        prayerSwitchDic.removeValue(forKey: response)
+                        if response.contains("upsertCustomFocusMode") || response.contains("deleteCustomFocusMode") || response.hasPrefix("setPrayerSwitch") || response.hasPrefix("stopOnekeyMeasure") {
                            successDic.removeValue(forKey: response)
                         }
                      }

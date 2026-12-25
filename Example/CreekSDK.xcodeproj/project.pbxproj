@@ -113,6 +113,11 @@
 		0786E92F308DF6A4005220F8 /* otaHistory.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0786E92D308DF6A4005220F8 /* otaHistory.pb.swift */; };
 		0786E930308DF6A4005220F8 /* voiceMemo.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0786E92E308DF6A4005220F8 /* voiceMemo.pb.swift */; };
 		0786E931308DF6A4005220F8 /* customFocusMode.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0786E92C308DF6A4005220F8 /* customFocusMode.pb.swift */; };
+		07909AC330DD106600C71F3E /* smartAlarm.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07909AC130DD106600C71F3E /* smartAlarm.pb.swift */; };
+		07909AC430DD106600C71F3E /* prayerSwitch.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07909AC030DD106600C71F3E /* prayerSwitch.pb.swift */; };
+		07909AC530DD106600C71F3E /* customerTraining.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07909ABE30DD106600C71F3E /* customerTraining.pb.swift */; };
+		07909AC630DD106600C71F3E /* motorControl.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07909ABF30DD106600C71F3E /* motorControl.pb.swift */; };
+		07909AC730DD106600C71F3E /* voiceAssistantHermes.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07909AC230DD106600C71F3E /* voiceAssistantHermes.pb.swift */; };
 		07941D2A2BCBE0CB00CBFB62 /* DialPhotoParseModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07941D292BCBE0CB00CBFB62 /* DialPhotoParseModel.swift */; };
 		07941D2C2BCBE58000CBFB62 /* circlePhoto.zip in Resources */ = {isa = PBXBuildFile; fileRef = 07941D2B2BCBE58000CBFB62 /* circlePhoto.zip */; };
 		07941D362BCEB4BB00CBFB62 /* squarePhoto.zip in Resources */ = {isa = PBXBuildFile; fileRef = 07941D352BCEB4BB00CBFB62 /* squarePhoto.zip */; };
@@ -184,6 +189,7 @@
 		07E975F32F0D55A600D14B87 /* irCalibrationButton.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07E975F22F0D55A600D14B87 /* irCalibrationButton.pb.swift */; };
 		07F125DF2EF2BBF1004AE0DE /* prayer.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07F125DE2EF2BBF1004AE0DE /* prayer.pb.swift */; };
 		36F599EDA8AD0F635A504A62 /* CreekPrayerModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAC2BCF5A15311AA8C11C70D /* CreekPrayerModels.swift */; };
+		F85551ADEB1D41D1BBD9FDCA /* CreekEffortModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C80C6D01AD2460CAE7B6A9A /* CreekEffortModel.swift */; };
 		4ADBCA62C349B648744043ED /* Pods_CreekSDK_Example.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5B9F1989C1F7E6B6DC7E2067 /* Pods_CreekSDK_Example.framework */; };
 		607FACD61AFB9204008FA782 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 607FACD51AFB9204008FA782 /* AppDelegate.swift */; };
 		607FACD81AFB9204008FA782 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 607FACD71AFB9204008FA782 /* ViewController.swift */; };
@@ -191,6 +197,8 @@
 		607FACDD1AFB9204008FA782 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 607FACDC1AFB9204008FA782 /* Images.xcassets */; };
 		607FACE01AFB9204008FA782 /* LaunchScreen.xib in Resources */ = {isa = PBXBuildFile; fileRef = 607FACDE1AFB9204008FA782 /* LaunchScreen.xib */; };
 		6F1E8C2A524AA7D1B174A67B /* PrayerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A289EEF466477640F75D8AF3 /* PrayerViewController.swift */; };
+		2DD238AE339F48CB82CB49D6 /* HealthSyncViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C378694C7DC4BBBB5968C4E /* HealthSyncViewController.swift */; };
+		4221DBC6C2F2463E8D2998AE /* OnekeyMeasureViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8114E37513EA41EEB7AACF37 /* OnekeyMeasureViewController.swift */; };
 		81B8D14ADDBF26CC96DDE82C /* CreekPrayerExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70D47A70B53FDF60A513A000 /* CreekPrayerExtension.swift */; };
 		A17E0001305A000100000001 /* SportAdjustViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A17E0001305A000100000002 /* SportAdjustViewController.swift */; };
 		A17E0002305A000100000001 /* RingtoneUploadViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A17E0002305A000100000002 /* RingtoneUploadViewController.swift */; };
@@ -313,6 +321,11 @@
 		0786E92C308DF6A4005220F8 /* customFocusMode.pb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = customFocusMode.pb.swift; sourceTree = "<group>"; };
 		0786E92D308DF6A4005220F8 /* otaHistory.pb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = otaHistory.pb.swift; sourceTree = "<group>"; };
 		0786E92E308DF6A4005220F8 /* voiceMemo.pb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = voiceMemo.pb.swift; sourceTree = "<group>"; };
+		07909ABE30DD106600C71F3E /* customerTraining.pb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = customerTraining.pb.swift; sourceTree = "<group>"; };
+		07909ABF30DD106600C71F3E /* motorControl.pb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = motorControl.pb.swift; sourceTree = "<group>"; };
+		07909AC030DD106600C71F3E /* prayerSwitch.pb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = prayerSwitch.pb.swift; sourceTree = "<group>"; };
+		07909AC130DD106600C71F3E /* smartAlarm.pb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = smartAlarm.pb.swift; sourceTree = "<group>"; };
+		07909AC230DD106600C71F3E /* voiceAssistantHermes.pb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = voiceAssistantHermes.pb.swift; sourceTree = "<group>"; };
 		07941D292BCBE0CB00CBFB62 /* DialPhotoParseModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DialPhotoParseModel.swift; sourceTree = "<group>"; };
 		07941D2B2BCBE58000CBFB62 /* circlePhoto.zip */ = {isa = PBXFileReference; lastKnownFileType = archive.zip; path = circlePhoto.zip; sourceTree = "<group>"; };
 		07941D352BCEB4BB00CBFB62 /* squarePhoto.zip */ = {isa = PBXFileReference; lastKnownFileType = archive.zip; path = squarePhoto.zip; sourceTree = "<group>"; };
@@ -404,7 +417,10 @@
 		A17E0005305A000100000002 /* CalendarV2SyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarV2SyncService.swift; sourceTree = "<group>"; };
 		A17E0006305A000100000002 /* CustomFocusModeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomFocusModeViewController.swift; sourceTree = "<group>"; };
 		A289EEF466477640F75D8AF3 /* PrayerViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PrayerViewController.swift; sourceTree = "<group>"; };
+		8C378694C7DC4BBBB5968C4E /* HealthSyncViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HealthSyncViewController.swift; sourceTree = "<group>"; };
+		8114E37513EA41EEB7AACF37 /* OnekeyMeasureViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OnekeyMeasureViewController.swift; sourceTree = "<group>"; };
 		BAC2BCF5A15311AA8C11C70D /* CreekPrayerModels.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CreekPrayerModels.swift; sourceTree = "<group>"; };
+		4C80C6D01AD2460CAE7B6A9A /* CreekEffortModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CreekEffortModel.swift; sourceTree = "<group>"; };
 		C44BFBA42E8A400200E63C19 /* GPSModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GPSModel.swift; sourceTree = "<group>"; };
 		C4524E332E797EA800F91EBA /* trainingLoad.pb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = trainingLoad.pb.swift; sourceTree = "<group>"; };
 		C4524E352E797EE700F91EBA /* cardioFitness.pb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = cardioFitness.pb.swift; sourceTree = "<group>"; };
@@ -502,6 +518,7 @@
 				072B82392EAA19A40093F88C /* RespiratoryModel.swift */,
 				071814232F90C39B00992A74 /* TemperatureModel.swift */,
 				BAC2BCF5A15311AA8C11C70D /* CreekPrayerModels.swift */,
+				4C80C6D01AD2460CAE7B6A9A /* CreekEffortModel.swift */,
 			);
 			path = model;
 			sourceTree = "<group>";
@@ -509,6 +526,11 @@
 		079A21862B29A74300F5D013 /* proto */ = {
 			isa = PBXGroup;
 			children = (
+				07909ABE30DD106600C71F3E /* customerTraining.pb.swift */,
+				07909ABF30DD106600C71F3E /* motorControl.pb.swift */,
+				07909AC030DD106600C71F3E /* prayerSwitch.pb.swift */,
+				07909AC130DD106600C71F3E /* smartAlarm.pb.swift */,
+				07909AC230DD106600C71F3E /* voiceAssistantHermes.pb.swift */,
 				075603ED30C6A53300B784C8 /* rawdataRealtimeData.pb.swift */,
 				075603EE30C6A53300B784C8 /* sensorV2RawdataTran.pb.swift */,
 				0786E92C308DF6A4005220F8 /* customFocusMode.pb.swift */,
@@ -723,6 +745,8 @@
 				A17E0005305A000100000002 /* CalendarV2SyncService.swift */,
 				A17E0006305A000100000002 /* CustomFocusModeViewController.swift */,
 				A289EEF466477640F75D8AF3 /* PrayerViewController.swift */,
+				8C378694C7DC4BBBB5968C4E /* HealthSyncViewController.swift */,
+				8114E37513EA41EEB7AACF37 /* OnekeyMeasureViewController.swift */,
 				607FACD91AFB9204008FA782 /* Main.storyboard */,
 				607FACDC1AFB9204008FA782 /* Images.xcassets */,
 				607FACDE1AFB9204008FA782 /* LaunchScreen.xib */,
@@ -1123,6 +1147,11 @@
 				079A21812B29A72A00F5D013 /* DeviceInfo.swift in Sources */,
 				079D06EF2E87CD570088C49A /* multifileTran.pb.swift in Sources */,
 				079D06F02E87CD570088C49A /* hydrateAassistant.pb.swift in Sources */,
+				07909AC330DD106600C71F3E /* smartAlarm.pb.swift in Sources */,
+				07909AC430DD106600C71F3E /* prayerSwitch.pb.swift in Sources */,
+				07909AC530DD106600C71F3E /* customerTraining.pb.swift in Sources */,
+				07909AC630DD106600C71F3E /* motorControl.pb.swift in Sources */,
+				07909AC730DD106600C71F3E /* voiceAssistantHermes.pb.swift in Sources */,
 				0731EDEB2F1676F500092E00 /* exerciseSupport.pb.swift in Sources */,
 				0731EDEC2F1676F500092E00 /* exerciseTarget.pb.swift in Sources */,
 				079D06F12E87CD570088C49A /* qrcodeList.pb.swift in Sources */,
@@ -1177,8 +1206,11 @@
 				079A21642B29A71B00F5D013 /* CreekEnum.swift in Sources */,
 				079A21DE2B29B0B700F5D013 /* PonyBaseViewController.swift in Sources */,
 				6F1E8C2A524AA7D1B174A67B /* PrayerViewController.swift in Sources */,
+				2DD238AE339F48CB82CB49D6 /* HealthSyncViewController.swift in Sources */,
+				4221DBC6C2F2463E8D2998AE /* OnekeyMeasureViewController.swift in Sources */,
 				81B8D14ADDBF26CC96DDE82C /* CreekPrayerExtension.swift in Sources */,
 				36F599EDA8AD0F635A504A62 /* CreekPrayerModels.swift in Sources */,
+				F85551ADEB1D41D1BBD9FDCA /* CreekEffortModel.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

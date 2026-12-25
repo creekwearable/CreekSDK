@@ -368,8 +368,26 @@ public class SportModel: Codable {
    public var sportsEventWorkoutTime: Int?
    public var sportsEventTransitionTime: Int?
    public var sportsEventItem : [sportsEventModel]?
-   
-   
+   public var trailLabelItem: [SportDataModel]?
+   public var miTrailLabelItem: [SportDataModel]?
+   public var effectSupport: Int?
+   /// Training load increase multiplied by ten.
+   public var effect: Int?
+   public var macroSupport: Int?
+   public var macroValid: Int?
+   public var fatPct: Int?
+   public var carbPct: Int?
+   public var proteinPct: Int?
+   /// Whole-workout energy in kcal.
+   public var fatKcal: Int?
+   public var carbKcal: Int?
+   public var proteinKcal: Int?
+   /// Weight in tenths of a gram.
+   public var fatG: Int?
+   public var carbG: Int?
+   public var proteinG: Int?
+   public var macroItem: [CreekMacroItem]?
+   public var vo2maxUnit10: Int?
 }
 
 public class SportDataModel: Codable {

@@ -117,6 +117,8 @@ class ViewController: CreekBaseViewController,UISearchBarDelegate,UITableViewDel
       "setVoiceAssistantConfig",
       "getPrayer",
       "Prayer",
+      "Effort / Recovery",
+      "One-Tap Measurement",
       "setVoiceAssistantUseStatus"
       
    ];
@@ -540,6 +542,10 @@ class ViewController: CreekBaseViewController,UISearchBarDelegate,UITableViewDel
    func tableView(_ tableView: UITableView, didSelectRowAt indexPath: IndexPath) {
       let selectedOption = filteredOptions[indexPath.row]
       switch selectedOption {
+      case "One-Tap Measurement":
+         navigationController?.pushViewController(OnekeyMeasureViewController(), animated: true)
+      case "Effort / Recovery":
+         navigationController?.pushViewController(HealthSyncViewController(), animated: true)
       case "Prayer":
          self.navigationController?.pushViewController(PrayerViewController(), animated: true)
          break

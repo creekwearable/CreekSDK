@@ -248,11 +248,22 @@ public struct config_info_type: Sendable {
   /// Clears the value of `contact`. Subsequent reads from it will return its default value.
   public mutating func clearContact() {self._contact = nil}
 
+  ///银行卡底图
+  public var nfcCard: config_info {
+    get {return _nfcCard ?? config_info()}
+    set {_nfcCard = newValue}
+  }
+  /// Returns true if `nfcCard` has been explicitly set.
+  public var hasNfcCard: Bool {return self._nfcCard != nil}
+  /// Clears the value of `nfcCard`. Subsequent reads from it will return its default value.
+  public mutating func clearNfcCard() {self._nfcCard = nil}
+
   public var unknownFields = SwiftProtobuf.UnknownStorage()
 
   public init() {}
 
   fileprivate var _contact: config_info? = nil
+  fileprivate var _nfcCard: config_info? = nil
 }
 
 public struct protocol_device_info: @unchecked Sendable {
@@ -516,6 +527,12 @@ public struct protocol_device_info: @unchecked Sendable {
   public var snInfoV2: Data {
     get {return _storage._snInfoV2}
     set {_uniqueStorage()._snInfoV2 = newValue}
+  }
+
+  ///一键测量时间，为0时默认90秒，不为0时按实际值
+  public var onekeyMeasureTime: UInt32 {
+    get {return _storage._onekeyMeasureTime}
+    set {_uniqueStorage()._onekeyMeasureTime = newValue}
   }
 
   public var unknownFields = SwiftProtobuf.UnknownStorage()
@@ -1001,6 +1018,7 @@ extension config_info_type: SwiftProtobuf.Message, SwiftProtobuf._MessageImpleme
   public static let protoMessageName: String = "config_info_type"
   public static let _protobuf_nameMap: SwiftProtobuf._NameMap = [
     1: .same(proto: "contact"),
+    2: .standard(proto: "nfc_card"),
   ]
 
   public mutating func decodeMessage<D: SwiftProtobuf.Decoder>(decoder: inout D) throws {
@@ -1010,6 +1028,7 @@ extension config_info_type: SwiftProtobuf.Message, SwiftProtobuf._MessageImpleme
       // enabled. https://github.com/apple/swift-protobuf/issues/1034
       switch fieldNumber {
       case 1: try { try decoder.decodeSingularMessageField(value: &self._contact) }()
+      case 2: try { try decoder.decodeSingularMessageField(value: &self._nfcCard) }()
       default: break
       }
     }
@@ -1023,11 +1042,15 @@ extension config_info_type: SwiftProtobuf.Message, SwiftProtobuf._MessageImpleme
     try { if let v = self._contact {
       try visitor.visitSingularMessageField(value: v, fieldNumber: 1)
     } }()
+    try { if let v = self._nfcCard {
+      try visitor.visitSingularMessageField(value: v, fieldNumber: 2)
+    } }()
     try unknownFields.traverse(visitor: &visitor)
   }
 
   public static func ==(lhs: config_info_type, rhs: config_info_type) -> Bool {
     if lhs._contact != rhs._contact {return false}
+    if lhs._nfcCard != rhs._nfcCard {return false}
     if lhs.unknownFields != rhs.unknownFields {return false}
     return true
   }
@@ -1074,6 +1097,7 @@ extension protocol_device_info: SwiftProtobuf.Message, SwiftProtobuf._MessageImp
     36: .standard(proto: "gps_cc1165w_version"),
     37: .standard(proto: "sn_info_v2_support"),
     38: .standard(proto: "sn_info_v2"),
+    39: .standard(proto: "onekey_measure_time"),
   ]
 
   fileprivate class _StorageClass {
@@ -1115,6 +1139,7 @@ extension protocol_device_info: SwiftProtobuf.Message, SwiftProtobuf._MessageImp
     var _gpsCc1165WVersion: UInt32 = 0
     var _snInfoV2Support: Bool = false
     var _snInfoV2: Data = Data()
+    var _onekeyMeasureTime: UInt32 = 0
 
     #if swift(>=5.10)
       // This property is used as the initial default value for new instances of the type.
@@ -1167,6 +1192,7 @@ extension protocol_device_info: SwiftProtobuf.Message, SwiftProtobuf._MessageImp
       _gpsCc1165WVersion = source._gpsCc1165WVersion
       _snInfoV2Support = source._snInfoV2Support
       _snInfoV2 = source._snInfoV2
+      _onekeyMeasureTime = source._onekeyMeasureTime
     }
   }
 
@@ -1223,6 +1249,7 @@ extension protocol_device_info: SwiftProtobuf.Message, SwiftProtobuf._MessageImp
         case 36: try { try decoder.decodeSingularUInt32Field(value: &_storage._gpsCc1165WVersion) }()
         case 37: try { try decoder.decodeSingularBoolField(value: &_storage._snInfoV2Support) }()
         case 38: try { try decoder.decodeSingularBytesField(value: &_storage._snInfoV2) }()
+        case 39: try { try decoder.decodeSingularUInt32Field(value: &_storage._onekeyMeasureTime) }()
         default: break
         }
       }
@@ -1349,6 +1376,9 @@ extension protocol_device_info: SwiftProtobuf.Message, SwiftProtobuf._MessageImp
       if !_storage._snInfoV2.isEmpty {
         try visitor.visitSingularBytesField(value: _storage._snInfoV2, fieldNumber: 38)
       }
+      if _storage._onekeyMeasureTime != 0 {
+        try visitor.visitSingularUInt32Field(value: _storage._onekeyMeasureTime, fieldNumber: 39)
+      }
     }
     try unknownFields.traverse(visitor: &visitor)
   }
@@ -1396,6 +1426,7 @@ extension protocol_device_info: SwiftProtobuf.Message, SwiftProtobuf._MessageImp
         if _storage._gpsCc1165WVersion != rhs_storage._gpsCc1165WVersion {return false}
         if _storage._snInfoV2Support != rhs_storage._snInfoV2Support {return false}
         if _storage._snInfoV2 != rhs_storage._snInfoV2 {return false}
+        if _storage._onekeyMeasureTime != rhs_storage._onekeyMeasureTime {return false}
         return true
       }
       if !storagesAreEqual {return false}
