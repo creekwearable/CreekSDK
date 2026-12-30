@@ -44,6 +44,8 @@
 		07AEC4472BE7916200D49A1B /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 07AEC4452BE7916200D49A1B /* PrivacyInfo.xcprivacy */; };
 		07BDFAF02B68D504009AD3D2 /* DialDetailsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07BDFAEF2B68D504009AD3D2 /* DialDetailsViewController.swift */; };
 		07BDFAF22B68E820009AD3D2 /* ZBSlideBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07BDFAF12B68E820009AD3D2 /* ZBSlideBar.swift */; };
+		07D099FD30E508930097230E /* HealthSyncViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07D099FB30E508930097230E /* HealthSyncViewController.swift */; };
+		07D099FE30E508930097230E /* OnekeyMeasureViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07D099FC30E508930097230E /* OnekeyMeasureViewController.swift */; };
 		07D139782BC51EF8009405D2 /* DialPhotoViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07D139772BC51EF8009405D2 /* DialPhotoViewController.swift */; };
 		07D1397A2BC64592009405D2 /* CameraPopView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07D139792BC64592009405D2 /* CameraPopView.swift */; };
 		4ADBCA62C349B648744043ED /* Pods_CreekSDK_Example.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5B9F1989C1F7E6B6DC7E2067 /* Pods_CreekSDK_Example.framework */; };
@@ -221,6 +223,14 @@
 		07C2FEC0301A1A6400939B34 /* gomoreFitnessLevel.pb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = gomoreFitnessLevel.pb.swift; sourceTree = "<group>"; };
 		07C2FEC1301A1A6400939B34 /* protocol_fifa.pb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = protocol_fifa.pb.swift; sourceTree = "<group>"; };
 		07C8FBAD2BD7F2620047D112 /* EphemerisGPSModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EphemerisGPSModel.swift; sourceTree = "<group>"; };
+		07D099EF30E508500097230E /* CreekEffortModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreekEffortModel.swift; sourceTree = "<group>"; };
+		07D099F130E5086B0097230E /* customerTraining.pb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = customerTraining.pb.swift; sourceTree = "<group>"; };
+		07D099F230E5086B0097230E /* motorControl.pb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = motorControl.pb.swift; sourceTree = "<group>"; };
+		07D099F330E5086B0097230E /* prayerSwitch.pb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = prayerSwitch.pb.swift; sourceTree = "<group>"; };
+		07D099F430E5086B0097230E /* smartAlarm.pb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = smartAlarm.pb.swift; sourceTree = "<group>"; };
+		07D099F530E5086B0097230E /* voiceAssistantHermes.pb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = voiceAssistantHermes.pb.swift; sourceTree = "<group>"; };
+		07D099FB30E508930097230E /* HealthSyncViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthSyncViewController.swift; sourceTree = "<group>"; };
+		07D099FC30E508930097230E /* OnekeyMeasureViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnekeyMeasureViewController.swift; sourceTree = "<group>"; };
 		07D139772BC51EF8009405D2 /* DialPhotoViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DialPhotoViewController.swift; sourceTree = "<group>"; };
 		07D139792BC64592009405D2 /* CameraPopView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CameraPopView.swift; sourceTree = "<group>"; };
 		07D91DD72EEBFE7700E155A6 /* deviceStatus.pb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = deviceStatus.pb.swift; sourceTree = "<group>"; };
@@ -328,6 +338,7 @@
 		079A21652B29A72A00F5D013 /* model */ = {
 			isa = PBXGroup;
 			children = (
+				07D099EF30E508500097230E /* CreekEffortModel.swift */,
 				C44BFBA42E8A400200E63C19 /* GPSModel.swift */,
 				C47349312E86C58A00DE8374 /* AfModel.swift */,
 				C47349332E86C59900DE8374 /* AfPpgModel.swift */,
@@ -367,6 +378,11 @@
 		079A21862B29A74300F5D013 /* proto */ = {
 			isa = PBXGroup;
 			children = (
+				07D099F130E5086B0097230E /* customerTraining.pb.swift */,
+				07D099F230E5086B0097230E /* motorControl.pb.swift */,
+				07D099F330E5086B0097230E /* prayerSwitch.pb.swift */,
+				07D099F430E5086B0097230E /* smartAlarm.pb.swift */,
+				07D099F530E5086B0097230E /* voiceAssistantHermes.pb.swift */,
 				075603ED30C6A53300B784C8 /* rawdataRealtimeData.pb.swift */,
 				075603EE30C6A53300B784C8 /* sensorV2RawdataTran.pb.swift */,
 				0786E92C308DF6A4005220F8 /* customFocusMode.pb.swift */,
@@ -581,6 +597,8 @@
 				A17E0005305A000100000002 /* CalendarV2SyncService.swift */,
 				A17E0006305A000100000002 /* CustomFocusModeViewController.swift */,
 				A289EEF466477640F75D8AF3 /* PrayerViewController.swift */,
+				07D099FB30E508930097230E /* HealthSyncViewController.swift */,
+				07D099FC30E508930097230E /* OnekeyMeasureViewController.swift */,
 				607FACD91AFB9204008FA782 /* Main.storyboard */,
 				607FACDC1AFB9204008FA782 /* Images.xcassets */,
 				607FACDE1AFB9204008FA782 /* LaunchScreen.xib */,
@@ -879,6 +897,8 @@
 				079A21DC2B29B0B700F5D013 /* GlobalDefine.swift in Sources */,
 				0750C9342B99AC9F00D8E7A0 /* BaseSheetView.swift in Sources */,
 				079D06FB2E9DF1170088C49A /* FindPhoneManager.swift in Sources */,
+				07D099FD30E508930097230E /* HealthSyncViewController.swift in Sources */,
+				07D099FE30E508930097230E /* OnekeyMeasureViewController.swift in Sources */,
 				07BDFAF22B68E820009AD3D2 /* ZBSlideBar.swift in Sources */,
 				607FACD81AFB9204008FA782 /* ViewController.swift in Sources */,
 				079A21E22B29B0FA00F5D013 /* CommandReplyViewController.swift in Sources */,
@@ -1027,13 +1047,13 @@
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 41D8A88C06A2AB38F6B43DBA /* Pods-CreekSDK_Example.debug.xcconfig */;
 			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				DEVELOPMENT_TEAM = T65EE75V48;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(PODS_XCFRAMEWORKS_BUILD_DIR)/IDOSDK-full",
 					"$(inherited)",
 				);
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				CLANG_ENABLE_MODULES = YES;
-				DEVELOPMENT_TEAM = T65EE75V48;
 				INFOPLIST_FILE = CreekSDK/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
@@ -1050,13 +1070,13 @@
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 0E8D4E99CF53DF6D7CE84C56 /* Pods-CreekSDK_Example.release.xcconfig */;
 			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				DEVELOPMENT_TEAM = T65EE75V48;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(PODS_XCFRAMEWORKS_BUILD_DIR)/IDOSDK-full",
 					"$(inherited)",
 				);
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				CLANG_ENABLE_MODULES = YES;
-				DEVELOPMENT_TEAM = T65EE75V48;
 				INFOPLIST_FILE = CreekSDK/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";

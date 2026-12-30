@@ -6,7 +6,7 @@
 //  Copyright © 2026 CocoaPods. All rights reserved.
 //
 
-import UIKit
+import Foundation
 
 public class TemperatureModel: Codable {
    
@@ -42,6 +42,7 @@ public class TemperatureModel: Codable {
 
     /// Temperature state
     public var tempState: Int?
+    public var supportData: Int?
    
    /// Sleep Temperature Support
     public var sleepTempSupport: Int?
@@ -69,4 +70,14 @@ public class TemperatureDataModel: Codable {
 
     /// Body temperature
     public var bodyTemp: Int?
+    /// Inner and ambient temperatures in hundredths of a degree.
+    public var ntc1100: Int?
+    public var ntc2100: Int?
+    public var validMask: Int?
+    public var samplePeriod: Int?
+    public var scene: Int?
+    public var wearMinutes: Int?
+    public var activityLevel: Int?
+    public var skinLowerDeviation: Int?
+    public var skinUpperDeviation: Int?
 }

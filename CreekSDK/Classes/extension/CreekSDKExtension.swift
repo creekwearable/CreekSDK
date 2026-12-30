@@ -146,13 +146,13 @@ extension CreekSDK{
    /// - Parameter :
    ///      - syncProgress: sync progress
    /// - Returns:
-   public func sync(syncProgress:@escaping progressBase, syncSuccess:@escaping successBase, syncFailure:@escaping failureBase) {
+   public func sync(syncTriggerType: health_sync_trigger_type = .healthSyncTriggerUnknown, syncProgress:@escaping progressBase, syncSuccess:@escaping successBase, syncFailure:@escaping failureBase) {
       serialQueue.sync {
          requestId+=1
          progressDic["syncBase\(requestId)"] = syncProgress
          successDic["syncBase\(requestId)"] = syncSuccess;
          failureDic["syncBase\(requestId)"] = syncFailure
-         methodChannel?.invokeMethod("syncBase\(requestId)", arguments: "")
+         methodChannel?.invokeMethod("syncBase\(requestId)", arguments: ["syncTriggerType": syncTriggerType.rawValue])
       }
       
    }
@@ -161,13 +161,13 @@ extension CreekSDK{
    /// - Parameter :
    ///      - syncProgress: sync progress
    /// - Returns:
-   public func syncHealthType(type:sync_type,syncProgress:@escaping progressBase, syncSuccess:@escaping successBase, syncFailure:@escaping failureBase) {
+   public func syncHealthType(type:sync_type, syncTriggerType: health_sync_trigger_type = .healthSyncTriggerUnknown, syncProgress:@escaping progressBase, syncSuccess:@escaping successBase, syncFailure:@escaping failureBase) {
       serialQueue.sync {
          requestId+=1
          progressDic["syncHealthTypeBase\(requestId)"] = syncProgress
          successDic["syncHealthTypeBase\(requestId)"] = syncSuccess;
          failureDic["syncHealthTypeBase\(requestId)"] = syncFailure
-         methodChannel?.invokeMethod("syncHealthTypeBase\(requestId)", arguments: type.rawValue)
+         methodChannel?.invokeMethod("syncHealthTypeBase\(requestId)", arguments: ["type": type.rawValue, "syncTriggerType": syncTriggerType.rawValue])
       }
       
    }
@@ -3115,6 +3115,108 @@ extension CreekSDK{
       methodChannel?.invokeMethod("writeLog", arguments: content)
    }
    
+   public func getPrayerSwitch(model: @escaping prayerSwitchBase, failure: @escaping failureArgument) {
+      serialQueue.sync {
+         requestId += 1
+         let key = "getPrayerSwitch\(requestId)"
+         prayerSwitchDic[key] = model
+         failureArgumentDic[key] = failure
+         sendChannelCommand(key, arguments: "")
+      }
+   }
+
+   public func setPrayerSwitch(model: protocol_prayer_switch_operate,
+                               success: @escaping successBase, failure: @escaping failureArgument) {
+      do {
+         let data = try model.serializedData()
+         serialQueue.sync {
+            requestId += 1
+            let key = "setPrayerSwitch\(requestId)"
+            successDic[key] = success
+            failureArgumentDic[key] = failure
+            sendChannelCommand(key, arguments: FlutterStandardTypedData(bytes: data))
+         }
+      } catch { failure(-1, error.localizedDescription) }
+   }
+
+   /// Periods overlapping the inclusive local date range (yyyy-MM-dd).
+   public func getEffortTimeData(startTime: String, endTime: String, model: @escaping effortClosure) {
+      serialQueue.sync {
+         requestId += 1
+         let key = "getEffortTimeData\(requestId)"
+         effortClosureDic[key] = model
+         sendChannelCommand(key, arguments: [startTime, endTime])
+      }
+   }
+
+   public func getEffortTimeData(currentTime: String, model: @escaping effortClosure) {
+      getEffortTimeData(startTime: currentTime, endTime: currentTime, model: model)
+   }
+
+   public func getEffortUploadStatus(model: @escaping effortClosure) {
+      serialQueue.sync {
+         requestId += 1
+         let key = "getEffortUploadStatus\(requestId)"
+         effortClosureDic[key] = model
+         sendChannelCommand(key, arguments: "")
+      }
+   }
+
+   /// Register before syncing. Pass nil to unsubscribe.
+   public func recoveryRawdataListen(listen: (([Data]) -> Void)?) {
+      _recoveryRawdataListen = listen
+      methodChannel?.invokeMethod("recoverRawdataListen", arguments: listen != nil)
+   }
+
+   /// Timeout in seconds. Live replies precede the final result.
+   public func startOnekeyMeasure(timeout: Int = 90, success: @escaping onekeyMeasureBase,
+      failure: @escaping commonErrorBase, abnormal: @escaping successBase,
+      wearingNoStandard: @escaping successBase, onRemainingTime: @escaping progressBase,
+      onResult: @escaping onekeyMeasureBase) {
+      serialQueue.sync {
+         guard activeOnekeyRequest == nil, timeout > 0, timeout <= Int(UInt32.max) else {
+            var error = CommonError()
+            error.code = activeOnekeyRequest == nil ? .commonInternalError : .commonInProgress
+            error.message = activeOnekeyRequest == nil ? "Invalid timeout" : "Measurement in progress"
+            DispatchQueue.main.async { failure(error) }
+            return
+         }
+         requestId += 1
+         let key = "startOnekeyMeasure\(requestId)"
+         activeOnekeyRequest = key
+         onekeyMeasureDic["success" + key] = success
+         onekeyMeasureDic["processResult" + key] = onResult
+         commonErrorBaseDic["failure" + key] = failure
+         abnormalClosureDic["abnormal" + key] = abnormal
+         abnormalClosureDic["wearingNoStandard" + key] = wearingNoStandard
+         progressDic["remaining" + key] = onRemainingTime
+         sendChannelCommand(key, arguments: timeout, timeout: Double(timeout) + 15)
+      }
+   }
+
+   public func stopOnekeyMeasure(success: @escaping successBase = {},
+                                 failure: @escaping failureArgument = { _, _ in }) {
+      serialQueue.sync {
+         if let active = activeOnekeyRequest { clearOnekeyRequest(active) }
+         requestId += 1
+         let key = "stopOnekeyMeasure\(requestId)"
+         successDic[key] = success
+         failureArgumentDic[key] = failure
+         sendChannelCommand(key, arguments: "")
+      }
+   }
+
+   private func sendChannelCommand(_ key: String, arguments: Any, timeout: TimeInterval = 45) {
+      guard let channel = methodChannel else {
+         DispatchQueue.main.async { self.failChannelRequest(key, message: "SDK channel is not ready") }
+         return
+      }
+      channel.invokeMethod(key, arguments: arguments)
+      DispatchQueue.main.asyncAfter(deadline: .now() + timeout) { [weak self] in
+         self?.failChannelRequest(key, message: "Request timed out", code: .commonTimeout)
+      }
+   }
+
    public func getPrayer(model: @escaping prayerBase, failure: @escaping failureArgument) {
       serialQueue.sync {
          requestId+=1

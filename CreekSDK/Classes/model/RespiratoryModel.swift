@@ -6,11 +6,12 @@
 //  Copyright © 2025 CocoaPods. All rights reserved.
 //
 
-import UIKit
+import Foundation
 
 public class RespiratoryModel: Codable {
     ///average respiratory
     public var average: Int?
+    public var supportRRValue10: Int?
     ///time
     public var create_time: String?
     public var datas : [RespiratoryDataModel]?
@@ -30,4 +31,6 @@ public class RespiratoryDataModel: Codable {
     public var offset: Int?
     ///respiratory value
     public var value: Int?
+    /// Breaths per minute multiplied by ten.
+    public var rrValue10: Int?
 }

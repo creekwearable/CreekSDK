@@ -45,6 +45,9 @@ public struct protocol_health_get_data_size_operate: Sendable {
 
   public var item: [protocol_health_get_data_size_item] = []
 
+  /// 同步触发类型（自动/手动/设备请求）
+  public var syncTriggerType: health_sync_trigger_type = .healthSyncTriggerUnknown
+
   public var unknownFields = SwiftProtobuf.UnknownStorage()
 
   public init() {}
@@ -205,6 +208,12 @@ public struct protocol_health_get_data_size_inquire_reply: @unchecked Sendable {
     set {_uniqueStorage()._recoverRawdataSupport = newValue}
   }
 
+  ///自主训练数据
+  public var customerTrainingSupport: Bool {
+    get {return _storage._customerTrainingSupport}
+    set {_uniqueStorage()._customerTrainingSupport = newValue}
+  }
+
   public var unknownFields = SwiftProtobuf.UnknownStorage()
 
   public init() {}
@@ -257,6 +266,7 @@ extension protocol_health_get_data_size_operate: SwiftProtobuf.Message, SwiftPro
   public static let _protobuf_nameMap: SwiftProtobuf._NameMap = [
     1: .same(proto: "operate"),
     2: .same(proto: "item"),
+    3: .standard(proto: "sync_trigger_type"),
   ]
 
   public mutating func decodeMessage<D: SwiftProtobuf.Decoder>(decoder: inout D) throws {
@@ -267,6 +277,7 @@ extension protocol_health_get_data_size_operate: SwiftProtobuf.Message, SwiftPro
       switch fieldNumber {
       case 1: try { try decoder.decodeSingularEnumField(value: &self.operate) }()
       case 2: try { try decoder.decodeRepeatedMessageField(value: &self.item) }()
+      case 3: try { try decoder.decodeSingularEnumField(value: &self.syncTriggerType) }()
       default: break
       }
     }
@@ -279,12 +290,16 @@ extension protocol_health_get_data_size_operate: SwiftProtobuf.Message, SwiftPro
     if !self.item.isEmpty {
       try visitor.visitRepeatedMessageField(value: self.item, fieldNumber: 2)
     }
+    if self.syncTriggerType != .healthSyncTriggerUnknown {
+      try visitor.visitSingularEnumField(value: self.syncTriggerType, fieldNumber: 3)
+    }
     try unknownFields.traverse(visitor: &visitor)
   }
 
   public static func ==(lhs: protocol_health_get_data_size_operate, rhs: protocol_health_get_data_size_operate) -> Bool {
     if lhs.operate != rhs.operate {return false}
     if lhs.item != rhs.item {return false}
+    if lhs.syncTriggerType != rhs.syncTriggerType {return false}
     if lhs.unknownFields != rhs.unknownFields {return false}
     return true
   }
@@ -359,6 +374,7 @@ extension protocol_health_get_data_size_inquire_reply: SwiftProtobuf.Message, Sw
     20: .standard(proto: "thermal_stress_support"),
     21: .standard(proto: "effort_support"),
     22: .standard(proto: "recover_rawdata_support"),
+    23: .standard(proto: "customer_training_support"),
   ]
 
   fileprivate class _StorageClass {
@@ -384,6 +400,7 @@ extension protocol_health_get_data_size_inquire_reply: SwiftProtobuf.Message, Sw
     var _thermalStressSupport: Bool = false
     var _effortSupport: Bool = false
     var _recoverRawdataSupport: Bool = false
+    var _customerTrainingSupport: Bool = false
 
     #if swift(>=5.10)
       // This property is used as the initial default value for new instances of the type.
@@ -420,6 +437,7 @@ extension protocol_health_get_data_size_inquire_reply: SwiftProtobuf.Message, Sw
       _thermalStressSupport = source._thermalStressSupport
       _effortSupport = source._effortSupport
       _recoverRawdataSupport = source._recoverRawdataSupport
+      _customerTrainingSupport = source._customerTrainingSupport
     }
   }
 
@@ -460,6 +478,7 @@ extension protocol_health_get_data_size_inquire_reply: SwiftProtobuf.Message, Sw
         case 20: try { try decoder.decodeSingularBoolField(value: &_storage._thermalStressSupport) }()
         case 21: try { try decoder.decodeSingularBoolField(value: &_storage._effortSupport) }()
         case 22: try { try decoder.decodeSingularBoolField(value: &_storage._recoverRawdataSupport) }()
+        case 23: try { try decoder.decodeSingularBoolField(value: &_storage._customerTrainingSupport) }()
         default: break
         }
       }
@@ -534,6 +553,9 @@ extension protocol_health_get_data_size_inquire_reply: SwiftProtobuf.Message, Sw
       if _storage._recoverRawdataSupport != false {
         try visitor.visitSingularBoolField(value: _storage._recoverRawdataSupport, fieldNumber: 22)
       }
+      if _storage._customerTrainingSupport != false {
+        try visitor.visitSingularBoolField(value: _storage._customerTrainingSupport, fieldNumber: 23)
+      }
     }
     try unknownFields.traverse(visitor: &visitor)
   }
@@ -565,6 +587,7 @@ extension protocol_health_get_data_size_inquire_reply: SwiftProtobuf.Message, Sw
         if _storage._thermalStressSupport != rhs_storage._thermalStressSupport {return false}
         if _storage._effortSupport != rhs_storage._effortSupport {return false}
         if _storage._recoverRawdataSupport != rhs_storage._recoverRawdataSupport {return false}
+        if _storage._customerTrainingSupport != rhs_storage._customerTrainingSupport {return false}
         return true
       }
       if !storagesAreEqual {return false}

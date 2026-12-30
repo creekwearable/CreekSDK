@@ -365,6 +365,7 @@ public enum eventIdType : Int ,Codable
 
 public enum SyncServerType : Int{
    case activity
+   case goal
    case hearRate
    case noise
    case pressure
@@ -376,6 +377,11 @@ public enum SyncServerType : Int{
    case respiratory
    case af
    case afPpg
+   case coreTemperature
+   case activityLevel
+   case edaStress
+   case spoBySecond
+   case effort
 }
 
 public enum PlatformType : Int{

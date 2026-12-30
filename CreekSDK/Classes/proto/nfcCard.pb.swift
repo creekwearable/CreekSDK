@@ -191,6 +191,15 @@ public struct protocol_nfc_card_inquire_reply: Sendable {
   /// 1 verity 2consent 3 block
   public var cdcvm: UInt32 = 0
 
+  ///银行卡底图宽度2bytes
+  public var cardWidth: UInt32 = 0
+
+  ///银行卡底图高度2bytes
+  public var cardHeight: UInt32 = 0
+
+  ///圆角弧度2bytes
+  public var angle: UInt32 = 0
+
   public var unknownFields = SwiftProtobuf.UnknownStorage()
 
   public init() {}
@@ -494,6 +503,9 @@ extension protocol_nfc_card_inquire_reply: SwiftProtobuf.Message, SwiftProtobuf.
     3: .standard(proto: "support_max"),
     4: .same(proto: "items"),
     5: .same(proto: "cdcvm"),
+    6: .standard(proto: "card_width"),
+    7: .standard(proto: "card_height"),
+    8: .same(proto: "angle"),
   ]
 
   public mutating func decodeMessage<D: SwiftProtobuf.Decoder>(decoder: inout D) throws {
@@ -507,6 +519,9 @@ extension protocol_nfc_card_inquire_reply: SwiftProtobuf.Message, SwiftProtobuf.
       case 3: try { try decoder.decodeSingularUInt32Field(value: &self.supportMax) }()
       case 4: try { try decoder.decodeRepeatedMessageField(value: &self.items) }()
       case 5: try { try decoder.decodeSingularUInt32Field(value: &self.cdcvm) }()
+      case 6: try { try decoder.decodeSingularUInt32Field(value: &self.cardWidth) }()
+      case 7: try { try decoder.decodeSingularUInt32Field(value: &self.cardHeight) }()
+      case 8: try { try decoder.decodeSingularUInt32Field(value: &self.angle) }()
       default: break
       }
     }
@@ -528,6 +543,15 @@ extension protocol_nfc_card_inquire_reply: SwiftProtobuf.Message, SwiftProtobuf.
     if self.cdcvm != 0 {
       try visitor.visitSingularUInt32Field(value: self.cdcvm, fieldNumber: 5)
     }
+    if self.cardWidth != 0 {
+      try visitor.visitSingularUInt32Field(value: self.cardWidth, fieldNumber: 6)
+    }
+    if self.cardHeight != 0 {
+      try visitor.visitSingularUInt32Field(value: self.cardHeight, fieldNumber: 7)
+    }
+    if self.angle != 0 {
+      try visitor.visitSingularUInt32Field(value: self.angle, fieldNumber: 8)
+    }
     try unknownFields.traverse(visitor: &visitor)
   }
 
@@ -537,6 +561,9 @@ extension protocol_nfc_card_inquire_reply: SwiftProtobuf.Message, SwiftProtobuf.
     if lhs.supportMax != rhs.supportMax {return false}
     if lhs.items != rhs.items {return false}
     if lhs.cdcvm != rhs.cdcvm {return false}
+    if lhs.cardWidth != rhs.cardWidth {return false}
+    if lhs.cardHeight != rhs.cardHeight {return false}
+    if lhs.angle != rhs.angle {return false}
     if lhs.unknownFields != rhs.unknownFields {return false}
     return true
   }
