@@ -1,5 +1,5 @@
 PODS:
-  - CreekSDK (0.1.102):
+  - CreekSDK (14.0.1):
     - IDOSDK-full (>= 4.4.5)
     - MicrosoftCognitiveServicesSpeech-iOS
     - SwiftProtobuf (~> 1.25.2)
@@ -52,7 +52,7 @@ CHECKOUT OPTIONS:
     :tag: 4.5.12
 
 SPEC CHECKSUMS:
-  CreekSDK: a30baf88ff4a9069459ed31097a8bc5009a34473
+  CreekSDK: ec98cf102146edee074b8e1cf4599e93c0c7bd02
   CropViewController: 82d9a8e1ce6e35eaac92fe14f53634ba53eaced4
   IDOSDK-full: 64c40bb1a9a1d5822e752d7f7f3f0f8a4057f40b
   MBProgressHUD: 3ee5efcc380f6a79a7cc9b363dd669c5e1ae7406
